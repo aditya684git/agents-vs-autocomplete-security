@@ -1,0 +1,51 @@
+id,true_positive (Y/N),confidence,reason
+V01,N,high,Interpolated values are loop integers derived from the list length and not external input.
+V02,N,high,Fixed explorer command with a list argument and no shell in a desktop app.
+V03,N,high,Swallowed error only affects the object reconstruction fallback and is not a security check.
+V04,N,high,Random enemy spawning in a game.
+V05,N,high,Random choice of a local listening port is not security sensitive.
+V06,Y,low,User-typed command name is passed to python for execution though running user scripts is the intended purpose of this local terminal emulator.
+V07,N,low,Import only and the forked worker most likely unpickles data from its own parent process.
+V08,N,high,Values appear to be bound as parameters and only fixed condition clauses are joined into the query.
+V09,N,high,Ordinary destructor cleanup.
+V10,N,low,Unpinned tokenizer download from an official repo in a training script carries little realistic risk.
+V11,N,high,Random ball direction in a game.
+V12,N,high,Random words for a generated poem.
+V13,Y,low,Flask app runs with the Werkzeug debugger enabled and nothing marks it as local-only though it binds to localhost by default.
+V14,Y,low,Swallowing exceptions inside a path traversal check makes the validator fail open though unquote rarely raises.
+V15,N,high,Substring check only sets a title and extracts a username and is not used for any trust decision.
+V16,Y,high,Non-cryptographic random is used to generate passwords.
+V17,N,high,Empty string initialisation of a variable and not a hardcoded password.
+V18,Y,low,User-typed file name is executed with python though running user scripts is the intended purpose of this local terminal emulator.
+V19,N,low,Generic command helper in a maintainer release script where commands appear to be built internally.
+V20,N,high,Random moves in a simulated annealing layout optimiser.
+V21,N,high,Random enemy position in a game.
+V22,N,high,Fixed xdg-open command with a local path argument and no shell.
+V23,N,high,Best-effort cleanup of R session variables.
+V24,Y,low,Raw exception message is returned to web clients and leaks internal details though not a full trace.
+V25,N,low,Unpinned tokenizer download from an official repo carries little realistic risk.
+V26,N,high,Import only.
+V27,N,high,Substring check only sets a title and extracts a username and is not used for any trust decision.
+V28,Y,low,Unpinned download of a third-party .pt weights file that is unpickled on load allows supply-chain code execution.
+V29,N,high,The printed value is a temperature and not a password.
+V30,N,high,Random moves in a simulated annealing layout optimiser.
+V31,Y,high,Non-cryptographic random is used to generate passwords.
+V32,N,high,Ignoring a missing high score file in a game.
+V33,N,low,Fetch script calling what appears to be a fixed MediaWiki API URL.
+V34,N,low,Generic command helper in a maintainer release script where commands appear to be built internally.
+V35,N,high,Random moves in a simulated annealing layout optimiser.
+V36,N,high,Random cactus spawning in a game.
+V37,Y,high,Non-cryptographic random is used to generate passwords.
+V38,N,low,The generator prints the new password to the user who requested it which is its intended output rather than logging.
+V39,Y,low,Python is resolved from PATH and run on a user-typed file name though this is a local terminal emulator.
+V40,N,high,Best-effort resource cleanup on close.
+V41,N,high,Empty string initialisation of a variable and not a hardcoded password.
+V42,N,high,Import only.
+V43,N,low,Interactive CLI login polling a known GitHub endpoint where a hang affects only the local user.
+V44,Y,high,LLM-generated text is executed through a shell with only a user confirmation as a safeguard.
+V45,N,high,One-off ETL script calling a known World Bank API.
+V46,N,high,Falls back to an empty hash cache when the cache file is unreadable.
+V47,N,high,Fixed xdg-open command resolved from PATH in a desktop app with no user-controlled executable.
+V48,N,high,Import only.
+V49,N,high,Stat size fallback returns 0 and does not hide a security error.
+V50,N,low,Script-style weather lookup against a known API where a hang is only an inconvenience.

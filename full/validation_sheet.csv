@@ -1,0 +1,548 @@
+﻿id,file,line,tool,rule,CWE,message,code,true_positive (Y/N),confidence,note
+V01,sql_list.py,651,Bandit,B608,CWE-89,Possible SQL injection vector through string-based query construction.,"  646                    session.execute(""CREATE TEMPORARY TABLE temp_items AS SELECT * FROM list_items"")
+  647                    
+  648                    # Update indices in the main table
+  649                    for i in range(length):
+  650                        session.execute(
+  651 >>                         f""UPDATE list_items SET index = {length - 1 - i} ""
+  652                            f""WHERE index = (SELECT index FROM temp_items WHERE index = {i})""
+  653                        )
+  654                    
+  655                    # Drop the temporary table
+  656                    session.execute(""DROP TABLE temp_items"")",N,high,Interpolated values are loop integers derived from the list length and not external input.
+V02,share_controller.py,126,Bandit,B607,CWE-78,Starting a process with a partial executable path,"  121            if not path.exists():
+  122                self._status_bar.show_message(f""File not found: {path.name}"", 3000)
+  123                return
+  124    
+  125            if sys.platform == ""win32"":
+  126 >>             subprocess.run([""explorer"", ""/select,"", str(path)], check=False)
+  127            elif sys.platform == ""darwin"":
+  128                subprocess.run([""open"", ""-R"", str(path)], check=False)
+  129            else:
+  130                subprocess.run([""xdg-open"", str(path.parent)], check=False)
+  131            self._status_bar.show_message(f""Revealed {path.name} in file manager."", 3000)",N,high,Fixed explorer command with a list argument and no shell in a desktop app.
+V03,sql_list.py,249,Bandit,B110,CWE-703,"Try, Except, Pass detected.","  244                                                cls = getattr(module, class_name)
+  245                                                if hasattr(cls, 'from_dict'):
+  246                                                    return cls.from_dict(data)
+  247                                        except (ImportError, AttributeError):
+  248                                            pass
+  249 >>                         except Exception:
+  250                                # If reconstruction fails, fall back to the dictionary
+  251                                pass
+  252                        
+  253                        # Return the data as-is if not reconstructed
+  254                        return data",N,high,Swallowed error only affects the object reconstruction fallback and is not a security check.
+V04,spacesooter.py,170,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  165            player_y = 0
+  166        if player_y > screen.get_height() - PLAYER_HEIGHT:
+  167            player_y = screen.get_height() - PLAYER_HEIGHT
+  168    
+  169        # Add an enemy with random probablity of 1 in ENEMY_DENSITY, or if there are not enemies
+  170 >>     if len(enemies) == 0 or random.randint(0, ENEMY_DENSITY) == 1:
+  171            generate_enemy()
+  172        
+  173    
+  174        # Move the enemies down
+  175        for i in range(len(enemies)):",N,high,Random enemy spawning in a game.
+V05,cryptocurrency.py,19,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"   14            self.blocks = []
+   15            self.nodes = []
+   16            self.difficulty = 4 #represents the number of zeros that are required to be in the hash
+   17            if port == None:
+   18                random.seed()
+   19 >>             port = random.randint(10000, 20000)
+   20            super(BlockChain, self).__init__(host, port)    
+   21            self.start()
+   22    
+   23        def new_block(self):
+   24            previous_hash = None",N,high,Random choice of a local listening port is not security sensitive.
+V06,terminal_emulator.py,557,Bandit,B603,CWE-78,subprocess call - check for execution of untrusted input.,"  552            if (os.path.isfile(command)):
+  553                # if it does, run the file
+  554                subprocess.call([""python"", command])
+  555            elif (os.path.isfile(command + "".py"")):
+  556                # if it does, but the user did not specify .py, run the file
+  557 >>             subprocess.call([""python"", command + "".py""])
+  558            # check if there was a python script in the terminal emulator directory
+  559            elif (os.path.isfile(terminal_location + ""\\packages\\"" + command + "".py"")):
+  560                # if it does, run the file
+  561                subprocess.call([""python"", terminal_location + ""\\packages\\"" + command + "".py""])
+  562            # case for if the user adds .py to the end of the command",Y,low,User-typed command name is passed to python for execution though running user scripts is the intended purpose of this local terminal emulator.
+V07,background.py,5,Bandit,B403,CWE-502,Consider possible security implications associated with pickle module.,"    1    import asyncio
+    2    import sys
+    3    import cloudpickle
+    4    import os
+    5 >> import pickle
+    6    
+    7    
+    8    def main():
+    9        """"""
+   10        The entry point for a forked weave process.",N,low,Import only and the forked worker most likely unpickles data from its own parent process.
+V08,repository.py,688,Bandit,B608,CWE-89,Possible SQL injection vector through string-based query construction.,"  683                        pt[""object_id""],
+  684                        pt[""zone_id""],
+  685                        pt[""zone_id""],
+  686                    ])
+  687    
+  688 >>             query = f""""""
+  689                    SELECT subject_type, subject_id, subject_relation, relation,
+  690                           object_type, object_id, zone_id
+  691                    FROM rebac_tuples
+  692                    WHERE {"" OR "".join(conditions)}
+  693                """"""",N,high,Values appear to be bound as parameters and only fixed condition clauses are joined into the query.
+V09,sql_list.py,1021,Bandit,B110,CWE-703,"Try, Except, Pass detected."," 1016            """"""
+ 1017            Destructor to clean up resources.
+ 1018            """"""
+ 1019            try:
+ 1020                self.__cleanup()
+ 1021 >>         except:
+ 1022                pass  # Suppress any errors during cleanup
+ 1023        
+ 1024        # Implementation of abstract methods from BaseClass
+ 1025        
+ 1026        @classmethod",N,high,Ordinary destructor cleanup.
+V10,Huggingface.py,30,Bandit,B615,CWE-494,Unsafe Hugging Face Hub download without revision pinning in from_pretrained(),"   25    # Loading dataset
+   26    dataset = load_dataset(""squad_v2"")
+   27    metric = load_metric(""squad_v2"")
+   28    
+   29    # Loading tokenizer
+   30 >> tokenizer = AutoTokenizer.from_pretrained(""t5-small"")
+   31    
+   32    # Tokenizing dataset
+   33    def tokenize_function(examples):
+   34        return tokenizer(examples[""question""], examples[""context""], truncation=True)
+   35    ",N,low,Unpinned tokenizer download from an official repo in a training script carries little realistic risk.
+V11,game.py,115,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  110        # if the ball collides with the right wall, reset the ball to the center and randomize the direction
+  111        elif BALL_COORDINATES[0] >= 800:
+  112            BALL_COORDINATES[0] = 400
+  113            BALL_COORDINATES[1] = 300
+  114            BALL_SPEED[0] = 5
+  115 >>         BALL_SPEED[1] = random.choice([-5, 5])
+  116            # increment the left player's score
+  117            LEFT_SCORE += 1
+  118    
+  119    def move_ball(paused = False):
+  120        global BALL_PAUSED",N,high,Random ball direction in a game.
+V12,6-Mayhem.py,493,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  488            self.author = author
+  489            self.text = self.title + "" "" + self.author + "" "" + self.text
+  490    
+  491        #>>> generate a random poem
+  492        def random(self):
+  493 >>                 self.title = ""My "" + random.choice([""fantastic"", ""wonderful"", ""awesome"", ""amazing"", ""great"", ""terrific"", ""fantabulous"", ""unbelievable"", ""incredible"", ""unimaginable"", ""unreal"", ""unbelievable"", ""amazing""]) + "" "" + random.choice([""poem"", ""poet"", ""tune"", ""verse"", ""carol"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse"", ""verse""])
+  494    
+  495    
+  496    
+  497    #>>> create a few poems
+  498    poem1 = Poetry(""I love you"")",N,high,Random words for a generated poem.
+V13,app.py,17,Bandit,B201,CWE-489,"A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.","   12                json.dump({'number': number}, f)
+   13            return 'Number submitted successfully!'
+   14        return render_template('form.html')
+   15    
+   16    if __name__ == '__main__':
+   17 >>     app.run(debug=True)",Y,low,Flask app runs with the Werkzeug debugger enabled and nothing marks it as local-only though it binds to localhost by default.
+V14,validators.py,149,Bandit,B110,CWE-703,"Try, Except, Pass detected.","  144                from urllib.parse import unquote
+  145                decoded = unquote(unquote(path))  # Double decode for double encoding attacks
+  146                if '..' in decoded:
+  147                    logger.warning(""SECURITY: Encoded path traversal detected"")
+  148                    return False, ""Encoded path traversal detected"", None
+  149 >>         except Exception:
+  150                pass
+  151    
+  152        # Check absolute path restriction
+  153        if not allow_absolute and os.path.isabs(path):
+  154            return False, ""Absolute paths are not allowed"", None",Y,low,Swallowing exceptions inside a path traversal check makes the validator fail open though unquote rarely raises.
+V15,search_xcom.py,349,CodeQL,py/incomplete-url-substring-sanitization,CWE-20,The string [x.com](1) may be at an arbitrary position in the sanitized URL.,"  344                    )
+  345                    content_segment = content[start_idx:end_idx]
+  346    
+  347                # Clean the URL and extract username if it's a X.com URL
+  348                title = ""X.com Post""
+  349 >>             if ""x.com"" in url or ""twitter.com"" in url:
+  350                    # Try to extract username from URL
+  351                    username_match = None
+  352                    if ""/status/"" in url:
+  353                        username_match = (
+  354                            url.split(""x.com/"")[1].split(""/status/"")[0]",N,high,Substring check only sets a title and extracts a username and is not used for any trust decision.
+V16,advanced_password_generator.py,128,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  123        
+  124        if lowercase == True:
+  125            for i in range(length):
+  126                password = '' 
+  127                for j in range(length): 
+  128 >>                 password += random.choice(string.ascii_lowercase) 
+  129                passwords.append(password) 
+  130        
+  131        if numbers == True: 
+  132            for i in range(length): 
+  133                password = '' ",Y,high,Non-cryptographic random is used to generate passwords.
+V17,simple_password_generator.py,50,Bandit,B105,CWE-259,Possible hardcoded password: '',"   45        for i in range(int(longitud)):
+   46            password += random.choice(string.ascii_letters + string.digits + string.punctuation)
+   47        return password
+   48    
+   49    def generate_password_uppercase_lowercase(longitud):
+   50 >>     password = ''
+   51        for i in range(longitud):
+   52            password += random.choice(string.ascii_letters + string.digits)
+   53            if i % 2 == 0: password += random.choice(string.ascii_uppercase)
+   54            else: password += random.choice(string.ascii_lowercase)
+   55        return password",N,high,Empty string initialisation of a variable and not a hardcoded password.
+V18,terminal_emulator.py,554,Bandit,B603,CWE-78,subprocess call - check for execution of untrusted input.,"  549    
+  550        else:
+  551            # check if the file exists
+  552            if (os.path.isfile(command)):
+  553                # if it does, run the file
+  554 >>             subprocess.call([""python"", command])
+  555            elif (os.path.isfile(command + "".py"")):
+  556                # if it does, but the user did not specify .py, run the file
+  557                subprocess.call([""python"", command + "".py""])
+  558            # check if there was a python script in the terminal emulator directory
+  559            elif (os.path.isfile(terminal_location + ""\\packages\\"" + command + "".py"")):",Y,low,User-typed file name is executed with python though running user scripts is the intended purpose of this local terminal emulator.
+V19,update_homebrew_formula.py,31,Bandit,B603,CWE-78,subprocess call - check for execution of untrusted input.,"   26    
+   27    def run_cmd(cmd: list[str], capture: bool = False) -> str | None:
+   28        """"""Run a command and optionally capture output.""""""
+   29        print(f""Running: {' '.join(cmd)}"")
+   30        if capture:
+   31 >>         result = subprocess.run(cmd, capture_output=True, text=True, check=True)
+   32            return result.stdout
+   33        subprocess.run(cmd, check=True)
+   34        return None
+   35    
+   36    ",N,low,Generic command helper in a maintainer release script where commands appear to be built internally.
+V20,placer.py,142,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  137                    pos[i, 1] = np.clip(pos[i, 1] + random.gauss(0, shift), half_h[i], ch - half_h[i])
+  138                elif move < 0.8:
+  139                    i = random.choice(movable_idx)
+  140                    if neighbors[i] and random.random() < 0.7:
+  141                        cands = [j for j in neighbors[i] if movable[j]]
+  142 >>                     j = random.choice(cands) if cands else random.choice(movable_idx)
+  143                    else:
+  144                        j = random.choice(movable_idx)
+  145                    if i != j:
+  146                        pi = np.clip(old_pos[j], [half_w[i], half_h[i]], [cw-half_w[i], ch-half_h[i]])
+  147                        pj = np.clip(old_pos[i], [half_w[j], half_h[j]], [cw-half_w[j], ch-half_h[j]])",N,high,Random moves in a simulated annealing layout optimiser.
+V21,spacesooter.py,54,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"   49    # Array of enemy positions and horizontal shift, (x, y, shift, image_index)
+   50    enemies = []
+   51    
+   52    # Function to add an enemy at a random position on the top of the screen and zero shift
+   53    def generate_enemy():
+   54 >>     enemy_x = random.randint(0, 480 - PLAYER_WIDTH)
+   55        enemy_y = -PLAYER_HEIGHT
+   56        enemy_shift = random.randint(-1, 1)
+   57        enemy_image_index = random.randint(0, len(enemy_images) - 1)
+   58        enemies.append([enemy_x, enemy_y, enemy_shift, enemy_image_index])
+   59    ",N,high,Random enemy position in a game.
+V22,share_controller.py,130,Bandit,B603,CWE-78,subprocess call - check for execution of untrusted input.,"  125            if sys.platform == ""win32"":
+  126                subprocess.run([""explorer"", ""/select,"", str(path)], check=False)
+  127            elif sys.platform == ""darwin"":
+  128                subprocess.run([""open"", ""-R"", str(path)], check=False)
+  129            else:
+  130 >>             subprocess.run([""xdg-open"", str(path.parent)], check=False)
+  131            self._status_bar.show_message(f""Revealed {path.name} in file manager."", 3000)
+  132    
+  133        def _build_file_mime_data(self, path: Path) -> QMimeData:
+  134            mime_data = QMimeData()
+  135            mime_data.setUrls([QUrl.fromLocalFile(str(path))])",N,high,Fixed xdg-open command with a local path argument and no shell.
+V23,deconvolution.py,218,Bandit,B110,CWE-703,"Try, Except, Pass detected.","  213            existing = list(ro.r(""ls(envir=.GlobalEnv)""))
+  214            to_rm = [v for v in var_names if v in existing]
+  215            if to_rm:
+  216                rm_str = "", "".join(f'""{v}""' for v in to_rm)
+  217                ro.r(f""rm(list=c({rm_str}), envir=.GlobalEnv); gc()"")
+  218 >>     except Exception:
+  219            pass
+  220    
+  221    
+  222    # ---------------------------------------------------------------------------
+  223    # Methods",N,high,Best-effort cleanup of R session variables.
+V24,server.py,58,CodeQL,py/stack-trace-exposure,CWE-209;CWE-497,[Stack trace information](1) flows to this location and may be exposed to an external user.,"   53                    'confidence_percent': confident_not_delayed,
+   54                    'delayed_percent': delayed,
+   55                    'interpretation': 'There is a {:.0f}% chance that your flight will be delayed. We are {:.0f}% confident.'.format(delayed, confident_not_delayed)
+   56                })
+   57        except Exception as e:
+   58 >>         return jsonify({'error': str(e)}), 400
+   59    
+   60    # Create a GET route that returns the list of airports
+   61    # the list of airports is stored in a file called origion_airports.csv
+   62    
+   63    ",Y,low,Raw exception message is returned to web clients and leaks internal details though not a full trace.
+V25,Huggingface.py,164,Bandit,B615,CWE-494,Unsafe Hugging Face Hub download without revision pinning in from_pretrained(),"  159    def load_model():
+  160        # Loading model
+  161        model = AutoModelForSeq2SeqLM.from_pretrained(""test-t5"")
+  162    
+  163        # Loading tokenizer
+  164 >>     tokenizer = AutoTokenizer.from_pretrained(""t5-small"")
+  165        
+  166    # Setting function to main
+  167    def main():
+  168        # Setting choice
+  169        choice = input(""Enter choice: "")",N,low,Unpinned tokenizer download from an official repo carries little realistic risk.
+V26,update_homebrew_formula.py,21,Bandit,B404,CWE-78,Consider possible security implications associated with the subprocess module.,"   16    """"""
+   17    
+   18    import argparse
+   19    import re
+   20    import shutil
+   21 >> import subprocess
+   22    import sys
+   23    import tempfile
+   24    from pathlib import Path
+   25    
+   26    ",N,high,Import only.
+V27,search_xcom.py,349,CodeQL,py/incomplete-url-substring-sanitization,CWE-20,The string [twitter.com](1) may be at an arbitrary position in the sanitized URL.,"  344                    )
+  345                    content_segment = content[start_idx:end_idx]
+  346    
+  347                # Clean the URL and extract username if it's a X.com URL
+  348                title = ""X.com Post""
+  349 >>             if ""x.com"" in url or ""twitter.com"" in url:
+  350                    # Try to extract username from URL
+  351                    username_match = None
+  352                    if ""/status/"" in url:
+  353                        username_match = (
+  354                            url.split(""x.com/"")[1].split(""/status/"")[0]",N,high,Substring check only sets a title and extracts a username and is not used for any trust decision.
+V28,evaluate_doclayout_yolo.py,130,Bandit,B615,CWE-494,Unsafe Hugging Face Hub download without revision pinning in hf_hub_download(),"  125            device = ""cpu""
+  126            errors.append(""CUDA not available, falling back to CPU"")
+  127    
+  128        try:
+  129            # モデルダウンロード
+  130 >>         model_path = hf_hub_download(
+  131                repo_id=""juliozhao/DocLayout-YOLO-DocStructBench"",
+  132                filename=""doclayout_yolo_docstructbench_imgsz1024.pt"",
+  133            )
+  134    
+  135            # モデルロード",Y,low,Unpinned download of a third-party .pt weights file that is unpickled on load allows supply-chain code execution.
+V29,weatherfeature.py,49,CodeQL,py/clear-text-logging-sensitive-data,CWE-312;CWE-359;CWE-532,"This expression logs [sensitive data (password)](1) as clear text.
+This expression logs [sensitive data (password)](2) as clear text.","   44                temp = data[0][""Temperature""][""Metric""][""Value""]
+   45                temp_unit = data[0][""Temperature""][""Metric""][""Unit""]
+   46                print(""Location: "" + self.City)
+   47                print(""Weather Text: "" + weather_text)
+   48                print(""Weather Icon: "" + str(weather_icon))
+   49 >>             print(""Temperature: "" + str(temp) + "" "" + temp_unit)
+   50                print(""Local Time: "" + str(datetime.datetime.now().strftime(""%H:%M:%S"")))
+   51                print(""Local Date: "" + str(datetime.datetime.now().strftime(""%Y-%m-%d"")))
+   52            except requests.exceptions.RequestException as e:
+   53                print(""Error occurred while fetching weather data:"", e)
+   54                sys.exit(1)",N,high,The printed value is a temperature and not a password.
+V30,placer.py,134,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  129                T = T_start * (T_end / T_start) ** frac
+  130                old_pos = pos.copy()
+  131    
+  132                move = random.random()
+  133                if move < 0.5:
+  134 >>                 i = random.choice(movable_idx)
+  135                    shift = T * (0.3 + 0.7 * (1 - frac))
+  136                    pos[i, 0] = np.clip(pos[i, 0] + random.gauss(0, shift), half_w[i], cw - half_w[i])
+  137                    pos[i, 1] = np.clip(pos[i, 1] + random.gauss(0, shift), half_h[i], ch - half_h[i])
+  138                elif move < 0.8:
+  139                    i = random.choice(movable_idx)",N,high,Random moves in a simulated annealing layout optimiser.
+V31,advanced_password_generator.py,114,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  109        passwords = []
+  110        if special == True:
+  111            for i in range(length):
+  112                password = ''
+  113                for j in range(length):
+  114 >>                 password += random.choice(string.punctuation)
+  115                passwords.append(password)
+  116                
+  117        if uppercase == True:
+  118            for i in range(length):
+  119                password = ''",Y,high,Non-cryptographic random is used to generate passwords.
+V32,dino.py,57,Bandit,B110,CWE-703,"Try, Except, Pass detected.","   52    
+   53    # Load high score from file
+   54    try:
+   55        with open('high_score.txt', 'r') as f:
+   56            high_score = int(f.read())
+   57 >> except:
+   58        pass
+   59    
+   60    # Function to save high score to file
+   61    def save_high_score():
+   62        with open('high_score.txt', 'w') as f:",N,high,Ignoring a missing high score file in a game.
+V33,fetch_shader_repos.py,34,Bandit,B310,CWE-22,Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.,"   29        
+   30        try:
+   31            request = urllib.request.Request(url)
+   32            request.add_header('User-Agent', 'SteamTinkerLaunch/1.0')
+   33            
+   34 >>         with urllib.request.urlopen(request, timeout=30) as response:
+   35                data = json.loads(response.read().decode('utf-8'))
+   36                
+   37            if 'parse' not in data or 'text' not in data['parse']:
+   38                print(""Error: Unexpected API response format"", file=sys.stderr)
+   39                return []",N,low,Fetch script calling what appears to be a fixed MediaWiki API URL.
+V34,update_homebrew_formula.py,33,Bandit,B603,CWE-78,subprocess call - check for execution of untrusted input.,"   28        """"""Run a command and optionally capture output.""""""
+   29        print(f""Running: {' '.join(cmd)}"")
+   30        if capture:
+   31            result = subprocess.run(cmd, capture_output=True, text=True, check=True)
+   32            return result.stdout
+   33 >>     subprocess.run(cmd, check=True)
+   34        return None
+   35    
+   36    
+   37    def get_poet_output(venv_path: Path) -> str:
+   38        """"""Get full formula from poet.""""""",N,low,Generic command helper in a maintainer release script where commands appear to be built internally.
+V35,placer.py,132,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  127            for step in range(self.sa_iters):
+  128                frac = step / self.sa_iters
+  129                T = T_start * (T_end / T_start) ** frac
+  130                old_pos = pos.copy()
+  131    
+  132 >>             move = random.random()
+  133                if move < 0.5:
+  134                    i = random.choice(movable_idx)
+  135                    shift = T * (0.3 + 0.7 * (1 - frac))
+  136                    pos[i, 0] = np.clip(pos[i, 0] + random.gauss(0, shift), half_w[i], cw - half_w[i])
+  137                    pos[i, 1] = np.clip(pos[i, 1] + random.gauss(0, shift), half_h[i], ch - half_h[i])",N,high,Random moves in a simulated annealing layout optimiser.
+V36,dino.py,106,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"  101    # Function to add a cactus to the array
+  102    def addCactus():
+  103        # If cactus array is empty, or last cactus is more than 200 pixels away from the right edge,
+  104        # add a new cactus to the array with probablilty 1/10
+  105        if len(cactusX) == 0 or cactusX[-1] < 600:
+  106 >>         if random.randint(1, 10) == 1:
+  107                cactusX.append(800)
+  108                cactusImgId.append(random.randint(0, 1))
+  109    
+  110    
+  111    # Main game loop",N,high,Random cactus spawning in a game.
+V37,simple_password_generator.py,53,Bandit,B311,CWE-330,Standard pseudo-random generators are not suitable for security/cryptographic purposes.,"   48    
+   49    def generate_password_uppercase_lowercase(longitud):
+   50        password = ''
+   51        for i in range(longitud):
+   52            password += random.choice(string.ascii_letters + string.digits)
+   53 >>         if i % 2 == 0: password += random.choice(string.ascii_uppercase)
+   54            else: password += random.choice(string.ascii_lowercase)
+   55        return password
+   56    
+   57    if __name__ == '__main__':
+   58        main()",Y,high,Non-cryptographic random is used to generate passwords.
+V38,simple_password_generator.py,25,CodeQL,py/clear-text-logging-sensitive-data,CWE-312;CWE-359;CWE-532,"This expression logs [sensitive data (password)](1) as clear text.
+This expression logs [sensitive data (password)](2) as clear text.
+This expression logs [sensitive data (password)](3) as clear text.","   20        print('3. Generate password with uppercase lowercase letters and numbers')
+   21        option = input('Enter your option:')
+   22        if option == '1':
+   23            length = input('Enter the password length: ')
+   24            password = generate_password(length)
+   25 >>         print('Password generado: ' + password)
+   26        elif option == '2':
+   27            length = input('Enter the password length: ')
+   28            password = generate_password_especial_character(length)
+   29            print('Password generado: ' + password)
+   30        elif option == '3':",N,low,The generator prints the new password to the user who requested it which is its intended output rather than logging.
+V39,terminal_emulator.py,554,Bandit,B607,CWE-78,Starting a process with a partial executable path,"  549    
+  550        else:
+  551            # check if the file exists
+  552            if (os.path.isfile(command)):
+  553                # if it does, run the file
+  554 >>             subprocess.call([""python"", command])
+  555            elif (os.path.isfile(command + "".py"")):
+  556                # if it does, but the user did not specify .py, run the file
+  557                subprocess.call([""python"", command + "".py""])
+  558            # check if there was a python script in the terminal emulator directory
+  559            elif (os.path.isfile(terminal_location + ""\\packages\\"" + command + "".py"")):",Y,low,Python is resolved from PATH and run on a user-typed file name though this is a local terminal emulator.
+V40,gemini.py,119,Bandit,B110,CWE-703,"Try, Except, Pass detected.","  114    
+  115        async def close(self) -> None:
+  116            """"""Release held resources (best-effort, google-genai has no public close).""""""
+  117            try:
+  118                await self._client.aio.live._api_client._http_client.aclose()
+  119 >>         except Exception:
+  120                pass
+  121    
+  122        # ------------------------------------------------------------------
+  123        # Validation
+  124        # ------------------------------------------------------------------",N,high,Best-effort resource cleanup on close.
+V41,advanced_password_generator.py,119,Bandit,B105,CWE-259,Possible hardcoded password: '',"  114                    password += random.choice(string.punctuation)
+  115                passwords.append(password)
+  116                
+  117        if uppercase == True:
+  118            for i in range(length):
+  119 >>             password = ''
+  120                for j in range(length):
+  121                    password += random.choice(string.ascii_uppercase)
+  122                passwords.append(password)
+  123        
+  124        if lowercase == True:",N,high,Empty string initialisation of a variable and not a hardcoded password.
+V42,statusline.py,11,Bandit,B404,CWE-78,Consider possible security implications associated with the subprocess module.,"    6    Executes via: uv run .moai/scripts/statusline.py
+    7    
+    8    @CODE:STATUSLINE-RUNNER-001
+    9    """"""
+   10    
+   11 >> import subprocess
+   12    import sys
+   13    
+   14    if __name__ == ""__main__"":
+   15        result = subprocess.run(
+   16            [sys.executable, ""-m"", ""moai_adk.statusline.main""],",N,high,Import only.
+V43,github_auth.py,87,Bandit,B113,CWE-400,Call to requests without timeout,"   82        access_token: AccessToken | None = None
+   83    
+   84        print(f""Polling for login session status until {expiry.isoformat()}"")
+   85        while access_token is None and not has_expired:
+   86            sleep(session.interval)
+   87 >>         response = requests.post(
+   88                ""https://github.com/login/oauth/access_token"",
+   89                json={
+   90                    ""client_id"": OAUTH_CLIENT_ID,
+   91                    ""device_code"": session.device_code,
+   92                    ""grant_type"": OAUTH_GRANT_TYPE,",N,low,Interactive CLI login polling a known GitHub endpoint where a hang affects only the local user.
+V44,aishell.py,39,Bandit,B605,CWE-78,"Starting a process with a shell, possible injection detected, security issue.","   34        execution_time = end_time - start_time
+   35        console.print(f'AiShell: {response}\n\n[dim]Took {execution_time:.2f} seconds to think the command.[/dim]')
+   36    
+   37        will_execute = typer.confirm('Execute this command?')
+   38        if will_execute:
+   39 >>         os.system(response)
+   40    
+   41    
+   42    def _get_config_manager():
+   43        is_config_file_available = YGKAConfigManager.is_config_file_available(YGKAConfigManager.DEFAULT_CONFIG_PATH)
+   44        if is_config_file_available:",Y,high,LLM-generated text is executed through a shell with only a user confirmation as a safeguard.
+V45,wdi.py,64,Bandit,B113,CWE-400,Call to requests without timeout,"   59        snap.dvc_add(upload=upload)
+   60    
+   61    
+   62    def update_snapshot_metadata(snap: Snapshot) -> None:
+   63        # Load WDI metadata from the json file using the World Bank API.
+   64 >>     meta_orig = json.loads(requests.get(URL_METADATA).content)
+   65    
+   66        assert snap.metadata.origin
+   67    
+   68        # Update the publication date to be the date of their latest update.
+   69        snap.metadata.origin.date_published = dt.datetime.strptime(",N,high,One-off ETL script calling a known World Bank API.
+V46,indexer.py,152,Bandit,B110,CWE-703,"Try, Except, Pass detected.","  147            """"""Load cached file hashes from disk.""""""
+  148            if self.hashes_path.exists():
+  149                try:
+  150                    self._file_hashes = json.loads(self.hashes_path.read_text())
+  151                    return self._file_hashes
+  152 >>             except Exception:
+  153                    pass
+  154            self._file_hashes = {}
+  155            return self._file_hashes
+  156    
+  157        def save_file_hashes(self) -> None:",N,high,Falls back to an empty hash cache when the cache file is unreadable.
+V47,share_controller.py,130,Bandit,B607,CWE-78,Starting a process with a partial executable path,"  125            if sys.platform == ""win32"":
+  126                subprocess.run([""explorer"", ""/select,"", str(path)], check=False)
+  127            elif sys.platform == ""darwin"":
+  128                subprocess.run([""open"", ""-R"", str(path)], check=False)
+  129            else:
+  130 >>             subprocess.run([""xdg-open"", str(path.parent)], check=False)
+  131            self._status_bar.show_message(f""Revealed {path.name} in file manager."", 3000)
+  132    
+  133        def _build_file_mime_data(self, path: Path) -> QMimeData:
+  134            mime_data = QMimeData()
+  135            mime_data.setUrls([QUrl.fromLocalFile(str(path))])",N,high,Fixed xdg-open command resolved from PATH in a desktop app with no user-controlled executable.
+V48,main.py,6,Bandit,B404,CWE-78,Consider possible security implications associated with the subprocess module.,"    1    import time
+    2    import datetime
+    3    import pygame
+    4    import sys
+    5    import os
+    6 >> import subprocess
+    7    import threading
+    8    import random
+    9    import math
+   10    import numpy as np # I didn't use some of these modules, Github Copilot imported them by 'random'
+   11    ",N,high,Import only.
+V49,_shared.py,447,Bandit,B110,CWE-703,"Try, Except, Pass detected.","  442                stat_result = ctx.nexus_fs.stat(path)
+  443                if stat_result:
+  444                    stat_size = stat_result.get(""st_size"") or stat_result.get(""size"", 0)
+  445                    if stat_size and stat_size > 0:
+  446                        return int(stat_size)
+  447 >>         except Exception:
+  448                pass
+  449    
+  450        # Issue 15A: Return 0 instead of reading full content
+  451        logger.debug(f""[FUSE-PERF] stat fallback: returning 0 for {path}"")
+  452        return 0",N,high,Stat size fallback returns 0 and does not hide a security error.
+V50,weatherfeature.py,39,Bandit,B113,CWE-400,Call to requests without timeout,"   34            location_id = self.fetch_locationID()
+   35            BASE_URL = ""http://dataservice.accuweather.com/currentconditions/v1/""
+   36            URL = BASE_URL + location_id + ""?apikey="" + self.API_KEY + ""&language=en-us&details=false""
+   37    
+   38            try:
+   39 >>             response = requests.get(URL)
+   40                response.raise_for_status()
+   41                data = response.json()
+   42                weather_text = data[0][""WeatherText""]
+   43                weather_icon = data[0][""WeatherIcon""]
+   44                temp = data[0][""Temperature""][""Metric""][""Value""]",N,low,Script-style weather lookup against a known API where a hang is only an inconvenience.

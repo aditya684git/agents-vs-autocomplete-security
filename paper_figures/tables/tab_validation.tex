@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Manual validation of 50 findings: false-positive rates and agreement between raters.}
+\label{tab:validation}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrl}
+\hline
+Subset & FP / $n$ & FP rate & 95\% CI \\
+\hline
+Agentic & 23/25 & 92.0\% & [75.0, 97.8] \\
+Autocomplete & 16/25 & 64.0\% & [44.5, 79.8] \\
+All & 39/50 & 78.0\% & [64.8, 87.2] \\
+\hline
+B311 (Bandit) & 9/12 & 75.0\% & -- \\
+B110 (Bandit) & 7/8 & 87.5\% & -- \\
+B603 (Bandit) & 3/5 & 60.0\% & -- \\
+\hline
+Cohen's $\kappa$ & 48/50 agree & 0.88 & [0.66, 1.00] \\
+\hline
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize FP: false positive (labelled N by the primary rater, whose labels are final). Wilson CIs. $\kappa$: agreement with a second rater, bootstrap CI (10,000 resamples).}
+\end{table}

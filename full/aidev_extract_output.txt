@@ -1,0 +1,30 @@
+﻿Skipped 29551 rows whose adding commit is a merge (message starts with 'Merge'); 27295 files had no other adding commit
+Candidate files: 10033
+agent
+Claude_Code     6431
+OpenAI_Codex    1815
+Copilot         1208
+Cursor           247
+Devin            242
+Google_Jules      90
+Not a pure new file: 0
+Cut-off diffs: 2
+Vendored paths (vendor/, third_party/, external/): 20
+Not valid Python 3.12 (ast.parse fails): 15
+Alembic migrations (from alembic import op): 125
+Files with signs of human authorship: 88 (list in authorship_exclusions.csv)
+signal
+author tag           78
+by-name statement    10
+For information, framework-generated headers still in the pool: 0
+Pool after all filters: 9783
+agent
+Claude_Code     6276
+OpenAI_Codex    1780
+Copilot         1163
+Devin            238
+Cursor           236
+Google_Jules      90
+Frozen queue order from full/aidev_review_queue/queue_index.csv: 156 of 160 queued files are still in the pool (details in queue_status.csv)
+Content review: walked to position 125 in seed order, excluded 3, kept 118
+Wrote 118 files to full\aidev_files/ (index in sample_index.csv)

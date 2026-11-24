@@ -1,0 +1,368 @@
+﻿            agent                      author                   committer                    pr_user  n_added_rows  additions_match_loc
+0     Claude_Code              robertDouglass              robertDouglass             robertDouglass             1                 True
+1     Claude_Code                  willpartcl                  willpartcl                 willpartcl             1                 True
+2    OpenAI_Codex                     bomzheg                     bomzheg                    bomzheg             1                 True
+3     Claude_Code               theagenticguy               theagenticguy              theagenticguy             1                 True
+4     Claude_Code                    Marigold                    Marigold                   Marigold             1                 True
+5     Claude_Code                     gotalab                     gotalab                    gotalab             1                 True
+6     Claude_Code                  classicrob                  classicrob                 classicrob             1                 True
+7     Claude_Code                        alok                        alok                       alok             1                 True
+8     Claude_Code               Shane Mattner               Shane Mattner              shanemmattner             2                 True
+9    OpenAI_Codex            OliverZhaohaibin            OliverZhaohaibin           OliverZhaohaibin             1                 True
+10    Claude_Code                  windoliver                    web-flow                elfenlieds7             1                 True
+11    Claude_Code                      DouweM                      DouweM                     DouweM             1                 True
+12    Claude_Code                 claude[bot]                    web-flow              MervinPraison             1                 True
+13    Claude_Code                   heshaofu2                      sunner                  heshaofu2             1                 True
+14    Claude_Code         github-actions[bot]         github-actions[bot]                claude[bot]             1                 True
+15        Copilot                     Copilot                     Copilot                    Copilot             1                 True
+16    Claude_Code                   MaxGhenis                   MaxGhenis                  MaxGhenis             1                 True
+17    Claude_Code                   AndyMik90                    web-flow                  AndyMik90             2                 True
+18        Copilot                     Copilot                     Copilot                    Copilot             1                 True
+19   OpenAI_Codex                ThomsenDrake                ThomsenDrake               ThomsenDrake             1                 True
+20    Claude_Code               torlando-tech               torlando-tech              torlando-tech             1                 True
+21   OpenAI_Codex                 Jackhammer9                 Jackhammer9                Jackhammer9             1                 True
+22        Copilot                     Copilot                     Copilot                    Copilot             1                 True
+23    Claude_Code                      Vikram                      Vikram             vikrammonish02             1                 True
+24    Claude_Code                    julienld                    julienld                   julienld             1                 True
+25    Claude_Code                  windoliver                  windoliver                 windoliver             1                 True
+26   OpenAI_Codex  Ishita Kamalkant Choudhary  Ishita Kamalkant Choudhary                ishitac1205             1                 True
+27    Claude_Code                        keon                        keon                       keon             1                 True
+28    Claude_Code                   nlebovits                   nlebovits                  nlebovits             1                 True
+29    Claude_Code                   r-marques                   r-marques                     aaitor             1                 True
+30    Claude_Code                  MilkClouds                  MilkClouds                 MilkClouds             1                 True
+31    Claude_Code                    vlordier                    vlordier                   vlordier             1                 True
+32    Claude_Code                     abrichr                     abrichr                    abrichr             1                 True
+33    Claude_Code                 IngmarVG-IB                 IngmarVG-IB                IngmarVG-IB             1                 True
+34   OpenAI_Codex                  Copyxyzinc                  Copyxyzinc                 Copyxyzinc             1                 True
+35    Claude_Code                  Mihir-Null                  Mihir-Null                 Mihir-Null             1                 True
+36   OpenAI_Codex               LucasErcolano               LucasErcolano              LucasErcolano             1                 True
+37    Claude_Code                  shido29200                  shido29200                 shido29200             1                 True
+38    Claude_Code                 DannyMac180                 DannyMac180                DannyMac180             1                 True
+39   OpenAI_Codex                 PedramNavid                 PedramNavid                PedramNavid             1                 True
+40   OpenAI_Codex                mysticaltech                mysticaltech               mysticaltech             1                 True
+41    Claude_Code                  Jai Bhagat                  Jai Bhagat                ChaiWithJai             1                 True
+42    Claude_Code                      simonw                      simonw                     simonw             1                 True
+43    Claude_Code            johnjosephhorton            johnjosephhorton           johnjosephhorton             1                 True
+44    Claude_Code                     GoosLab                     GoosLab                    GoosLab             1                 True
+45    Claude_Code                 krushnarout                 krushnarout                krushnarout             1                 True
+46    Claude_Code                      lee101                      lee101                     lee101             1                 True
+47    Claude_Code                 scottfrasso                 scottfrasso                scottfrasso             1                 True
+48    Claude_Code                        alok                        alok                       alok             1                 True
+49    Claude_Code                    julienld                    julienld                   julienld             1                 True
+50    Claude_Code                   topher-lo                   topher-lo                  topher-lo             1                 True
+51    Claude_Code                    miohtama                    miohtama                   miohtama             1                 True
+52   OpenAI_Codex                   rmusser01                   rmusser01                  rmusser01             1                 True
+53    Claude_Code                ajcasagrande                ajcasagrande               ajcasagrande             1                 True
+54   OpenAI_Codex                       A-G-O                       A-G-O                      A-G-O             1                 True
+55    Claude_Code               David Roberts               David Roberts                    dav-rob             1                 True
+56    Claude_Code                HyeockJinKim                HyeockJinKim               HyeockJinKim             1                 True
+57          Devin   devin-ai-integration[bot]   devin-ai-integration[bot]  devin-ai-integration[bot]             1                 True
+58    Claude_Code               jonsaadfalcon               jonsaadfalcon              jonsaadfalcon             1                 True
+59    Claude_Code                     mareurs                     mareurs                    mareurs             1                 True
+60    Claude_Code                     rfsbraz                     rfsbraz                    rfsbraz             1                 True
+61        Copilot                     Copilot                     Copilot                    Copilot             1                 True
+62    Claude_Code                   MaxGhenis                   MaxGhenis                  MaxGhenis             1                 True
+63          Devin   devin-ai-integration[bot]   devin-ai-integration[bot]  devin-ai-integration[bot]             1                 True
+64    Claude_Code                      Lennix                      Lennix                     sontiO             1                 True
+65    Claude_Code                  AlexCheema                  AlexCheema                 AlexCheema             1                 True
+66    Claude_Code                     sriumcp                    web-flow                    sriumcp             1                 True
+67    Claude_Code                    lmeyerov                    lmeyerov                   lmeyerov             1                 True
+68   OpenAI_Codex                       Nicxe                       Nicxe                      Nicxe             1                 True
+69    Claude_Code                    ma-anwar                    ma-anwar                   ma-anwar             1                 True
+70    Claude_Code                    paddymul                    paddymul                   paddymul             1                 True
+71         Cursor                 cursoragent                 cursoragent                       mfat             1                 True
+72    Claude_Code                       throb                       throb                      throb             1                 True
+73    Claude_Code              michaeljabbour              michaeljabbour             michaeljabbour             1                 True
+74   OpenAI_Codex            OliverZhaohaibin            OliverZhaohaibin           OliverZhaohaibin             1                 True
+75    Claude_Code                 danieldotnl                 danieldotnl                danieldotnl             1                 True
+76    Claude_Code                   MaxGhenis                   MaxGhenis              daphnehanse11             1                 True
+77    Claude_Code                 suryaiyer95                 suryaiyer95                suryaiyer95             1                 True
+78    Claude_Code                Mega-Gorilla                Mega-Gorilla               Mega-Gorilla             1                 True
+79    Claude_Code               niveshdandyan               niveshdandyan              niveshdandyan             1                 True
+80    Claude_Code                     rom1504                     rom1504                    rom1504             1                 True
+81    Claude_Code                   rmusser01                   rmusser01                  rmusser01             1                 True
+82    Claude_Code                    GenerQAQ                    GenerQAQ                   GenerQAQ             1                 True
+83    Claude_Code                kazuyo000207                kazuyo000207               kazuyo000207             1                 True
+84    Claude_Code                lwyBZss8924d                lwyBZss8924d               lwyBZss8924d             1                 True
+85    Claude_Code                  windoliver                    web-flow                 windoliver             1                 True
+86    Claude_Code                       leseb                       leseb                      leseb             1                 True
+87   Google_Jules      google-labs-jules[bot]      google-labs-jules[bot]     google-labs-jules[bot]             1                 True
+88    Claude_Code                       24601                       24601                      24601             1                 True
+89    Claude_Code                   Jeffallan                   Jeffallan                  Jeffallan             1                 True
+90    Claude_Code                   voidfreud                   voidfreud                  voidfreud             1                 True
+91    Claude_Code                    antocuni                    antocuni                   antocuni             1                 True
+92    Claude_Code               Complexity-ML               Complexity-ML              Complexity-ML             1                 True
+93    Claude_Code                  withsivram                  withsivram                 withsivram             1                 True
+94    Claude_Code           alexanderwanyoike           alexanderwanyoike          alexanderwanyoike             1                 True
+95   OpenAI_Codex            OliverZhaohaibin            OliverZhaohaibin           OliverZhaohaibin             1                 True
+96    Claude_Code                HyeockJinKim                HyeockJinKim               HyeockJinKim             1                 True
+97        Copilot                     Copilot                     Copilot                    Copilot             1                 True
+98    Claude_Code                      hammer                      hammer                     H-mmer             2                 True
+99    Claude_Code                   taobojlen                   taobojlen                  taobojlen             1                 True
+100   Claude_Code                      ayutaz                      ayutaz                     ayutaz             1                 True
+101   Claude_Code                       s-JoL                       s-JoL                      s-JoL             1                 True
+102   Claude_Code                Rogan-Inglis                Rogan-Inglis               Rogan-Inglis             1                 True
+103   Claude_Code                  Hecate0821                  Hecate0821                 Hecate0821             1                 True
+104  OpenAI_Codex                  MrJarnould                  MrJarnould                 MrJarnould             1                 True
+105   Claude_Code                     cleo-ia                     cleo-ia                    cleo-ia             1                 True
+106  OpenAI_Codex                  MuggleZzzH                  MuggleZzzH                 MuggleZzzH             1                 True
+107   Claude_Code                     eturino                     eturino                    eturino             1                 True
+108   Claude_Code                  windoliver                  windoliver                 windoliver             1                 True
+109   Claude_Code                 fabio-rovai                 fabio-rovai                fabio-rovai             1                 True
+110  OpenAI_Codex                Core2Quad777                Core2Quad777                  corequadz             1                 True
+111   Claude_Code                    LeDuySon                    LeDuySon                   LeDuySon             1                 True
+112       Copilot                     Copilot                     Copilot                    Copilot             1                 True
+113   Claude_Code                  windoliver                  windoliver                 windoliver             1                 True
+114   Claude_Code                    Marigold                    Marigold                   Marigold             1                 True
+115       Copilot                     Copilot                     Copilot                    Copilot             1                 True
+116        Cursor                 cursoragent                pierrevalade               pierrevalade             1                 True
+117   Claude_Code                   zhou-1314                   zhou-1314                  zhou-1314             1                 True
+
+matched rows: 118 of 118
+author != committer: 7
+
+Author by agent:
+agent         author                    
+Claude_Code   24601                         1
+              AlexCheema                    1
+              AndyMik90                     1
+              Complexity-ML                 1
+              DannyMac180                   1
+              David Roberts                 1
+              DouweM                        1
+              GenerQAQ                      1
+              GoosLab                       1
+              Hecate0821                    1
+              HyeockJinKim                  2
+              IngmarVG-IB                   1
+              Jai Bhagat                    1
+              Jeffallan                     1
+              LeDuySon                      1
+              Lennix                        1
+              Marigold                      2
+              MaxGhenis                     3
+              Mega-Gorilla                  1
+              Mihir-Null                    1
+              MilkClouds                    1
+              Rogan-Inglis                  1
+              Shane Mattner                 1
+              Vikram                        1
+              abrichr                       1
+              ajcasagrande                  1
+              alexanderwanyoike             1
+              alok                          2
+              antocuni                      1
+              ayutaz                        1
+              classicrob                    1
+              claude[bot]                   1
+              cleo-ia                       1
+              danieldotnl                   1
+              eturino                       1
+              fabio-rovai                   1
+              github-actions[bot]           1
+              gotalab                       1
+              hammer                        1
+              heshaofu2                     1
+              johnjosephhorton              1
+              jonsaadfalcon                 1
+              julienld                      2
+              kazuyo000207                  1
+              keon                          1
+              krushnarout                   1
+              lee101                        1
+              leseb                         1
+              lmeyerov                      1
+              lwyBZss8924d                  1
+              ma-anwar                      1
+              mareurs                       1
+              michaeljabbour                1
+              miohtama                      1
+              niveshdandyan                 1
+              nlebovits                     1
+              paddymul                      1
+              r-marques                     1
+              rfsbraz                       1
+              rmusser01                     1
+              robertDouglass                1
+              rom1504                       1
+              s-JoL                         1
+              scottfrasso                   1
+              shido29200                    1
+              simonw                        1
+              sriumcp                       1
+              suryaiyer95                   1
+              taobojlen                     1
+              theagenticguy                 1
+              throb                         1
+              topher-lo                     1
+              torlando-tech                 1
+              vlordier                      1
+              voidfreud                     1
+              willpartcl                    1
+              windoliver                    5
+              withsivram                    1
+              zhou-1314                     1
+Copilot       Copilot                       7
+Cursor        cursoragent                   2
+Devin         devin-ai-integration[bot]     2
+Google_Jules  google-labs-jules[bot]        1
+OpenAI_Codex  A-G-O                         1
+              Copyxyzinc                    1
+              Core2Quad777                  1
+              Ishita Kamalkant Choudhary    1
+              Jackhammer9                   1
+              LucasErcolano                 1
+              MrJarnould                    1
+              MuggleZzzH                    1
+              Nicxe                         1
+              OliverZhaohaibin              3
+              PedramNavid                   1
+              ThomsenDrake                  1
+              bomzheg                       1
+              mysticaltech                  1
+              rmusser01                     1
+
+Committer:
+committer
+Copilot                       7
+web-flow                      5
+OliverZhaohaibin              3
+MaxGhenis                     3
+windoliver                    3
+Marigold                      2
+alok                          2
+julienld                      2
+rmusser01                     2
+HyeockJinKim                  2
+devin-ai-integration[bot]     2
+robertDouglass                1
+willpartcl                    1
+bomzheg                       1
+theagenticguy                 1
+gotalab                       1
+classicrob                    1
+Shane Mattner                 1
+DouweM                        1
+sunner                        1
+github-actions[bot]           1
+ThomsenDrake                  1
+torlando-tech                 1
+Jackhammer9                   1
+Vikram                        1
+Ishita Kamalkant Choudhary    1
+keon                          1
+nlebovits                     1
+r-marques                     1
+MilkClouds                    1
+vlordier                      1
+abrichr                       1
+IngmarVG-IB                   1
+Copyxyzinc                    1
+Mihir-Null                    1
+LucasErcolano                 1
+shido29200                    1
+DannyMac180                   1
+PedramNavid                   1
+mysticaltech                  1
+Jai Bhagat                    1
+simonw                        1
+johnjosephhorton              1
+GoosLab                       1
+krushnarout                   1
+lee101                        1
+scottfrasso                   1
+topher-lo                     1
+miohtama                      1
+ajcasagrande                  1
+A-G-O                         1
+David Roberts                 1
+jonsaadfalcon                 1
+mareurs                       1
+rfsbraz                       1
+Lennix                        1
+AlexCheema                    1
+lmeyerov                      1
+Nicxe                         1
+ma-anwar                      1
+paddymul                      1
+cursoragent                   1
+throb                         1
+michaeljabbour                1
+danieldotnl                   1
+suryaiyer95                   1
+Mega-Gorilla                  1
+niveshdandyan                 1
+rom1504                       1
+GenerQAQ                      1
+kazuyo000207                  1
+lwyBZss8924d                  1
+leseb                         1
+google-labs-jules[bot]        1
+24601                         1
+Jeffallan                     1
+voidfreud                     1
+antocuni                      1
+Complexity-ML                 1
+withsivram                    1
+alexanderwanyoike             1
+hammer                        1
+taobojlen                     1
+ayutaz                        1
+s-JoL                         1
+Rogan-Inglis                  1
+Hecate0821                    1
+MrJarnould                    1
+cleo-ia                       1
+MuggleZzzH                    1
+eturino                       1
+fabio-rovai                   1
+Core2Quad777                  1
+LeDuySon                      1
+pierrevalade                  1
+zhou-1314                     1
+
+Author is an agent identity: 14
+Committer is an agent identity: 12
+Commit message has an AI trailer or mention: 76
+Any of the three: 89
+col_0         False  True 
+agent                     
+Claude_Code      12     77
+Copilot           0      7
+Cursor            0      2
+Devin             0      2
+Google_Jules      0      1
+OpenAI_Codex     17      0
+
+All commits in the 30 sampled PRs, authors: 1110
+author
+Ishita Kamalkant Choudhary    30
+hammer                        30
+cleo-ia                       30
+MilkClouds                    30
+sriumcp                       30
+johnjosephhorton              30
+kazuyo000207                  30
+ayutaz                        30
+Copilot                       29
+ThomsenDrake                  28
+GoosLab                       28
+heshaofu2                     26
+LeDuySon                      26
+Hecate0821                    25
+bomzheg                       24
+lmeyerov                      24
+rmusser01                     23
+Mihir-Null                    23
+robertDouglass                22
+scottfrasso                   22
+windoliver                    21
+sontiO                        21
+MaxGhenis                     20
+MrJarnould                    18
+alok                          18
+throb                         18
+24601                         17
+s-JoL                         17
+DouweM                        15
+taobojlen                     15

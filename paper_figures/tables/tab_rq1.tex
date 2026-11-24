@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{RQ1: Tests comparing agentic and autocomplete files.}
+\label{tab:rq1}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.8cm}llll}
+\hline
+Analysis & Statistic & $p$ & Effect & 95\% CI \\
+\hline
+Files with $\geq$1 finding & $\chi^2(1) = 12.80$ & 0.0003 & OR = 0.35 & [0.19, 0.63] \\
+Size-adjusted (logistic) & $z = -4.79$ & $<$0.0001 & aOR = 0.17 & [0.08, 0.35] \\
+Findings per KLOC & $U = 5176$ & $<$0.0001 & $r = -0.26$ & [$-$0.37, $-$0.14] \\
+\hline
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize OR: odds ratio, agentic vs autocomplete (Woolf CI); $\chi^2$ without continuity correction. aOR: OR adjusted for log(lines) (Wald $z$ and CI). $U$: Mann--Whitney; $r$: rank-biserial correlation (bootstrap CI, 10,000 resamples). $n = 118$ files per group.}
+\end{table}

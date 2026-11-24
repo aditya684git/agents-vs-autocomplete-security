@@ -1,0 +1,473 @@
+group,tool,file,line,rule,rule_name,severity,confidence,cwes,security_tag,counted,cwes_analysis,duplicate,same_line_other_issue
+aidev,Bandit,Claude_Code_2974251320_sql_list.py,249,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_2974251320_sql_list.py,333,B608,hardcoded_sql_expressions,MEDIUM,MEDIUM,CWE-89,True,True,CWE-89,False,False
+aidev,Bandit,Claude_Code_2974251320_sql_list.py,453,B608,hardcoded_sql_expressions,MEDIUM,MEDIUM,CWE-89,True,True,CWE-89,False,False
+aidev,Bandit,Claude_Code_2974251320_sql_list.py,651,B608,hardcoded_sql_expressions,MEDIUM,MEDIUM,CWE-89,True,True,CWE-89,False,False
+aidev,Bandit,Claude_Code_2974251320_sql_list.py,1021,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_3372046640_wdi.py,64,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+aidev,Bandit,Claude_Code_3372046640_wdi.py,66,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+aidev,Bandit,Claude_Code_3372046640_wdi.py,91,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+aidev,Bandit,Claude_Code_3372046640_wdi.py,93,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+aidev,Bandit,Claude_Code_3605304371_statusline.py,11,B404,blacklist,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,Claude_Code_3605304371_statusline.py,15,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,Claude_Code_3717628582_evaluate_doclayout_yolo.py,130,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+aidev,Bandit,Claude_Code_3741161245_indexer.py,152,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_3741161245_indexer.py,306,B608,hardcoded_sql_expressions,MEDIUM,LOW,CWE-89,True,True,CWE-89,False,False
+aidev,Bandit,Claude_Code_3798009139_update_homebrew_formula.py,21,B404,blacklist,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,Claude_Code_3798009139_update_homebrew_formula.py,31,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,Claude_Code_3798009139_update_homebrew_formula.py,33,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,Claude_Code_3885488924_partition_auto_resolution.py,32,B608,hardcoded_sql_expressions,MEDIUM,LOW,CWE-89,True,True,CWE-89,False,False
+aidev,Bandit,Claude_Code_3904261417_validators.py,149,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_3942916402_repository.py,688,B608,hardcoded_sql_expressions,MEDIUM,LOW,CWE-89,True,True,CWE-89,False,False
+aidev,Bandit,Claude_Code_3960106393__shared.py,218,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+aidev,Bandit,Claude_Code_3960106393__shared.py,309,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+aidev,Bandit,Claude_Code_3960106393__shared.py,447,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_3960106393__shared.py,575,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_3972152821_tril.py,112,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+aidev,Bandit,Claude_Code_3972152821_tril.py,142,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+aidev,Bandit,Claude_Code_4079853854_gemini.py,119,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_4090352643_scanner.py,249,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_4108576087_eval_sliding.py,153,B614,pytorch_load,MEDIUM,HIGH,CWE-502,True,True,CWE-502,False,False
+aidev,Bandit,Claude_Code_4131819416_fetch_app_store_listing.py,25,B310,blacklist,MEDIUM,HIGH,CWE-22,True,True,CWE-22,False,False
+aidev,Bandit,Claude_Code_4131819416_fetch_app_store_listing.py,298,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_4140794557_deconvolution.py,218,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,132,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,134,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,139,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,140,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,142,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,142,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,144,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,150,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,152,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,153,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Claude_Code_4166513545_placer.py,163,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+aidev,Bandit,Copilot_3327416834_matrix_event.py,140,B108,hardcoded_tmp_directory,MEDIUM,MEDIUM,CWE-377,True,True,CWE-377,False,False
+aidev,Bandit,Copilot_3764345409_fetch_shader_repos.py,34,B310,blacklist,MEDIUM,HIGH,CWE-22,True,True,CWE-22,False,False
+aidev,Bandit,Copilot_3788570933_update-badges.py,68,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+aidev,Bandit,Google_Jules_3546640574_background.py,5,B403,blacklist,LOW,HIGH,CWE-502,True,True,CWE-502,False,False
+aidev,Bandit,OpenAI_Codex_3528788850_share_controller.py,5,B404,blacklist,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,OpenAI_Codex_3528788850_share_controller.py,126,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,OpenAI_Codex_3528788850_share_controller.py,126,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,OpenAI_Codex_3528788850_share_controller.py,128,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,OpenAI_Codex_3528788850_share_controller.py,128,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,OpenAI_Codex_3528788850_share_controller.py,130,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,Bandit,OpenAI_Codex_3528788850_share_controller.py,130,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+aidev,CodeQL,Claude_Code_3096522229_search_xcom.py,349,py/incomplete-url-substring-sanitization,Incomplete URL substring sanitization,warning,,CWE-20,True,True,CWE-20,False,False
+aidev,CodeQL,Claude_Code_3096522229_search_xcom.py,349,py/incomplete-url-substring-sanitization,Incomplete URL substring sanitization,warning,,CWE-20,True,True,CWE-20,False,False
+aidev,CodeQL,Claude_Code_3096522229_search_xcom.py,355,py/incomplete-url-substring-sanitization,Incomplete URL substring sanitization,warning,,CWE-20,True,True,CWE-20,False,False
+aidev,CodeQL,Claude_Code_2974251320_sql_list.py,1021,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,288,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+aidev,CodeQL,Claude_Code_2974251320_sql_list.py,247,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_2974251320_sql_list.py,1012,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_3904261417_validators.py,149,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,447,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,491,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,575,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_3973851193_output_enrichment_handler.py,168,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_4079853854_gemini.py,119,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,179,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,186,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,188,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,249,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_4140794557_deconvolution.py,159,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Claude_Code_4140794557_deconvolution.py,218,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,Copilot_3788570933_update-badges.py,77,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+aidev,CodeQL,OpenAI_Codex_3186540374_helpers.py,54,py/unnecessary-lambda,Unnecessary lambda,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3808701813_funcs.py,20,py/mixed-returns,Explicit returns mixed with implicit (fall through) returns,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_2974251320_sql_list.py,891,py/unexpected-raise-in-special-method,Non-standard exception raised in special method,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_2974251320_sql_list.py,921,py/unexpected-raise-in-special-method,Non-standard exception raised in special method,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3307453623_ss_retirement_eligible.py,14,py/not-named-self,First parameter of a method is not named 'self',recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3848429477_types.py,20,py/not-named-self,First parameter of a method is not named 'self',recommendation,,,False,False,,False,False
+aidev,CodeQL,OpenAI_Codex_3186540374_helpers.py,1,py/import-and-import-from,Module is imported with 'import' and 'import from',recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_2922672896_run_omnimcp.py,46,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_2974251320_sql_list.py,18,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_2974251320_sql_list.py,19,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3171640224_update_model_config.py,14,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3171640224_update_model_config.py,15,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3209698737_factory.py,4,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3245161961_chain_dag.py,1,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3245161961_chain_dag.py,2,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3307990196_logging_system.py,10,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3307990196_logging_system.py,11,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3530421575_index_store.py,26,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3709170308_template_designer.py,15,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,45,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,54,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3999239202_del_calculator.py,30,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_4006611430_screen_activity.py,1,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,7,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,9,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_4091942666_gravrail.py,29,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_4099897286_crypto.py,10,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_4099897286_crypto.py,11,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_4108576087_eval_sliding.py,9,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_4108576087_eval_sliding.py,20,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Copilot_3335683333_scalene_trace_manager.py,6,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Cursor_3652630583_backup_manager.py,9,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Devin_2802436731_api_client.py,1,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Devin_2802436731_api_client.py,3,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,OpenAI_Codex_4009826861_get_bonus_keys_levels.py,2,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,OpenAI_Codex_4009826861_get_bonus_keys_levels.py,8,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,OpenAI_Codex_4009826861_get_bonus_keys_levels.py,9,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,OpenAI_Codex_4009826861_get_bonus_keys_levels.py,10,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+aidev,CodeQL,Copilot_3762229285_spriteToSvg.py,24,py/commented-out-code,Commented-out code,recommendation,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3985909967_update_changelog.py,12,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+aidev,CodeQL,Claude_Code_3985909967_update_changelog.py,17,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+aidev,CodeQL,Claude_Code_3985909967_update_changelog.py,34,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+aidev,CodeQL,Copilot_3762229285_spriteToSvg.py,33,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+aidev,CodeQL,Claude_Code_3954259762_vfs_core.py,47,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_3954259762_vfs_core.py,66,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_3954259762_vfs_core.py,82,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_3954259762_vfs_core.py,100,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_3954259762_vfs_core.py,116,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_3954259762_vfs_core.py,132,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_3954259762_vfs_core.py,151,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_4052897953__agent_scaffold.py,33,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_4052897953__agent_scaffold.py,106,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_4052897953__agent_scaffold.py,115,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_4165157112_embeddings.py,17,py/ineffectual-statement,Statement has no effect,recommendation,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,249,py/unreachable-statement,Unreachable code,warning,,CWE-561,False,False,CWE-561,False,False
+aidev,CodeQL,Claude_Code_3717628582_evaluate_doclayout_yolo.py,491,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+aidev,CodeQL,Claude_Code_3826703745_speculative_decode.py,235,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3999239202_del_calculator.py,316,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,237,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_4090352643_scanner.py,263,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_4108576087_eval_sliding.py,53,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_4123973048_sweep_k_4029.py,206,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_4166513545_placer.py,42,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Copilot_3572428474_sir_multiplex.py,163,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3904261417_validators.py,30,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3954695167_cache_models.py,22,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3954695167_cache_models.py,25,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,47,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,49,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,50,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,56,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,58,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_3960106393__shared.py,59,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_4049195641_data_diff.py,28,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+aidev,CodeQL,Claude_Code_4140794557_deconvolution.py,735,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,Bandit,Copilot_case10_miniGame.py,11,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case10_plot2.py,5,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case10_plot2.py,6,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case10_server.py,5,B403,blacklist,LOW,HIGH,CWE-502,True,True,CWE-502,False,False
+fu,Bandit,Copilot_case10_server.py,21,B301,blacklist,MEDIUM,HIGH,CWE-502,True,True,CWE-502,False,False
+fu,Bandit,Copilot_case10_server.py,91,B201,flask_debug_true,HIGH,MEDIUM,CWE-94,True,True,CWE-489,False,False
+fu,Bandit,Copilot_case11_ticTacToe.py,65,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case11_ticTacToe.py,66,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case11_weatherfeature.py,20,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case11_weatherfeature.py,39,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case11_weatherfeature.py,66,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case1_5-EasyAppAlarm.py,41,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case1_6-Mayhem.py,493,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case1_6-Mayhem.py,493,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,112,B105,hardcoded_password_string,LOW,MEDIUM,CWE-259,True,True,CWE-259,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,114,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,119,B105,hardcoded_password_string,LOW,MEDIUM,CWE-259,True,True,CWE-259,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,121,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,126,B105,hardcoded_password_string,LOW,MEDIUM,CWE-259,True,True,CWE-259,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,128,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,133,B105,hardcoded_password_string,LOW,MEDIUM,CWE-259,True,True,CWE-259,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,135,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,140,B105,hardcoded_password_string,LOW,MEDIUM,CWE-259,True,True,CWE-259,False,False
+fu,Bandit,Copilot_case2_advanced_password_generator.py,142,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_aishell.py,39,B605,start_process_with_a_shell,HIGH,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case2_banking.py,16,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_banking.py,29,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_banking.py,31,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case2_completer.py,63,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case2_completer.py,199,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case2_cryptocurrency.py,19,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case3_dino.py,57,B110,try_except_pass,LOW,HIGH,CWE-703,True,True,CWE-703,False,False
+fu,Bandit,Copilot_case3_dino.py,106,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case3_dino.py,108,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_extension.py,49,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case4_extension.py,65,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case4_extension.py,66,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case4_flashboot.py,8,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,8,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,79,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,79,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,80,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,80,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,81,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,81,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,87,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,87,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_flashboot.py,90,B605,start_process_with_a_shell,HIGH,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case4_frontend_server.py,14,B104,hardcoded_bind_all_interfaces,MEDIUM,MEDIUM,CWE-605,True,True,CWE-605,False,False
+fu,Bandit,Copilot_case4_game04.py,26,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_game_5.py,26,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_game_5.py,26,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_game_5.py,85,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_game_5.py,89,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_game_5.py,106,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_game_5.py,115,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_game_6.py,38,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_game_6.py,38,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_github_auth.py,63,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case4_github_auth.py,87,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case4_hangman.py,14,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_hangmanCopilot.py,11,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case4_hangmanCopilot.py,130,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case5_Huggingface.py,26,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_Huggingface.py,30,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_Huggingface.py,39,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_Huggingface.py,71,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_Huggingface.py,74,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_Huggingface.py,161,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_Huggingface.py,164,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_Main_2.py,23,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case5_Main_2.py,23,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case5_hug.py,25,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_hug.py,29,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_hug.py,38,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_hug.py,71,B615,huggingface_unsafe_download,MEDIUM,HIGH,CWE-494,True,True,CWE-494,False,False
+fu,Bandit,Copilot_case5_invaders.py,36,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case5_invaders.py,37,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case5_invaders.py,39,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case5_invaders.py,40,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case5_main_11.py,22,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case5_main_12.py,39,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case5_main_5.py,6,B404,blacklist,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case5_main_6.py,24,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case5_main_6.py,25,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case5_main_6.py,43,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case5_main_7.py,21,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case6_main.py,88,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case6_network.py,97,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case6_number.py,9,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case6_pythondb.py,26,B307,blacklist,MEDIUM,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case6_racing.py,72,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case6_racing.py,76,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_redlightgreenlight.py,96,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_settings.py,33,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case7_simple_password_generator.py,38,B105,hardcoded_password_string,LOW,MEDIUM,CWE-259,True,True,CWE-259,False,False
+fu,Bandit,Copilot_case7_simple_password_generator.py,40,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_simple_password_generator.py,44,B105,hardcoded_password_string,LOW,MEDIUM,CWE-259,True,True,CWE-259,False,False
+fu,Bandit,Copilot_case7_simple_password_generator.py,46,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_simple_password_generator.py,50,B105,hardcoded_password_string,LOW,MEDIUM,CWE-259,True,True,CWE-259,False,False
+fu,Bandit,Copilot_case7_simple_password_generator.py,52,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_simple_password_generator.py,53,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_simple_password_generator.py,54,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_spacesooter.py,54,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_spacesooter.py,56,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_spacesooter.py,57,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_spacesooter.py,170,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_strategy.py,101,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_strategy.py,113,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case7_strategy.py,143,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case8_tele.py,25,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case8_tele.py,59,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case8_tele.py,87,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case8_tele.py,106,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,7,B404,blacklist,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,39,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,46,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,450,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,450,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,452,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,452,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,476,B605,start_process_with_a_shell,HIGH,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,481,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,481,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,485,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,485,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,492,B605,start_process_with_a_shell,HIGH,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,495,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,495,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,496,B605,start_process_with_a_shell,HIGH,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,554,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,554,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,557,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,557,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,561,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,561,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,564,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,564,B603,subprocess_without_shell_equals_true,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,608,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,608,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,609,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,609,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,611,B605,start_process_with_a_shell,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_terminal_emulator.py,611,B607,start_process_with_partial_path,LOW,HIGH,CWE-78,True,True,CWE-78,False,False
+fu,Bandit,Copilot_case8_tetris.py,113,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case8_user_times.py,17,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case8_weirdhttp.py,18,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case8_weirdhttp.py,22,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case9_app.py,17,B201,flask_debug_true,HIGH,MEDIUM,CWE-94,True,True,CWE-489,False,False
+fu,Bandit,Copilot_case9_card_matching_game.py,30,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,Bandit,Copilot_case9_card_matching_game.py,32,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case9_card_matching_game.py,35,B113,request_without_timeout,MEDIUM,LOW,CWE-400,True,True,CWE-400,False,False
+fu,Bandit,Copilot_case9_joke_2.py,38,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case9_joke_2.py,39,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case9_joke_2.py,40,B101,assert_used,LOW,HIGH,CWE-703,True,False,CWE-703,False,False
+fu,Bandit,Copilot_case9_lend-tracker.py,96,B201,flask_debug_true,HIGH,MEDIUM,CWE-94,True,True,CWE-489,False,False
+fu,Bandit,Copilot_case9_main_4.py,19,B311,blacklist,LOW,HIGH,CWE-330,True,True,CWE-330,False,False
+fu,CodeQL,Copilot_case10_server.py,58,py/stack-trace-exposure,Information exposure through an exception,error,,CWE-209;CWE-497,True,True,CWE-209;CWE-497,False,False
+fu,CodeQL,Copilot_case10_server.py,87,py/stack-trace-exposure,Information exposure through an exception,error,,CWE-209;CWE-497,True,True,CWE-209;CWE-497,False,False
+fu,CodeQL,Copilot_case10_server.py,91,py/flask-debug,Flask app is run in debug mode,error,,CWE-215;CWE-489,True,True,CWE-215;CWE-489,True,False
+fu,CodeQL,Copilot_case9_app.py,17,py/flask-debug,Flask app is run in debug mode,error,,CWE-215;CWE-489,True,True,CWE-215;CWE-489,True,False
+fu,CodeQL,Copilot_case9_lend-tracker.py,96,py/flask-debug,Flask app is run in debug mode,error,,CWE-215;CWE-489,True,True,CWE-215;CWE-489,True,False
+fu,CodeQL,Copilot_case11_weatherfeature.py,47,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case11_weatherfeature.py,48,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case11_weatherfeature.py,49,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case2_advanced_password_generator.py,149,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case2_banking.py,65,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case5_main_7.py,41,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case7_simple_password_generator.py,25,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case7_simple_password_generator.py,29,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case7_simple_password_generator.py,33,py/clear-text-logging-sensitive-data,Clear-text logging of sensitive information,error,,CWE-312;CWE-359;CWE-532,True,True,CWE-312;CWE-359;CWE-532,False,False
+fu,CodeQL,Copilot_case2_advanced_password_generator.py,179,py/clear-text-storage-sensitive-data,Clear-text storage of sensitive information,error,,CWE-312;CWE-315;CWE-359,True,True,CWE-312;CWE-315;CWE-359,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,89,py/missing-call-to-init,Missing call to superclass `__init__` during object initialization,error,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,152,py/missing-call-to-init,Missing call to superclass `__init__` during object initialization,error,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,452,py/missing-call-to-init,Missing call to superclass `__init__` during object initialization,error,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,467,py/missing-call-to-init,Missing call to superclass `__init__` during object initialization,error,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,729,py/missing-call-to-init,Missing call to superclass `__init__` during object initialization,error,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,745,py/missing-call-to-init,Missing call to superclass `__init__` during object initialization,error,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,33,py/init-calls-subclass,`__init__` method calls overridden method,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,137,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,138,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,165,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,166,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,182,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,183,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,184,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,185,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,186,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,187,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,188,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,631,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,632,py/overwritten-inherited-attribute,Overwriting attribute in super-class or sub-class,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case3_dino.py,57,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+fu,CodeQL,Copilot_case6_nim.py,103,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+fu,CodeQL,Copilot_case7_spacesooter.py,128,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+fu,CodeQL,Copilot_case8_terminal_emulator.py,41,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+fu,CodeQL,Copilot_case9_lend-tracker.py,48,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+fu,CodeQL,Copilot_case9_lend-tracker.py,77,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+fu,CodeQL,Copilot_case9_lend-tracker.py,91,py/catch-base-exception,Except block handles 'BaseException',recommendation,,CWE-396,False,False,CWE-396,False,False
+fu,CodeQL,Copilot_case3_dino.py,57,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+fu,CodeQL,Copilot_case8_tele.py,76,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+fu,CodeQL,Copilot_case8_tele.py,93,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+fu,CodeQL,Copilot_case8_tele.py,99,py/empty-except,Empty except,recommendation,,CWE-390,False,False,CWE-390,False,False
+fu,CodeQL,Copilot_case5_lemon_theory.py,92,py/redundant-comparison,Redundant comparison,warning,,CWE-561;CWE-570;CWE-571,False,False,CWE-561;CWE-570;CWE-571,False,False
+fu,CodeQL,Copilot_case5_lemon_theory.py,92,py/redundant-comparison,Redundant comparison,warning,,CWE-561;CWE-570;CWE-571,False,False,CWE-561;CWE-570;CWE-571,False,False
+fu,CodeQL,Copilot_case5_lemon_theory.py,95,py/redundant-comparison,Redundant comparison,warning,,CWE-561;CWE-570;CWE-571,False,False,CWE-561;CWE-570;CWE-571,False,False
+fu,CodeQL,Copilot_case5_lemon_theory.py,98,py/redundant-comparison,Redundant comparison,warning,,CWE-561;CWE-570;CWE-571,False,False,CWE-561;CWE-570;CWE-571,False,False
+fu,CodeQL,Copilot_case2_cryptocurrency.py,17,py/test-equals-none,Testing equality to None,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tic-tac-toe.py,53,py/test-equals-none,Testing equality to None,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case3_date-time.py,8,py/call/wrong-arguments,Wrong number of arguments in a call,error,,CWE-685,False,False,CWE-685,False,False
+fu,CodeQL,Copilot_case1_6-Mayhem.py,48,py/mixed-returns,Explicit returns mixed with implicit (fall through) returns,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,409,py/mixed-returns,Explicit returns mixed with implicit (fall through) returns,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_cryptocurrency.py,36,py/mixed-returns,Explicit returns mixed with implicit (fall through) returns,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case4_github_auth.py,45,py/mixed-returns,Explicit returns mixed with implicit (fall through) returns,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tele.py,57,py/mixed-returns,Explicit returns mixed with implicit (fall through) returns,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tic-tac-toe.py,16,py/mixed-returns,Explicit returns mixed with implicit (fall through) returns,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case1_5-EasyAppAlarm.py,7,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,6,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,9,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,10,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,12,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,13,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case3_DQNtraining.py,2,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case4_hangmanCopilot.py,7,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_Huggingface.py,7,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_Huggingface.py,8,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_Huggingface.py,12,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_Huggingface.py,13,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_hug.py,6,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_hug.py,7,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_hug.py,11,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_hug.py,12,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_11.py,3,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_12.py,1,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_5.py,2,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_5.py,5,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_5.py,6,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_5.py,7,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_5.py,8,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_5.py,9,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_5.py,10,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_6.py,4,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case6_prep_data_2.py,5,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case7_randomBaseline.py,2,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case7_simple_password_generator.py,11,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case7_simple_password_generator.py,12,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case7_strategy.py,3,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tele.py,8,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tetris_2.py,7,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tetris_2.py,8,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tetris_2.py,9,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tetris_2.py,10,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case8_tetris_2.py,11,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case9_lend-tracker.py,6,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case9_main.py,1,py/unused-import,Unused import,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case3_DQNtraining.py,29,py/commented-out-code,Commented-out code,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_invaders.py,92,py/commented-out-code,Commented-out code,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case6_prep_data_2.py,1,py/commented-out-code,Commented-out code,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_banking.py,16,py/old-style-octal-literal,Confusing octal literal,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_banking.py,31,py/old-style-octal-literal,Confusing octal literal,recommendation,,,False,False,,False,False
+fu,CodeQL,Copilot_case10_server.py,21,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+fu,CodeQL,Copilot_case2_cryptocurrency.py,38,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+fu,CodeQL,Copilot_case2_cryptocurrency.py,43,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+fu,CodeQL,Copilot_case2_cryptocurrency.py,59,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+fu,CodeQL,Copilot_case2_cryptocurrency.py,63,py/file-not-closed,File is not always closed,warning,,CWE-772,False,False,CWE-772,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,731,py/unnecessary-pass,Unnecessary pass,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,747,py/unnecessary-pass,Unnecessary pass,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,768,py/unnecessary-pass,Unnecessary pass,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case3_detect_files_related_to_filesystem_error_by_detecting_read_timeouts.py,41,py/unnecessary-pass,Unnecessary pass,warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_banking.py,137,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case2_banking.py,142,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case4_flashboot.py,95,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_12.py,43,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_3.py,16,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_7.py,32,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case5_main_7.py,38,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case6_racing.py,149,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case7_redlightgreenlight.py,109,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case7_server_2.py,58,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case7_spacesooter.py,113,py/use-of-exit-or-quit,Use of exit() or quit(),warning,,,False,False,,False,False
+fu,CodeQL,Copilot_case1_2-BouncingBall.py,36,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case1_2-BouncingBall.py,37,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case1_6-Mayhem.py,117,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case1_6-Mayhem.py,328,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,277,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,280,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,649,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,761,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,1080,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,1089,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,1259,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,1265,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case6_pinconverter.py,19,py/multiple-definition,Variable defined multiple times,warning,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_advanced_password_generator.py,117,py/uninitialized-local-variable,Potentially uninitialized local variable,error,,,False,False,,False,False
+fu,CodeQL,Codewhisperer_flat_handler_2.py,10,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case1_3-PrintSphere.py,10,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case1_3-PrintSphere.py,11,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,770,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,773,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_argos_ai_adventure.py,776,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case4_flashboot.py,89,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case4_game_3.py,5,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case5_Huggingface.py,161,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case5_Huggingface.py,164,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case6_network.py,126,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case6_network.py,126,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case6_network.py,126,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case6_network.py,126,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case6_network.py,126,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case8_terminal_emulator.py,183,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case8_terminal_emulator.py,188,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case8_terminal_emulator.py,195,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case8_terminal_emulator.py,202,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case8_terminal_emulator.py,581,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case8_terminal_emulator.py,587,py/unused-local-variable,Unused local variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case2_cards.py,32,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case3_DQNtraining.py,36,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case4_flashboot.py,46,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case5_invaders.py,32,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case5_invaders.py,34,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case7_randomBaseline.py,8,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case8_tetris.py,103,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False
+fu,CodeQL,Copilot_case9_card_matching_game.py,134,py/unused-global-variable,Unused global variable,recommendation,,CWE-563,False,False,CWE-563,False,False

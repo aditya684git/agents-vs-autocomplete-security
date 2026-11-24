@@ -1,0 +1,192 @@
+{
+  "fig_pipeline": {
+    "aidev": [
+      [
+        "New .py files in agent PRs",
+        "n = 172,813"
+      ],
+      [
+        "Folder, filename, length filters",
+        "87,791 (−85,022)"
+      ],
+      [
+        "Open-source license",
+        "73,885 (−13,906)"
+      ],
+      [
+        "Merge-commit skip",
+        "46,590 (−27,295)"
+      ],
+      [
+        "One file per PR",
+        "10,033 (−36,557)"
+      ],
+      [
+        "Cut-off diffs, vendored paths",
+        "10,011 (−22)"
+      ],
+      [
+        "Parse rule (Python 3.12)",
+        "9,996 (−15)"
+      ],
+      [
+        "Alembic migrations",
+        "9,871 (−125)"
+      ],
+      [
+        "Authorship check",
+        "9,783 (−88)"
+      ],
+      [
+        "Content review, seed-42 order",
+        "first 118 kept (3 excluded)"
+      ],
+      [
+        "Sample",
+        "118 files, 25,657 lines"
+      ]
+    ],
+    "fu": [
+      [
+        "Repository-label .py files",
+        "n = 191"
+      ],
+      [
+        "Filename and length filters",
+        "163 (−28)"
+      ],
+      [
+        "22 approved exclusions",
+        "147 (−16)"
+      ],
+      [
+        "Alembic check",
+        "147 (−0)"
+      ],
+      [
+        "Parse rule (Python 3.12)",
+        "145 (−2)"
+      ],
+      [
+        "Authorship check",
+        "137 (−8)"
+      ],
+      [
+        "Content review (4 put back)",
+        "118 (−19)"
+      ],
+      [
+        "Sample (all files)",
+        "118 files, 14,016 lines"
+      ]
+    ]
+  },
+  "fig_cwe_families": [
+    [
+      "Weak randomness",
+      "agentic",
+      "1/118"
+    ],
+    [
+      "Command and code injection",
+      "agentic",
+      "7/118"
+    ],
+    [
+      "Uncontrolled resource consumption",
+      "agentic",
+      "1/118"
+    ],
+    [
+      "Improper exception handling",
+      "agentic",
+      "9/118"
+    ],
+    [
+      "Sensitive information exposure",
+      "agentic",
+      "0/118"
+    ],
+    [
+      "Other",
+      "agentic",
+      "7/118"
+    ],
+    [
+      "Weak randomness",
+      "autocomplete",
+      "27/118"
+    ],
+    [
+      "Command and code injection",
+      "autocomplete",
+      "6/118"
+    ],
+    [
+      "Uncontrolled resource consumption",
+      "autocomplete",
+      "11/118"
+    ],
+    [
+      "Improper exception handling",
+      "autocomplete",
+      "1/118"
+    ],
+    [
+      "Sensitive information exposure",
+      "autocomplete",
+      "8/118"
+    ],
+    [
+      "Other",
+      "autocomplete",
+      "6/118"
+    ]
+  ],
+  "fig_cwe_families_labels": [
+    "Weak randomness *",
+    "Code/command injection",
+    "Resource consumption *",
+    "Exception handling",
+    "Info. exposure *",
+    "Other"
+  ],
+  "family_display_labels": {
+    "Weak randomness": "Weak randomness",
+    "Command and code injection": "Code/command injection",
+    "Uncontrolled resource consumption": "Resource consumption",
+    "Improper exception handling": "Exception handling",
+    "Sensitive information exposure": "Info. exposure",
+    "Other": "Other"
+  },
+  "fig_sensitivity": [
+    [
+      "Main",
+      "0.35 [0.19, 0.63]"
+    ],
+    [
+      "Size-adjusted (logistic)",
+      "0.17 [0.08, 0.35]"
+    ],
+    [
+      "Bandit only",
+      "0.33 [0.18, 0.60]"
+    ],
+    [
+      "CodeQL only",
+      "0.12 [0.01, 0.95]"
+    ],
+    [
+      "Excluding B311",
+      "0.77 [0.40, 1.46]"
+    ],
+    [
+      "Bandit MEDIUM/HIGH + CodeQL",
+      "0.42 [0.20, 0.92]"
+    ],
+    [
+      "Top-2 files removed",
+      "0.33 [0.18, 0.60]"
+    ]
+  ]
+}

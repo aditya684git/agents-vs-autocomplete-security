@@ -1,0 +1,380 @@
+{
+  "alpha": 0.05,
+  "seed": 42,
+  "n_boot": 10000,
+  "n_perm": 10000,
+  "n": {
+    "agentic": 118,
+    "autocomplete": 118
+  },
+  "rq1_main": {
+    "table": [
+      [
+        22,
+        96
+      ],
+      [
+        47,
+        71
+      ]
+    ],
+    "test": "Pearson chi-square (no continuity correction)",
+    "stat": 12.800485984552633,
+    "df": 1,
+    "p": 0.0003465293213988293,
+    "min_expected": 34.5,
+    "or": 0.34618794326241137,
+    "or_lo": 0.19151781229239417,
+    "or_hi": 0.6257699512423789,
+    "haldane": false
+  },
+  "rq1_logistic": {
+    "aor": 0.16922397155576996,
+    "lo": 0.08180810394656858,
+    "hi": 0.35004787016958117,
+    "p": 1.663896707406249e-06,
+    "z": -4.790471724336708,
+    "b_loglines": 0.8159882976901675,
+    "p_loglines": 7.655274825673053e-06,
+    "converged": true,
+    "n": 236,
+    "note": ""
+  },
+  "rq1_mannwhitney": {
+    "U": 5176.0,
+    "p": 2.262321261309169e-05,
+    "r": -0.25653547831083023,
+    "r_lo": -0.3730249928181557,
+    "r_hi": -0.1420532892846884,
+    "agentic": {
+      "n": 118,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "mean": 2.6615053652777796,
+      "share_zero": 0.8135593220338984
+    },
+    "autocomplete": {
+      "n": 118,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 13.810133528443389,
+      "mean": 12.715169388052734,
+      "share_zero": 0.6016949152542372
+    }
+  },
+  "rq2_families": [
+    {
+      "family": "Weak randomness",
+      "cwes": [
+        "CWE-330"
+      ],
+      "agentic_files": 1,
+      "agentic_n": 118,
+      "autocomplete_files": 27,
+      "autocomplete_n": 118,
+      "fisher_p": 4.511708226152539e-08,
+      "or": 0.029097739102630943,
+      "or_lo": 0.0006977917335513467,
+      "or_hi": 0.18339880252188032,
+      "holm_p": 2.7070249356915235e-07
+    },
+    {
+      "family": "Command and code injection",
+      "cwes": [
+        "CWE-78",
+        "CWE-89",
+        "CWE-94"
+      ],
+      "agentic_files": 7,
+      "agentic_n": 118,
+      "autocomplete_files": 6,
+      "autocomplete_n": 118,
+      "fisher_p": 1.0,
+      "or": 1.1763650691114733,
+      "or_lo": 0.3269740091552893,
+      "or_hi": 4.381289668414306,
+      "holm_p": 1.0
+    },
+    {
+      "family": "Uncontrolled resource consumption",
+      "cwes": [
+        "CWE-400"
+      ],
+      "agentic_files": 1,
+      "agentic_n": 118,
+      "autocomplete_files": 11,
+      "autocomplete_n": 118,
+      "fisher_p": 0.00517909937517715,
+      "or": 0.08378208568777865,
+      "or_lo": 0.001915551016619417,
+      "or_hi": 0.593953551341169,
+      "holm_p": 0.02589549687588575
+    },
+    {
+      "family": "Improper exception handling",
+      "cwes": [
+        "CWE-703"
+      ],
+      "agentic_files": 9,
+      "agentic_n": 118,
+      "autocomplete_files": 1,
+      "autocomplete_n": 118,
+      "fisher_p": 0.01893424367873489,
+      "or": 9.59061392263618,
+      "or_lo": 1.2922228565697111,
+      "or_hi": 426.9658156028252,
+      "holm_p": 0.05680273103620467
+    },
+    {
+      "family": "Sensitive information exposure",
+      "cwes": [
+        "CWE-209",
+        "CWE-215",
+        "CWE-312",
+        "CWE-315",
+        "CWE-359",
+        "CWE-489",
+        "CWE-497",
+        "CWE-532"
+      ],
+      "agentic_files": 0,
+      "agentic_n": 118,
+      "autocomplete_files": 8,
+      "autocomplete_n": 118,
+      "fisher_p": 0.006911352816394688,
+      "or": 0.0,
+      "or_lo": 0.0,
+      "or_hi": 0.5635408545091849,
+      "holm_p": 0.02764541126557875
+    },
+    {
+      "family": "Other",
+      "cwes": [
+        "CWE-20",
+        "CWE-22",
+        "CWE-259",
+        "CWE-377",
+        "CWE-494",
+        "CWE-502",
+        "CWE-605"
+      ],
+      "agentic_files": 7,
+      "agentic_n": 118,
+      "autocomplete_files": 6,
+      "autocomplete_n": 118,
+      "fisher_p": 1.0,
+      "or": 1.1763650691114733,
+      "or_lo": 0.3269740091552893,
+      "or_hi": 4.381289668414306,
+      "holm_p": 1.0
+    }
+  ],
+  "rq2_permutation": {
+    "stat": 51.2993214064246,
+    "p": 9.999000099990002e-05
+  },
+  "sensitivity": [
+    {
+      "analysis": "Main (both tools, duplicates merged)",
+      "outcome": "any_finding",
+      "table": [
+        [
+          22,
+          96
+        ],
+        [
+          47,
+          71
+        ]
+      ],
+      "test": "Pearson chi-square (no continuity correction)",
+      "stat": 12.800485984552633,
+      "p": 0.0003465293213988293,
+      "or": 0.34618794326241137,
+      "or_lo": 0.19151781229239417,
+      "or_hi": 0.6257699512423789,
+      "haldane": false,
+      "aor": 0.16922397155576996,
+      "aor_lo": 0.08180810394656858,
+      "aor_hi": 0.35004787016958117,
+      "aor_p": 1.663896707406249e-06,
+      "aor_note": ""
+    },
+    {
+      "analysis": "Bandit only",
+      "outcome": "any_bandit",
+      "table": [
+        [
+          21,
+          97
+        ],
+        [
+          47,
+          71
+        ]
+      ],
+      "test": "Pearson chi-square (no continuity correction)",
+      "stat": 13.964985994397761,
+      "p": 0.0001862470527297565,
+      "or": 0.32704540469401183,
+      "or_lo": 0.1797309439584097,
+      "or_hi": 0.5951045177630657,
+      "haldane": false,
+      "aor": 0.1632186055918989,
+      "aor_lo": 0.07858559935792073,
+      "aor_hi": 0.3389973917489597,
+      "aor_p": 1.1692081645952822e-06,
+      "aor_note": ""
+    },
+    {
+      "analysis": "CodeQL only (security-tagged)",
+      "outcome": "any_codeql",
+      "table": [
+        [
+          1,
+          117
+        ],
+        [
+          8,
+          110
+        ]
+      ],
+      "test": "Fisher's exact",
+      "stat": null,
+      "p": 0.03552677851234463,
+      "or": 0.11752136752136752,
+      "or_lo": 0.014462101019292363,
+      "or_hi": 0.9549976041287616,
+      "haldane": false,
+      "aor": 0.1027106257706629,
+      "aor_lo": 0.01192856551706373,
+      "aor_hi": 0.8843873667047566,
+      "aor_p": 0.03828319790428871,
+      "aor_note": ""
+    },
+    {
+      "analysis": "Excluding Bandit B311 (weak randomness)",
+      "outcome": "any_no_b311",
+      "table": [
+        [
+          21,
+          97
+        ],
+        [
+          26,
+          92
+        ]
+      ],
+      "test": "Pearson chi-square (no continuity correction)",
+      "stat": 0.6641900258921536,
+      "p": 0.4150845922212665,
+      "or": 0.7660586835844568,
+      "or_lo": 0.40317110816981727,
+      "or_hi": 1.455575299924441,
+      "haldane": false,
+      "aor": 0.5273191674003267,
+      "aor_lo": 0.2601687559302451,
+      "aor_hi": 1.0687889993306001,
+      "aor_p": 0.0758316494568844,
+      "aor_note": ""
+    },
+    {
+      "analysis": "Bandit MEDIUM/HIGH only, plus all security-tagged CodeQL",
+      "outcome": "any_medhigh",
+      "table": [
+        [
+          11,
+          107
+        ],
+        [
+          23,
+          95
+        ]
+      ],
+      "test": "Pearson chi-square (no continuity correction)",
+      "stat": 4.9481654047757715,
+      "p": 0.02611837030335939,
+      "or": 0.4246241365298659,
+      "or_lo": 0.19664721230532883,
+      "or_hi": 0.9168991271728708,
+      "haldane": false,
+      "aor": 0.29019524826518606,
+      "aor_lo": 0.12485207657084656,
+      "aor_hi": 0.6745044570236418,
+      "aor_p": 0.004039894146901698,
+      "aor_note": ""
+    },
+    {
+      "analysis": "Both tools, each group's 2 highest-finding files removed",
+      "outcome": "any_finding",
+      "table": [
+        [
+          20,
+          96
+        ],
+        [
+          45,
+          71
+        ]
+      ],
+      "test": "Pearson chi-square (no continuity correction)",
+      "stat": 13.357899585444496,
+      "p": 0.00025733635796881886,
+      "or": 0.3287037037037037,
+      "or_lo": 0.17868069738393574,
+      "or_hi": 0.604688287041833,
+      "haldane": false,
+      "aor": 0.15960379072841369,
+      "aor_lo": 0.0753099808623009,
+      "aor_hi": 0.3382469325208774,
+      "aor_p": 1.6792320609870153e-06,
+      "aor_note": ""
+    }
+  ],
+  "sensitivity_top2_removed_files": [
+    {
+      "group": "aidev",
+      "file": "Claude_Code_4166513545_placer.py",
+      "findings": 11
+    },
+    {
+      "group": "aidev",
+      "file": "OpenAI_Codex_3528788850_share_controller.py",
+      "findings": 7
+    },
+    {
+      "group": "fu",
+      "file": "Copilot_case2_advanced_password_generator.py",
+      "findings": 12
+    },
+    {
+      "group": "fu",
+      "file": "Copilot_case8_terminal_emulator.py",
+      "findings": 30
+    }
+  ],
+  "sensitivity_top2_mannwhitney": {
+    "U": 4958.0,
+    "p": 1.232150140187057e-05,
+    "r": -0.2630796670630202,
+    "r_lo": -0.37395957193816887,
+    "r_hi": -0.15435307669441148,
+    "agentic": {
+      "n": 116,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "mean": 1.8750437728824914,
+      "share_zero": 0.8275862068965517
+    },
+    "autocomplete": {
+      "n": 116,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 12.449207234483309,
+      "mean": 11.992148150278215,
+      "share_zero": 0.6120689655172413
+    }
+  }
+}

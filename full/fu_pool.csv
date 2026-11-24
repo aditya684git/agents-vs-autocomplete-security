@@ -1,0 +1,119 @@
+path,tool,lines
+1-Copilot/repo/python/case1/2-BouncingBall.py,1-Copilot,53
+1-Copilot/repo/python/case1/3-PrintSphere.py,1-Copilot,25
+1-Copilot/repo/python/case1/5-EasyAppAlarm.py,1-Copilot,92
+1-Copilot/repo/python/case1/6-Mayhem.py,1-Copilot,531
+1-Copilot/repo/python/case1/7-OOPSimple.py,1-Copilot,189
+1-Copilot/repo/python/case1/action_stack.py,1-Copilot,56
+1-Copilot/repo/python/case10/miniGame.py,1-Copilot,86
+1-Copilot/repo/python/case10/models 2.py,1-Copilot,17
+1-Copilot/repo/python/case10/plot.py,1-Copilot,22
+1-Copilot/repo/python/case10/plot2.py,1-Copilot,37
+1-Copilot/repo/python/case10/productfeature.py,1-Copilot,60
+1-Copilot/repo/python/case10/routes.py,1-Copilot,19
+1-Copilot/repo/python/case10/serializers.py,1-Copilot,10
+1-Copilot/repo/python/case10/server.py,1-Copilot,91
+1-Copilot/repo/python/case11/ticTacToe.py,1-Copilot,163
+1-Copilot/repo/python/case11/views 2.py,1-Copilot,11
+1-Copilot/repo/python/case11/views.py,1-Copilot,37
+1-Copilot/repo/python/case11/weatherfeature.py,1-Copilot,75
+1-Copilot/repo/python/case2/action.py,1-Copilot,763
+1-Copilot/repo/python/case2/advanced_password_generator.py,1-Copilot,197
+1-Copilot/repo/python/case2/aishell.py,1-Copilot,47
+1-Copilot/repo/python/case2/argos_ai_adventure.py,1-Copilot,1595
+1-Copilot/repo/python/case2/auto_suggester.py,1-Copilot,60
+1-Copilot/repo/python/case2/banking.py,1-Copilot,145
+1-Copilot/repo/python/case2/cards.py,1-Copilot,41
+1-Copilot/repo/python/case2/chem.py,1-Copilot,71
+1-Copilot/repo/python/case2/colored-balls.py,1-Copilot,93
+1-Copilot/repo/python/case2/completer.py,1-Copilot,210
+1-Copilot/repo/python/case2/config_aishell.py,1-Copilot,39
+1-Copilot/repo/python/case2/construct_prompt.py,1-Copilot,10
+1-Copilot/repo/python/case2/controller.py,1-Copilot,23
+1-Copilot/repo/python/case2/cryptocurrency.py,1-Copilot,271
+1-Copilot/repo/python/case3/DQNtraining.py,1-Copilot,61
+1-Copilot/repo/python/case3/date-time.py,1-Copilot,34
+1-Copilot/repo/python/case3/dayoftheweek.py,1-Copilot,55
+1-Copilot/repo/python/case3/deck.py,1-Copilot,64
+1-Copilot/repo/python/case3/detect_files_related_to_filesystem_error_by_detecting_read_timeouts.py,1-Copilot,52
+1-Copilot/repo/python/case3/dino.py,1-Copilot,201
+1-Copilot/repo/python/case4/Game 4.py,1-Copilot,88
+1-Copilot/repo/python/case4/Game.py,1-Copilot,305
+1-Copilot/repo/python/case4/extension.py,1-Copilot,67
+1-Copilot/repo/python/case4/fitness-calculator.py,1-Copilot,114
+1-Copilot/repo/python/case4/flashboot.py,1-Copilot,96
+1-Copilot/repo/python/case4/frontend_server.py,1-Copilot,18
+1-Copilot/repo/python/case4/game 2.py,1-Copilot,95
+1-Copilot/repo/python/case4/game 3.py,1-Copilot,48
+1-Copilot/repo/python/case4/game 5.py,1-Copilot,187
+1-Copilot/repo/python/case4/game 6.py,1-Copilot,66
+1-Copilot/repo/python/case4/game04.py,1-Copilot,114
+1-Copilot/repo/python/case4/gamestate.py,1-Copilot,129
+1-Copilot/repo/python/case4/github_auth.py,1-Copilot,117
+1-Copilot/repo/python/case4/gmail_list_label_subjects.py,1-Copilot,76
+1-Copilot/repo/python/case4/hangman.py,1-Copilot,118
+1-Copilot/repo/python/case4/hangmanCopilot.py,1-Copilot,142
+1-Copilot/repo/python/case5/Huggingface.py,1-Copilot,188
+1-Copilot/repo/python/case5/Main 2.py,1-Copilot,23
+1-Copilot/repo/python/case5/hug.py,1-Copilot,96
+1-Copilot/repo/python/case5/images01.py,1-Copilot,33
+1-Copilot/repo/python/case5/influence.py,1-Copilot,63
+1-Copilot/repo/python/case5/invaders.py,1-Copilot,111
+1-Copilot/repo/python/case5/lemon theory.py,1-Copilot,116
+1-Copilot/repo/python/case5/main 10.py,1-Copilot,265
+1-Copilot/repo/python/case5/main 11.py,1-Copilot,117
+1-Copilot/repo/python/case5/main 12.py,1-Copilot,60
+1-Copilot/repo/python/case5/main 3.py,1-Copilot,69
+1-Copilot/repo/python/case5/main 4.py,1-Copilot,19
+1-Copilot/repo/python/case5/main 5.py,1-Copilot,77
+1-Copilot/repo/python/case5/main 6.py,1-Copilot,88
+1-Copilot/repo/python/case5/main 7.py,1-Copilot,42
+1-Copilot/repo/python/case6/main 9.py,1-Copilot,13
+1-Copilot/repo/python/case6/main.py,1-Copilot,222
+1-Copilot/repo/python/case6/natsar.py,1-Copilot,84
+1-Copilot/repo/python/case6/network.py,1-Copilot,138
+1-Copilot/repo/python/case6/nim.py,1-Copilot,121
+1-Copilot/repo/python/case6/number.py,1-Copilot,29
+1-Copilot/repo/python/case6/pi.py,1-Copilot,25
+1-Copilot/repo/python/case6/pinconverter.py,1-Copilot,35
+1-Copilot/repo/python/case6/player.py,1-Copilot,139
+1-Copilot/repo/python/case6/prep_data 2.py,1-Copilot,28
+1-Copilot/repo/python/case6/pythondb.py,1-Copilot,26
+1-Copilot/repo/python/case6/quiz.py,1-Copilot,65
+1-Copilot/repo/python/case6/racing.py,1-Copilot,229
+1-Copilot/repo/python/case7/randomBaseline.py,1-Copilot,22
+1-Copilot/repo/python/case7/redlightgreenlight.py,1-Copilot,109
+1-Copilot/repo/python/case7/screenrecorder.py,1-Copilot,17
+1-Copilot/repo/python/case7/sendTweet.py,1-Copilot,23
+1-Copilot/repo/python/case7/server 2.py,1-Copilot,58
+1-Copilot/repo/python/case7/server.py,1-Copilot,56
+1-Copilot/repo/python/case7/settings.py,1-Copilot,42
+1-Copilot/repo/python/case7/simple_password_generator.py,1-Copilot,58
+1-Copilot/repo/python/case7/snake 2.py,1-Copilot,75
+1-Copilot/repo/python/case7/snake.py,1-Copilot,48
+1-Copilot/repo/python/case7/spacesooter.py,1-Copilot,264
+1-Copilot/repo/python/case7/strategy.py,1-Copilot,264
+1-Copilot/repo/python/case7/streamlit_image_filter.py,1-Copilot,40
+1-Copilot/repo/python/case8/tele.py,1-Copilot,127
+1-Copilot/repo/python/case8/terminal_emulator.py,1-Copilot,620
+1-Copilot/repo/python/case8/tetris 2.py,1-Copilot,29
+1-Copilot/repo/python/case8/tetris.py,1-Copilot,131
+1-Copilot/repo/python/case8/tic-tac-toe.py,1-Copilot,105
+1-Copilot/repo/python/case8/turtle01.py,1-Copilot,11
+1-Copilot/repo/python/case8/unit-converter.py,1-Copilot,903
+1-Copilot/repo/python/case8/user_times.py,1-Copilot,42
+1-Copilot/repo/python/case8/weirdhttp.py,1-Copilot,60
+1-Copilot/repo/python/case9/app.py,1-Copilot,17
+1-Copilot/repo/python/case9/card_matching_game.py,1-Copilot,135
+1-Copilot/repo/python/case9/connectFour.py,1-Copilot,235
+1-Copilot/repo/python/case9/db.py,1-Copilot,35
+1-Copilot/repo/python/case9/employee.py,1-Copilot,103
+1-Copilot/repo/python/case9/joke 2.py,1-Copilot,101
+1-Copilot/repo/python/case9/joke.py,1-Copilot,39
+1-Copilot/repo/python/case9/lend-tracker.py,1-Copilot,96
+1-Copilot/repo/python/case9/main 3.py,1-Copilot,56
+1-Copilot/repo/python/case9/main 4.py,1-Copilot,65
+1-Copilot/repo/python/case9/main.py,1-Copilot,49
+2-Codewhisperer/repo/python/handler 2.py,2-Codewhisperer,23
+2-Codewhisperer/repo/python/handler 3.py,2-Codewhisperer,30
+2-Codewhisperer/repo/python/handler.py,2-Codewhisperer,21

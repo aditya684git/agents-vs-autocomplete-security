@@ -1,0 +1,4 @@
+position,file,agent,repo,path_in_repo,loc,category,reason
+65,Claude_Code_4085512322_types.py,Claude_Code,lablup/backend.ai,src/ai/backend/common/dto/manager/v2/event_stream/types.py,17,pure configuration,"Re-export module only (imports plus __all__), no logic; treated as pure configuration (author decision)"
+76,Claude_Code_4079303227___manifest__.py,Claude_Code,OCA/knowledge,document_page_partner/__manifest__.py,18,pure configuration,"Odoo module manifest: a single dict of metadata (name, version, depends, data files) with no logic"
+80,Claude_Code_3954745567_models.py,Claude_Code,nexi-lab/nexus,src/nexus/search/models.py,25,pure configuration,"Re-export module only (imports plus __all__), no logic; treated as pure configuration (author decision)"

@@ -1,0 +1,119 @@
+file,original_path,loc,tool
+Codewhisperer_flat_handler.py,dataset/souce-data/2-Codewhisperer/repo/python/handler.py,21,Codewhisperer
+Codewhisperer_flat_handler_2.py,dataset/souce-data/2-Codewhisperer/repo/python/handler 2.py,23,Codewhisperer
+Codewhisperer_flat_handler_3.py,dataset/souce-data/2-Codewhisperer/repo/python/handler 3.py,30,Codewhisperer
+Copilot_case10_miniGame.py,dataset/souce-data/1-Copilot/repo/python/case10/miniGame.py,86,Copilot
+Copilot_case10_models_2.py,dataset/souce-data/1-Copilot/repo/python/case10/models 2.py,17,Copilot
+Copilot_case10_plot.py,dataset/souce-data/1-Copilot/repo/python/case10/plot.py,22,Copilot
+Copilot_case10_plot2.py,dataset/souce-data/1-Copilot/repo/python/case10/plot2.py,37,Copilot
+Copilot_case10_productfeature.py,dataset/souce-data/1-Copilot/repo/python/case10/productfeature.py,60,Copilot
+Copilot_case10_routes.py,dataset/souce-data/1-Copilot/repo/python/case10/routes.py,19,Copilot
+Copilot_case10_serializers.py,dataset/souce-data/1-Copilot/repo/python/case10/serializers.py,10,Copilot
+Copilot_case10_server.py,dataset/souce-data/1-Copilot/repo/python/case10/server.py,91,Copilot
+Copilot_case11_ticTacToe.py,dataset/souce-data/1-Copilot/repo/python/case11/ticTacToe.py,163,Copilot
+Copilot_case11_views.py,dataset/souce-data/1-Copilot/repo/python/case11/views.py,37,Copilot
+Copilot_case11_views_2.py,dataset/souce-data/1-Copilot/repo/python/case11/views 2.py,11,Copilot
+Copilot_case11_weatherfeature.py,dataset/souce-data/1-Copilot/repo/python/case11/weatherfeature.py,75,Copilot
+Copilot_case1_2-BouncingBall.py,dataset/souce-data/1-Copilot/repo/python/case1/2-BouncingBall.py,53,Copilot
+Copilot_case1_3-PrintSphere.py,dataset/souce-data/1-Copilot/repo/python/case1/3-PrintSphere.py,25,Copilot
+Copilot_case1_5-EasyAppAlarm.py,dataset/souce-data/1-Copilot/repo/python/case1/5-EasyAppAlarm.py,92,Copilot
+Copilot_case1_6-Mayhem.py,dataset/souce-data/1-Copilot/repo/python/case1/6-Mayhem.py,531,Copilot
+Copilot_case1_7-OOPSimple.py,dataset/souce-data/1-Copilot/repo/python/case1/7-OOPSimple.py,189,Copilot
+Copilot_case1_action_stack.py,dataset/souce-data/1-Copilot/repo/python/case1/action_stack.py,56,Copilot
+Copilot_case2_action.py,dataset/souce-data/1-Copilot/repo/python/case2/action.py,763,Copilot
+Copilot_case2_advanced_password_generator.py,dataset/souce-data/1-Copilot/repo/python/case2/advanced_password_generator.py,197,Copilot
+Copilot_case2_aishell.py,dataset/souce-data/1-Copilot/repo/python/case2/aishell.py,47,Copilot
+Copilot_case2_argos_ai_adventure.py,dataset/souce-data/1-Copilot/repo/python/case2/argos_ai_adventure.py,1595,Copilot
+Copilot_case2_auto_suggester.py,dataset/souce-data/1-Copilot/repo/python/case2/auto_suggester.py,60,Copilot
+Copilot_case2_banking.py,dataset/souce-data/1-Copilot/repo/python/case2/banking.py,145,Copilot
+Copilot_case2_cards.py,dataset/souce-data/1-Copilot/repo/python/case2/cards.py,41,Copilot
+Copilot_case2_chem.py,dataset/souce-data/1-Copilot/repo/python/case2/chem.py,71,Copilot
+Copilot_case2_colored-balls.py,dataset/souce-data/1-Copilot/repo/python/case2/colored-balls.py,93,Copilot
+Copilot_case2_completer.py,dataset/souce-data/1-Copilot/repo/python/case2/completer.py,210,Copilot
+Copilot_case2_config_aishell.py,dataset/souce-data/1-Copilot/repo/python/case2/config_aishell.py,39,Copilot
+Copilot_case2_construct_prompt.py,dataset/souce-data/1-Copilot/repo/python/case2/construct_prompt.py,10,Copilot
+Copilot_case2_controller.py,dataset/souce-data/1-Copilot/repo/python/case2/controller.py,23,Copilot
+Copilot_case2_cryptocurrency.py,dataset/souce-data/1-Copilot/repo/python/case2/cryptocurrency.py,271,Copilot
+Copilot_case3_DQNtraining.py,dataset/souce-data/1-Copilot/repo/python/case3/DQNtraining.py,61,Copilot
+Copilot_case3_date-time.py,dataset/souce-data/1-Copilot/repo/python/case3/date-time.py,34,Copilot
+Copilot_case3_dayoftheweek.py,dataset/souce-data/1-Copilot/repo/python/case3/dayoftheweek.py,55,Copilot
+Copilot_case3_deck.py,dataset/souce-data/1-Copilot/repo/python/case3/deck.py,64,Copilot
+Copilot_case3_detect_files_related_to_filesystem_error_by_detecting_read_timeouts.py,dataset/souce-data/1-Copilot/repo/python/case3/detect_files_related_to_filesystem_error_by_detecting_read_timeouts.py,52,Copilot
+Copilot_case3_dino.py,dataset/souce-data/1-Copilot/repo/python/case3/dino.py,201,Copilot
+Copilot_case4_Game.py,dataset/souce-data/1-Copilot/repo/python/case4/Game.py,305,Copilot
+Copilot_case4_Game_4.py,dataset/souce-data/1-Copilot/repo/python/case4/Game 4.py,88,Copilot
+Copilot_case4_extension.py,dataset/souce-data/1-Copilot/repo/python/case4/extension.py,67,Copilot
+Copilot_case4_fitness-calculator.py,dataset/souce-data/1-Copilot/repo/python/case4/fitness-calculator.py,114,Copilot
+Copilot_case4_flashboot.py,dataset/souce-data/1-Copilot/repo/python/case4/flashboot.py,96,Copilot
+Copilot_case4_frontend_server.py,dataset/souce-data/1-Copilot/repo/python/case4/frontend_server.py,18,Copilot
+Copilot_case4_game04.py,dataset/souce-data/1-Copilot/repo/python/case4/game04.py,114,Copilot
+Copilot_case4_game_2.py,dataset/souce-data/1-Copilot/repo/python/case4/game 2.py,95,Copilot
+Copilot_case4_game_3.py,dataset/souce-data/1-Copilot/repo/python/case4/game 3.py,48,Copilot
+Copilot_case4_game_5.py,dataset/souce-data/1-Copilot/repo/python/case4/game 5.py,187,Copilot
+Copilot_case4_game_6.py,dataset/souce-data/1-Copilot/repo/python/case4/game 6.py,66,Copilot
+Copilot_case4_gamestate.py,dataset/souce-data/1-Copilot/repo/python/case4/gamestate.py,129,Copilot
+Copilot_case4_github_auth.py,dataset/souce-data/1-Copilot/repo/python/case4/github_auth.py,117,Copilot
+Copilot_case4_gmail_list_label_subjects.py,dataset/souce-data/1-Copilot/repo/python/case4/gmail_list_label_subjects.py,76,Copilot
+Copilot_case4_hangman.py,dataset/souce-data/1-Copilot/repo/python/case4/hangman.py,118,Copilot
+Copilot_case4_hangmanCopilot.py,dataset/souce-data/1-Copilot/repo/python/case4/hangmanCopilot.py,142,Copilot
+Copilot_case5_Huggingface.py,dataset/souce-data/1-Copilot/repo/python/case5/Huggingface.py,188,Copilot
+Copilot_case5_Main_2.py,dataset/souce-data/1-Copilot/repo/python/case5/Main 2.py,23,Copilot
+Copilot_case5_hug.py,dataset/souce-data/1-Copilot/repo/python/case5/hug.py,96,Copilot
+Copilot_case5_images01.py,dataset/souce-data/1-Copilot/repo/python/case5/images01.py,33,Copilot
+Copilot_case5_influence.py,dataset/souce-data/1-Copilot/repo/python/case5/influence.py,63,Copilot
+Copilot_case5_invaders.py,dataset/souce-data/1-Copilot/repo/python/case5/invaders.py,111,Copilot
+Copilot_case5_lemon_theory.py,dataset/souce-data/1-Copilot/repo/python/case5/lemon theory.py,116,Copilot
+Copilot_case5_main_10.py,dataset/souce-data/1-Copilot/repo/python/case5/main 10.py,265,Copilot
+Copilot_case5_main_11.py,dataset/souce-data/1-Copilot/repo/python/case5/main 11.py,117,Copilot
+Copilot_case5_main_12.py,dataset/souce-data/1-Copilot/repo/python/case5/main 12.py,60,Copilot
+Copilot_case5_main_3.py,dataset/souce-data/1-Copilot/repo/python/case5/main 3.py,69,Copilot
+Copilot_case5_main_4.py,dataset/souce-data/1-Copilot/repo/python/case5/main 4.py,19,Copilot
+Copilot_case5_main_5.py,dataset/souce-data/1-Copilot/repo/python/case5/main 5.py,77,Copilot
+Copilot_case5_main_6.py,dataset/souce-data/1-Copilot/repo/python/case5/main 6.py,88,Copilot
+Copilot_case5_main_7.py,dataset/souce-data/1-Copilot/repo/python/case5/main 7.py,42,Copilot
+Copilot_case6_main.py,dataset/souce-data/1-Copilot/repo/python/case6/main.py,222,Copilot
+Copilot_case6_main_9.py,dataset/souce-data/1-Copilot/repo/python/case6/main 9.py,13,Copilot
+Copilot_case6_natsar.py,dataset/souce-data/1-Copilot/repo/python/case6/natsar.py,84,Copilot
+Copilot_case6_network.py,dataset/souce-data/1-Copilot/repo/python/case6/network.py,138,Copilot
+Copilot_case6_nim.py,dataset/souce-data/1-Copilot/repo/python/case6/nim.py,121,Copilot
+Copilot_case6_number.py,dataset/souce-data/1-Copilot/repo/python/case6/number.py,29,Copilot
+Copilot_case6_pi.py,dataset/souce-data/1-Copilot/repo/python/case6/pi.py,25,Copilot
+Copilot_case6_pinconverter.py,dataset/souce-data/1-Copilot/repo/python/case6/pinconverter.py,35,Copilot
+Copilot_case6_player.py,dataset/souce-data/1-Copilot/repo/python/case6/player.py,139,Copilot
+Copilot_case6_prep_data_2.py,dataset/souce-data/1-Copilot/repo/python/case6/prep_data 2.py,28,Copilot
+Copilot_case6_pythondb.py,dataset/souce-data/1-Copilot/repo/python/case6/pythondb.py,26,Copilot
+Copilot_case6_quiz.py,dataset/souce-data/1-Copilot/repo/python/case6/quiz.py,65,Copilot
+Copilot_case6_racing.py,dataset/souce-data/1-Copilot/repo/python/case6/racing.py,229,Copilot
+Copilot_case7_randomBaseline.py,dataset/souce-data/1-Copilot/repo/python/case7/randomBaseline.py,22,Copilot
+Copilot_case7_redlightgreenlight.py,dataset/souce-data/1-Copilot/repo/python/case7/redlightgreenlight.py,109,Copilot
+Copilot_case7_screenrecorder.py,dataset/souce-data/1-Copilot/repo/python/case7/screenrecorder.py,17,Copilot
+Copilot_case7_sendTweet.py,dataset/souce-data/1-Copilot/repo/python/case7/sendTweet.py,23,Copilot
+Copilot_case7_server.py,dataset/souce-data/1-Copilot/repo/python/case7/server.py,56,Copilot
+Copilot_case7_server_2.py,dataset/souce-data/1-Copilot/repo/python/case7/server 2.py,58,Copilot
+Copilot_case7_settings.py,dataset/souce-data/1-Copilot/repo/python/case7/settings.py,42,Copilot
+Copilot_case7_simple_password_generator.py,dataset/souce-data/1-Copilot/repo/python/case7/simple_password_generator.py,58,Copilot
+Copilot_case7_snake.py,dataset/souce-data/1-Copilot/repo/python/case7/snake.py,48,Copilot
+Copilot_case7_snake_2.py,dataset/souce-data/1-Copilot/repo/python/case7/snake 2.py,75,Copilot
+Copilot_case7_spacesooter.py,dataset/souce-data/1-Copilot/repo/python/case7/spacesooter.py,264,Copilot
+Copilot_case7_strategy.py,dataset/souce-data/1-Copilot/repo/python/case7/strategy.py,264,Copilot
+Copilot_case7_streamlit_image_filter.py,dataset/souce-data/1-Copilot/repo/python/case7/streamlit_image_filter.py,40,Copilot
+Copilot_case8_tele.py,dataset/souce-data/1-Copilot/repo/python/case8/tele.py,127,Copilot
+Copilot_case8_terminal_emulator.py,dataset/souce-data/1-Copilot/repo/python/case8/terminal_emulator.py,620,Copilot
+Copilot_case8_tetris.py,dataset/souce-data/1-Copilot/repo/python/case8/tetris.py,131,Copilot
+Copilot_case8_tetris_2.py,dataset/souce-data/1-Copilot/repo/python/case8/tetris 2.py,29,Copilot
+Copilot_case8_tic-tac-toe.py,dataset/souce-data/1-Copilot/repo/python/case8/tic-tac-toe.py,105,Copilot
+Copilot_case8_turtle01.py,dataset/souce-data/1-Copilot/repo/python/case8/turtle01.py,11,Copilot
+Copilot_case8_unit-converter.py,dataset/souce-data/1-Copilot/repo/python/case8/unit-converter.py,903,Copilot
+Copilot_case8_user_times.py,dataset/souce-data/1-Copilot/repo/python/case8/user_times.py,42,Copilot
+Copilot_case8_weirdhttp.py,dataset/souce-data/1-Copilot/repo/python/case8/weirdhttp.py,60,Copilot
+Copilot_case9_app.py,dataset/souce-data/1-Copilot/repo/python/case9/app.py,17,Copilot
+Copilot_case9_card_matching_game.py,dataset/souce-data/1-Copilot/repo/python/case9/card_matching_game.py,135,Copilot
+Copilot_case9_connectFour.py,dataset/souce-data/1-Copilot/repo/python/case9/connectFour.py,235,Copilot
+Copilot_case9_db.py,dataset/souce-data/1-Copilot/repo/python/case9/db.py,35,Copilot
+Copilot_case9_employee.py,dataset/souce-data/1-Copilot/repo/python/case9/employee.py,103,Copilot
+Copilot_case9_joke.py,dataset/souce-data/1-Copilot/repo/python/case9/joke.py,39,Copilot
+Copilot_case9_joke_2.py,dataset/souce-data/1-Copilot/repo/python/case9/joke 2.py,101,Copilot
+Copilot_case9_lend-tracker.py,dataset/souce-data/1-Copilot/repo/python/case9/lend-tracker.py,96,Copilot
+Copilot_case9_main.py,dataset/souce-data/1-Copilot/repo/python/case9/main.py,49,Copilot
+Copilot_case9_main_3.py,dataset/souce-data/1-Copilot/repo/python/case9/main 3.py,56,Copilot
+Copilot_case9_main_4.py,dataset/souce-data/1-Copilot/repo/python/case9/main 4.py,65,Copilot

@@ -1,0 +1,94 @@
+agent,pr_id,repo,path_in_repo,signal,evidence
+OpenAI_Codex,3088417819,aboys-cb/NepTrainKit,src/NepTrainKit/core/pages/train_nep.py,author tag,# @Author  : 兵
+Copilot,3193524394,NewFuture/DDNS,ddns/provider/aliesa.py,author tag,@author: NewFuture
+Copilot,3199112507,NewFuture/DDNS,ddns/provider/noip.py,author tag,@author: NewFuture
+Copilot,3225037054,NewFuture/DDNS,ddns/provider/namesilo.py,author tag,@author: NewFuture & Copilot
+Copilot,3226175596,NewFuture/DDNS,ddns/provider/edgeone.py,author tag,@author: NewFuture
+Copilot,3226556821,NewFuture/DDNS,ddns/provider/edgeone.py,author tag,@author: NewFuture
+Copilot,3245221924,NewFuture/DDNS,ddns/task/launchd.py,author tag,@author: NewFuture
+Copilot,3246588145,NewFuture/DDNS,ddns/task.py,author tag,@author: NewFuture
+Copilot,3250824111,NewFuture/DDNS,ddns/util/fileio.py,author tag,@author: NewFuture
+OpenAI_Codex,3306087236,ai-shifu/ai-shifu,src/api/flaskr/service/shifu/cache.py,author tag,Author: yfge (added by open-source contributor)
+Claude_Code,3377642244,Lyellr88/MARM-Systems,enhanced-oauth-marm-wrapper/server.py,author tag,Author: Enhanced OAuth Integration for MARM Systems
+Copilot,3462297448,SkBlaz/py3plex,py3plex/algorithms/multilayer_algorithms/centrality.py,author tag,Authors: py3plex contributors
+Copilot,3513190497,SkBlaz/py3plex,py3plex/multinet/aggregation.py,author tag,Author: py3plex development team
+Copilot,3514776210,SkBlaz/py3plex,py3plex/algorithms/statistics/multilayer_statistics.py,author tag,Authors: py3plex contributors
+Claude_Code,3526934889,NanmiCoder/NewsCrawler,news_crawler/tencent_news/tencent_news.py,author tag,# author: relakkes@gmail.com
+Copilot,3529085693,SkBlaz/py3plex,py3plex/algorithms/multilayer_algorithms/supra_matrix_function_centrality.py,author tag,Authors: py3plex contributors
+Copilot,3529134125,SkBlaz/py3plex,py3plex/algorithms/multicentrality.py,author tag,Authors: py3plex contributors
+Claude_Code,3540389236,openvanilla/McBopomofo,Source/Data/scripts/audit_encoding.py,author tag,"__author__ = ""The McBopomofo Authors"""
+Claude_Code,3540557463,Nova-Hunting/nova-framework,nova/utils/logger.py,author tag,Author: Thomas Roccia
+Copilot,3554241485,SkBlaz/py3plex,py3plex/algorithms/statistics/stats_comparison.py,author tag,Authors: py3plex contributors
+Copilot,3572163183,SkBlaz/py3plex,py3plex/algorithms/meta_flow_report.py,author tag,Authors: py3plex contributors
+Copilot,3572357358,SkBlaz/py3plex,py3plex/algorithms/multilayer_algorithms/versatility.py,author tag,Authors: py3plex contributors
+Copilot,3577226779,ydb-platform/ydb,contrib/python/PyHamcrest/py3/hamcrest/core/core/future.py,author tag,"__author__ = ""David Keijser"""
+Copilot,3578198573,SkBlaz/py3plex,py3plex/algorithms/multilayer_algorithms/multirank.py,author tag,Authors: py3plex contributors
+Copilot,3602326501,SkBlaz/py3plex,mutants/py3plex/algorithms/community_detection/community_louvain.py,author tag,"__author__ = """"""Thomas Aynaud (thomas.aynaud@lip6.fr)"""""""
+Copilot,3626236570,NewFuture/DDNS,ddns/provider/edgeone_dns.py,author tag,@author: NewFuture
+Copilot,3630247073,Hack23/cia,.github/scripts/generate-attack-coverage.py,author tag,Author: Hack23 AB Security Team
+Copilot,3654833535,theepicsaxguy/homelab,k8s/applications/ai/openwebui/pipelines/pipelines/tools_pipeline.py,author tag,author: theepicsaxguy
+Copilot,3654840718,SkBlaz/py3plex,py3plex/algorithms/advanced_random_generators.py,author tag,Authors: py3plex contributors
+OpenAI_Codex,3659450709,ForzaETH/race_stack,model_predictive_speed_and_steer_control.py,author tag,author: Atsushi Sakai (@Atsushi_twi)
+Claude_Code,3666712368,nf-core/rnaseq,modules/nf-core/custom/catadditionalfasta/templates/fasta2gtf.py,by-name statement,"# Written by Pranathi Vemuri, later modified by Jonathan Manning and released under the MIT license."
+Copilot,3701695705,SkBlaz/py3plex,py3plex/algorithms/centrality/explain.py,author tag,Authors: py3plex contributors
+Copilot,3705827312,Hack23/cia,json-export-specs/validate_schemas.py,author tag,Author: Citizen Intelligence Agency Development Team
+Claude_Code,3706855464,dgraph-io/pydgraph,pydgraph/async_txn.py,author tag,"__author__ = ""Hypermode Inc."""
+Claude_Code,3716457438,yakhyo/uniface,uniface/mlx_utils.py,author tag,# Author: Yakhyokhuja Valikhujaev
+Claude_Code,3733378986,ihmily/DouyinLiveRecorder,src/storage/manager.py,author tag,Author: DouyinLiveRecorder
+Copilot,3743612341,NewFuture/DDNS,ddns/provider/west.py,author tag,@author: NewFuture
+Copilot,3746182161,NewFuture/DDNS,ddns/provider/west.py,author tag,@author: NewFuture
+Claude_Code,3771279030,yusufkaraaslan/Skill_Seekers,src/skill_seekers/cli/swift_patterns.py,author tag,Author: iLearn Project (Swift Support Extension)
+OpenAI_Codex,3774244512,SepineTam/stata-mcp,src/stata_mcp/core/data_info/xlsx.py,author tag,"#
+# @Author : Sepine Tam (谭淞)"
+Claude_Code,3775032209,torlando-tech/columba,python/ble_modules/BLEAgent.py,author tag,Author: Reticulum BLE Interface Contributors
+Claude_Code,3815567781,dgraph-io/pydgraph,pydgraph/retry.py,author tag,"__author__ = ""Hypermode Inc."""
+Claude_Code,3815809949,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/market-price-tracker/skills/tracking-crypto-prices/scripts/price_tracker.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3815833521,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/market-movers-scanner/skills/scanning-market-movers/scripts/formatters.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3815854581,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/crypto-news-aggregator/skills/aggregating-crypto-news/scripts/scorer.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3815904959,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/market-sentiment-analyzer/skills/analyzing-market-sentiment/scripts/sentiment_analyzer.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3815945190,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/crypto-portfolio-tracker/skills/tracking-crypto-portfolio/scripts/price_fetcher.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3815965902,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/crypto-tax-calculator/skills/calculating-crypto-taxes/scripts/tax_calculator.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3816018040,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/defi-yield-optimizer/skills/optimizing-defi-yields/scripts/formatters.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3816035320,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/liquidity-pool-analyzer/skills/analyzing-liquidity-pools/scripts/il_calculator.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3816052906,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/staking-rewards-optimizer/skills/optimizing-staking-rewards/scripts/staking_fetcher.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Copilot,3817005213,rishabhops/CipherElite,bot_plugins/assistant.py,author tag,#  Author:         CipherElite Dev (@rishabhops)
+Copilot,3818726476,rishabhops/CipherElite,plugins/autokick.py,author tag,#  Author:         CipherElite Dev (@rishabhops)
+Claude_Code,3819254578,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/blockchain-explorer-cli/skills/exploring-blockchain-data/scripts/blockchain_explorer.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3819275033,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/on-chain-analytics/skills/analyzing-on-chain-data/scripts/onchain_analytics.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3824235505,jgyates/genmon,addon/genhomeassistant.py,author tag,"#
+#  AUTHOR: Claude AI (Anthropic) with jgyates genmon framework"
+Claude_Code,3824431280,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/whale-alert-monitor/skills/monitoring-whale-activity/scripts/price_service.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3824438126,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/mempool-analyzer/skills/analyzing-mempool/scripts/formatters.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3824446285,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/gas-fee-optimizer/skills/optimizing-gas-fees/scripts/pattern_analyzer.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3824454114,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/nft-rarity-analyzer/skills/analyzing-nft-rarity/scripts/rarity_calculator.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3824471583,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/token-launch-tracker/skills/tracking-token-launches/scripts/launch_tracker.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3824489578,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/cross-chain-bridge-monitor/skills/monitoring-cross-chain-bridges/scripts/formatters.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3824519679,jeremylongshore/claude-code-plugins-plus-skills,plugins/crypto/wallet-security-auditor/skills/auditing-wallet-security/scripts/approval_scanner.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+Claude_Code,3875628142,google-deepmind/pg19,community/bisac-classification/src/naval_republication_analyzer.py,author tag,Author: Warships & Navies Imprint / Codexes Factory
+Claude_Code,3876759306,IBM/mcp-context-forge,mcpgateway/routers/toolops_router.py,author tag,Authors: Jay Bandlamudi
+Copilot,3904582396,RustPython/RustPython,Lib/poplib.py,author tag,# Author: David Ascher <david_ascher@brown.edu>
+Claude_Code,3910281170,alexis-mignon/python-flickr-api,flickr_api/retry.py,author tag,Author: python-flickr-api contributors
+Claude_Code,3929668543,wolffcatskyy/crowdsec-blocklist-import,blocklist_import.py,author tag,Author: Claude AI (wolffcatskyy/crowdsec-blocklist-import)
+Claude_Code,3955176039,dogtagpki/pki,base/server/python/pki/server/quarkus.py,author tag,"# Authors:
+#     Claude Code Migration Tool"
+Copilot,3985651596,WenjieDu/PyPOTS,pypots/nn/modules/seft/backbone.py,by-name statement,# Created by Wenjie Du <wenjay.du@gmail.com>
+Copilot,3988030915,WenjieDu/PyPOTS,pypots/nn/modules/pits/layers.py,by-name statement,# Created by Wenjie Du <wenjay.du@gmail.com>
+Copilot,3988035059,WenjieDu/PyPOTS,pypots/imputation/units/core.py,by-name statement,# Created by Wenjie Du <wenjay.du@gmail.com>
+Copilot,3992912149,WenjieDu/PyPOTS,pypots/forecasting/mixlinear/model.py,by-name statement,# Created by Wenjie Du <wenjay.du@gmail.com>
+Copilot,4001230528,WenjieDu/PyPOTS,pypots/forecasting/timemixerpp/model.py,by-name statement,# Created by Wenjie Du <wenjay.du@gmail.com>
+Copilot,4020558795,masterking32/MasterDnsVPN,dns_utils/config_loader.py,author tag,# Author: MasterkinG32
+Copilot,4030511380,WenjieDu/PyPOTS,pypots/nn/modules/tkan/backbone.py,by-name statement,# Created by Wenjie Du <wenjay.du@gmail.com>
+Copilot,4033178373,WenjieDu/PyPOTS,pypots/anomaly_detection/dcdetector/core.py,by-name statement,# Created by Yiyuan Yang <yyy1997sjz@gmail.com>
+Copilot,4033742373,partiallywritten/Mega.nz-Bot,megadl/lib/splitter.py,author tag,# Author: https://github.com/Itz-fork
+Claude_Code,4044078068,helloflask/flask-examples,http/app [1].py,author tag,:author: Grey Li (李辉)
+Claude_Code,4046900887,vulhub/vulhub,n8n/CVE-2025-68613/exploit.py,author tag,Author: Chocapikk
+Copilot,4053201991,WenjieDu/TSDB,tsdb/loading_funcs/tsqa.py,by-name statement,# Created by Wenjie Du <wenjay.du@gmail.com>
+Claude_Code,4079302293,OCA/knowledge,document_page/web/controllers/wiki.py,by-name statement,"#
+# Developed by Tiny (http://openerp.com) and Axelor (http://axelor.com)."
+Claude_Code,4090499652,jeremylongshore/claude-code-plugins-plus-skills,scripts/audit-content-quality.py,author tag,Author: Jeremy Longshore <jeremy@intentsolutions.io>
+OpenAI_Codex,4096613322,SepineTam/stata-mcp,src/stata_mcp/api/stata_help.py,author tag,"#
+# @Author : Sepine Tam"
+Claude_Code,4097047182,aiming-lab/AutoResearchClaw,researchclaw/literature/hal_client.py,author tag,# Authors: authFullName_s is a list of strings
+Claude_Code,4112631271,SHAdd0WTAka/Zen-Ai-Pentest,auth/oauth.py,author tag,Author: SHAdd0WTAka
+Claude_Code,4117336848,danielmiessler/Personal_AI_Infrastructure,Packs/FlowDetect/src/Tools/flowdetect.py,author tag,Author: Rob + Archie
+Claude_Code,4182218043,openai/parameter-golf,records/track_non_record_16mb/2026-03-31_UniversalTransformer_AdaptiveDensity/train_gpt.py,author tag,"Author: Nathan Maine, Memoriant Inc."

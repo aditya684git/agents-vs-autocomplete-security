@@ -1,0 +1,78 @@
+{
+  "merge_rows_skipped": 29551,
+  "stages": [
+    {
+      "step": "new .py files in AIDev PRs (status added, no deletions, patch present)",
+      "files": 172813,
+      "rows": 181672
+    },
+    {
+      "step": "folder filter",
+      "files": 91301,
+      "rows": 96721
+    },
+    {
+      "step": "filename filter",
+      "files": 89939,
+      "rows": 95206
+    },
+    {
+      "step": "at least 10 lines",
+      "files": 87791,
+      "rows": 92998
+    },
+    {
+      "step": "PR and repository found, open-source license",
+      "files": 73885,
+      "rows": 78262
+    },
+    {
+      "step": "merge-commit skip",
+      "files": 46590,
+      "rows": 48711
+    },
+    {
+      "step": "one file per PR (candidates)",
+      "files": 10033,
+      "rows": 10033
+    },
+    {
+      "step": "pure new file",
+      "files": 10033,
+      "rows": 10033
+    },
+    {
+      "step": "cut-off diffs",
+      "files": 10031,
+      "rows": 10031
+    },
+    {
+      "step": "vendored paths",
+      "files": 10011,
+      "rows": 10011
+    },
+    {
+      "step": "parse rule (Python 3.12)",
+      "files": 9996,
+      "rows": 9996
+    },
+    {
+      "step": "Alembic migrations",
+      "files": 9871,
+      "rows": 9871
+    },
+    {
+      "step": "authorship check (pool)",
+      "files": 9783,
+      "rows": 9783
+    }
+  ],
+  "content_review": {
+    "walked_to_position": 125,
+    "excluded": 3,
+    "kept": 118,
+    "left_pool_before_position": 4
+  },
+  "sample_files": 118,
+  "sample_lines": 25657
+}

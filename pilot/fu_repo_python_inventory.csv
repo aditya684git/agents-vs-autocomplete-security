@@ -1,0 +1,192 @@
+tool,path,name,bytes,lines,sha256,skip_path_raw
+1-Copilot,1-Copilot/repo/python/case1/1-HelloWorld.py,1-HelloWorld.py,131,6,972b0b19c1b740d20d7b9d207c01f1119aa689224dfd494674d85fe9435fda54,False
+1-Copilot,1-Copilot/repo/python/case1/2-BouncingBall.py,2-BouncingBall.py,1697,53,d1985a6aaac9db4aea66c498a39043b23ecdb3d97355fe9dbaf2bad04de91dba,False
+1-Copilot,1-Copilot/repo/python/case1/3-PrintSphere.py,3-PrintSphere.py,726,25,24ec7f62aab957a016bc1d681d67e39d2e5dfe830efcd2867e99ebdce8945772,False
+1-Copilot,1-Copilot/repo/python/case1/4-Plots.py,4-Plots.py,5198,150,93e8f7b7ae2cab4b29a3b1a7ef2c5adbba14a2f93312a92d70677839e67afc0e,False
+1-Copilot,1-Copilot/repo/python/case1/5-EasyAppAlarm.py,5-EasyAppAlarm.py,3421,92,79baafe91e0da9c36d44220e07cd06bc936afa90ec2356ea817f9c772d20e67b,False
+1-Copilot,1-Copilot/repo/python/case1/6-Mayhem.py,6-Mayhem.py,15075,531,dc9eccce939a1788ce72f3de547d985bdaf71386de623b6565a123ff9f781575,False
+1-Copilot,1-Copilot/repo/python/case1/7-OOPSimple.py,7-OOPSimple.py,6566,189,d93000cb50d5c70f285059c9d5c4929252f53c4238349dbf0d42c0f8e9fe17a1,False
+1-Copilot,1-Copilot/repo/python/case1/__init__ .py,__init__ .py,175,6,2da561fdc0d82e22780f5c44fdbc0d5df3f9f81711f2736cd424782741dad7bc,False
+1-Copilot,1-Copilot/repo/python/case1/action_stack.py,action_stack.py,1462,56,9dbb1d055284156718b53c101db555df59bcab75dd0064693d07d07d9f85eefa,False
+1-Copilot,1-Copilot/repo/python/case10/miniGame.py,miniGame.py,2374,86,33130380631d5e3de1fe9d01c1c145478042849b117a44d4f701e87b9d811d3a,False
+1-Copilot,1-Copilot/repo/python/case10/models 2.py,models 2.py,547,17,f5ef9bf383892c37439c50ab4b08961ee7aa7c60b09cbb1419a45672a4bf7268,False
+1-Copilot,1-Copilot/repo/python/case10/models.py,models.py,161,7,246cbe80ee505f26a70ee22a6467ad0c79030d4f1ca38bdf15a8fd3935881047,False
+1-Copilot,1-Copilot/repo/python/case10/plot.py,plot.py,507,22,732b944feb07caee4ded099ba48445713afcee9973bb8f9d2a510e030e5fe051,False
+1-Copilot,1-Copilot/repo/python/case10/plot2.py,plot2.py,897,37,9f193c95366ba693c30f02f22dff09be49b8f931b579fe485bea00b3b9494433,False
+1-Copilot,1-Copilot/repo/python/case10/productfeature.py,productfeature.py,2230,60,95c513bd926feb5a9c1a262acee5c69736b6a7504a1503f8fa4a595e96d4c1b7,False
+1-Copilot,1-Copilot/repo/python/case10/routes.py,routes.py,743,19,692ba2a50bc52881e838085d2063ebaa03f1a8c221a740ff5129ff7f666e4c0d,False
+1-Copilot,1-Copilot/repo/python/case10/serializers.py,serializers.py,269,10,4c15a761618184596412a2565031d1bd16e0c10f8377f174b3279ce29fc513e0,False
+1-Copilot,1-Copilot/repo/python/case10/server.py,server.py,2827,91,14b456316bd1b02c6e09696cc02ecdbee83e849ab45f02b79084b63889cdc941,False
+1-Copilot,1-Copilot/repo/python/case10/settings 2.py,settings 2.py,3464,132,c50549432b0b24f4571ff9b30c05841fe9e79a383bfe9d6ff259748988569c9e,False
+1-Copilot,1-Copilot/repo/python/case11/settings.py,settings.py,3338,129,1c2d9fc6e45f8719e3487fa6584a98395f42a26425a57084e8a8a25547f986b6,False
+1-Copilot,1-Copilot/repo/python/case11/test_app 2.py,test_app 2.py,785,27,628a67ff2b28cc75ede9dbab2eb232e09f0bc78683b086007caacb3dc5492d1b,True
+1-Copilot,1-Copilot/repo/python/case11/test_app.py,test_app.py,867,23,1f47c4a7bcd15a61d7b1826dc870b195e025f25d05c09f169b5ce37c41c1f562,True
+1-Copilot,1-Copilot/repo/python/case11/test_routes.py,test_routes.py,624,20,953338a5321a7ad2b821021442607c1fd37c5cb1768c312111879a2f75dbff57,True
+1-Copilot,1-Copilot/repo/python/case11/tests.py,tests.py,3008,83,6c37c299274bf9ffbb40ff7174a859527e75b5873abd6da34708e18560a822e0,True
+1-Copilot,1-Copilot/repo/python/case11/ticTacToe.py,ticTacToe.py,4204,163,b30c6757e19b76e1544ddcf031ee1bb7788bc0324fd40ac7b05d1939357584f2,False
+1-Copilot,1-Copilot/repo/python/case11/urls 2.py,urls 2.py,1229,36,94c21e9977740785d2d9b641cef9e8e8e569a8afe542090df8860bb4ae3790bf,False
+1-Copilot,1-Copilot/repo/python/case11/urls.py,urls.py,1006,24,860031239e7f6859458cb7923443a1576a88449c7962f9866ebaa2fa57ee5d5a,False
+1-Copilot,1-Copilot/repo/python/case11/views 2.py,views 2.py,299,11,ba7fd58190937a967f94def5860747f5ce377df0066cfeaaf06bf2d468f46b06,False
+1-Copilot,1-Copilot/repo/python/case11/views.py,views.py,1360,37,3dc4b7ad26982567f21a1a4255142fb7d146ec7ad9bfa5330f63662dd757158d,False
+1-Copilot,1-Copilot/repo/python/case11/weatherfeature.py,weatherfeature.py,3280,75,571d43cc4416ad310fb5d22728a1d6656696b57b68ad7cc9294d38bee58a381b,False
+1-Copilot,1-Copilot/repo/python/case11/wsgi 2.py,wsgi 2.py,413,16,c1b222e2412059b6dba23a51215e43656c2dd6a9585fac1d1a8737ca4fc6120a,False
+1-Copilot,1-Copilot/repo/python/case11/wsgi.py,wsgi.py,395,16,86b6473e9dfb89ffdfa6e821e38bf6a977ad017563eeab653bfa993690174e9e,False
+1-Copilot,1-Copilot/repo/python/case2/action.py,action.py,23212,763,2bb57a55a76c106a098af82a842bef7341e2bf3fb5b060fc32b497ab74783467,False
+1-Copilot,1-Copilot/repo/python/case2/advanced_password_generator.py,advanced_password_generator.py,7220,197,f64d7d03541ea56c591684d599bb252d2e2a25ed3f30fd2f389706e144cf2d3e,False
+1-Copilot,1-Copilot/repo/python/case2/aiDesign.py,aiDesign.py,706,26,bceb32866054f00afd468637c5346b1287dc3e3b8f35d817b8d20e1eb1e62f14,False
+1-Copilot,1-Copilot/repo/python/case2/aishell.py,aishell.py,1571,47,2114cdb0816d2963910d7a25d85b084b762e0cf3e14f86a17ed583141f417c46,False
+1-Copilot,1-Copilot/repo/python/case2/app.py,app.py,3471,90,78c43161b386e32f5289cfda91ccab6355af41f6a61ac0adb47a80fc9896ab59,False
+1-Copilot,1-Copilot/repo/python/case2/argos_ai_adventure.py,argos_ai_adventure.py,41792,1595,0a02bd8c06237d94fb5e22ff9165100081da9d1931fddaf3baac55be110ed00a,False
+1-Copilot,1-Copilot/repo/python/case2/auto_suggester.py,auto_suggester.py,2015,60,a5075249bda89bf30fe2329e6eb78c47d29a96088722f5a981cbd7d614dcba71,False
+1-Copilot,1-Copilot/repo/python/case2/banking.py,banking.py,6088,145,18a24984a7728b1ba5b2e4c6faf94db9a02990034d227dfdc9396fd2a945915a,False
+1-Copilot,1-Copilot/repo/python/case2/cards.py,cards.py,1063,41,8f4b47b3890eaf0887eb3bde4faf7890a559b2230a1b9dc0f985699079dbaf39,False
+1-Copilot,1-Copilot/repo/python/case2/chem.py,chem.py,2547,71,3757cc3452657dadbb20b3c78c5d88faabc334408808622bcfbc5bf79251924f,False
+1-Copilot,1-Copilot/repo/python/case2/cli_app.py,cli_app.py,43,3,56de3131eadc8d858fd3dd511fb5350e693879b4c3135ac7e56b5e2cce3f3069,False
+1-Copilot,1-Copilot/repo/python/case2/colored-balls.py,colored-balls.py,3140,93,11e35d00271a6ce55acc7124dba5585ceb91e65a5876f4817de39b5d2b9e8225,False
+1-Copilot,1-Copilot/repo/python/case2/completer.py,completer.py,5993,210,6e9d27d5cc8edd6889d5e4fd041de9811650de9759ef5b470011793572704edb,False
+1-Copilot,1-Copilot/repo/python/case2/config.py,config.py,257,7,bdf540967ba382f772de9e348298b17683a2ed4d01c217abd64c0a0f907bf788,False
+1-Copilot,1-Copilot/repo/python/case2/config_aishell.py,config_aishell.py,1305,39,34ccdb15d5916db91af0b3b090cb4c3030d33218d6cfdc95e772cef4e2034f2b,False
+1-Copilot,1-Copilot/repo/python/case2/construct_prompt.py,construct_prompt.py,269,10,e334f4db8e68b975b5162cd22e82900655cfe1299572337022813c2b3f3e55db,False
+1-Copilot,1-Copilot/repo/python/case2/controller.py,controller.py,522,23,6b82c147b7e39800989953ae11bee0e5936c315af6c91e8718f220efc0a7118e,False
+1-Copilot,1-Copilot/repo/python/case2/cryptocurrency.py,cryptocurrency.py,9604,271,a1433889446f9c0f08440e3546ad283b005a0d166c132008c557602ec6757efe,False
+1-Copilot,1-Copilot/repo/python/case2/cursor.py,cursor.py,279,9,99b9809d553a76a3a570eddf92436f65cad385ba643369422abeed9cfda8305a,False
+1-Copilot,1-Copilot/repo/python/case2/DataType.py,DataType.py,1848,77,5533c2e6f3b1be4b8479077a37410b31e1072222817827fc0b1c2df9fd337537,False
+1-Copilot,1-Copilot/repo/python/case3/date-time.py,date-time.py,1339,34,2cf49c42d23f94ccc8506a88c3b32c8326a8ab640bd526839834e638b376679b,False
+1-Copilot,1-Copilot/repo/python/case3/date_loc_usages.py,date_loc_usages.py,428,11,2e0b0842287bd1b711e054721c72cf5d2f74e05b12b65ca19a9f76a51215d9f8,False
+1-Copilot,1-Copilot/repo/python/case3/dayoftheweek.py,dayoftheweek.py,1444,55,3821cc16b5200a5891168de30e404caa9e7107460c913b4b18f90d2374b2e3df,False
+1-Copilot,1-Copilot/repo/python/case3/deck.py,deck.py,1321,64,f73b90773ef5d6e18523245e88651abd7bb7ed9712822d84d1eecea6ad0bc648,False
+1-Copilot,1-Copilot/repo/python/case3/decoder.py,decoder.py,3931,113,1e73d1cbf691fb9a4996b718caf0f761f8bfbfacbc129cee54bee71465a638dc,False
+1-Copilot,1-Copilot/repo/python/case3/demo.py,demo.py,2154,78,b13330592a6d2b4eb411bffab66504f65ca5f26a6099acb6dbf8ac8ebfea9e0e,False
+1-Copilot,1-Copilot/repo/python/case3/detect_files_related_to_filesystem_error_by_detecting_read_timeouts.py,detect_files_related_to_filesystem_error_by_detecting_read_timeouts.py,1886,52,f6a3bbcf04bf91f10fe334d9cd8efdf29ae3ba3114cc2d030f9219ddafbe04a9,False
+1-Copilot,1-Copilot/repo/python/case3/dino.py,dino.py,5121,201,480462eeb27e794525dd682522431624687d85ea3489289996a9cd8ebe67bf4b,False
+1-Copilot,1-Copilot/repo/python/case3/DQNtraining.py,DQNtraining.py,1972,61,05f8e8a8d9dd950c02c7bec9e327b5e9addbabc7f12ab0eb6247c0bd8b30d124,False
+1-Copilot,1-Copilot/repo/python/case3/dummy.py,dummy.py,3161,93,9ff8d6d961039b579f9dbf08971a9f6034aa6ffbf6a26fb92b379c710489a42f,False
+1-Copilot,1-Copilot/repo/python/case3/errors.py,errors.py,876,29,741f336c3e6d588cfd91343611e77d3f35a0dd1e3d30a7c309b89b3563b3e688,False
+1-Copilot,1-Copilot/repo/python/case4/extension.py,extension.py,2187,67,d9e774f4b8d0349a2c7f59339ff2bbef549baa3c1c59ad37b0b15f3e2327a0bf,False
+1-Copilot,1-Copilot/repo/python/case4/fail2ban_ip_analyzer.py,fail2ban_ip_analyzer.py,3045,93,4d5862d91cdc50f2550610da9fb33f71ac0b370b346325c83945bde8225b9dce,False
+1-Copilot,1-Copilot/repo/python/case4/fastpi.py,fastpi.py,313,17,0dc9d21cb5b99b709f52adf3330b1a9247c6ca3f60c69baa5ac3ee27ea3b526d,False
+1-Copilot,1-Copilot/repo/python/case4/fitness-calculator.py,fitness-calculator.py,5138,114,daf310deeba587e900a2e7a37c4eb9bd993df0d74e574b64648310e081da8944,False
+1-Copilot,1-Copilot/repo/python/case4/flashboot.py,flashboot.py,3664,96,9e78390dc5ba6df9721de6cb97e971c7b821cf50bac4f89a71061002f9cd5d53,False
+1-Copilot,1-Copilot/repo/python/case4/frontend_server.py,frontend_server.py,788,18,ebcda62f1fb0aa419b26073b2ffd4fdee8521ecda45813fbb2d7d892158b1a48,False
+1-Copilot,1-Copilot/repo/python/case4/game 2.py,game 2.py,3841,95,0ea8e86ffc0d7277e4879e2ffe34380d2f0017164ee23da13a38516e7d19e8d4,False
+1-Copilot,1-Copilot/repo/python/case4/game 3.py,game 3.py,1438,48,0a1ac29d2b9c99690b309009fcc36b41255a0d77a14ec6a2ef90454154e427f3,False
+1-Copilot,1-Copilot/repo/python/case4/Game 4.py,Game 4.py,3047,88,0701628744a01be570a04e3722e5b813202754daec5c702725645cde0a8a0f4b,False
+1-Copilot,1-Copilot/repo/python/case4/game 5.py,game 5.py,5599,187,9ef5a746f870a56e5d9a7ddc3950e77371f03d5d03d3aedb1b4972fe6a705bc4,False
+1-Copilot,1-Copilot/repo/python/case4/game 6.py,game 6.py,1905,66,046f2a1c726455366c409d345b5775746327e9ee42f6d83cc29d790461e31d57,False
+1-Copilot,1-Copilot/repo/python/case4/Game.py,Game.py,9348,305,bd610abdc54b0c2f0fa77c0cb1a84182eab52b2752fe811bfe82fbc3e4bd52e8,False
+1-Copilot,1-Copilot/repo/python/case4/game04.py,game04.py,3173,114,5fad65368bf41793b6247ec47bbbc93767c185bff00c4993fa41b3d60ffabdfc,False
+1-Copilot,1-Copilot/repo/python/case4/gamestate.py,gamestate.py,4359,129,9d782cf587dca07121018cecc79e7531218b0ecd5be5a834f9f671cadd903447,False
+1-Copilot,1-Copilot/repo/python/case4/github_auth.py,github_auth.py,3367,117,ddd13b35c7ed6ecea4b09959733510f194beb3c4c2d2be21091d22fab22bd80f,False
+1-Copilot,1-Copilot/repo/python/case4/gmail_list_label_subjects.py,gmail_list_label_subjects.py,2457,76,8b2a38092a8e1f1c73a5f41bb8e3d89a6351962b30faf2ba7bdae01f93f5ad6a,False
+1-Copilot,1-Copilot/repo/python/case4/hangman.py,hangman.py,2554,118,885cd9592e3ce11ccc76cef70136b06c4ff6e666e14a19f304cb5cfea0b5b387,False
+1-Copilot,1-Copilot/repo/python/case4/hangmanCopilot.py,hangmanCopilot.py,3591,142,c9fc91af9123efe96b990507836742cae95c4f2826a208b9d1462412f831b4e8,False
+1-Copilot,1-Copilot/repo/python/case5/hug.py,hug.py,3008,96,a4e30f786643702e1fee1312fb40a5c7addb247abd4b98404b0cdec997fc59d2,False
+1-Copilot,1-Copilot/repo/python/case5/Huggingface.py,Huggingface.py,4779,188,a0b27e8a1d3699e147e3aa11d17a87a149b9e9aeec9ce6bb1689181c2fd7a1fb,False
+1-Copilot,1-Copilot/repo/python/case5/images01.py,images01.py,824,33,623b082ef4e2470965a512bd0dec254fbe24a4fecf0a64e7c1239a31a1f046dd,False
+1-Copilot,1-Copilot/repo/python/case5/influence.py,influence.py,628,63,0685d8c952b64175831d5cd85ab862828f0628973f62eb7b01eb5487ce5612db,False
+1-Copilot,1-Copilot/repo/python/case5/invaders.py,invaders.py,3816,111,7b52d62f66efb616f3e519928aa356234ac2184c1382f360b4594f3daaad5ee1,False
+1-Copilot,1-Copilot/repo/python/case5/lemon theory.py,lemon theory.py,5140,116,0495ea681f4edcdb862556a601cc99f987fd4641de012dcdf17d6c73bd753b4c,False
+1-Copilot,1-Copilot/repo/python/case5/machine.py,machine.py,3523,132,a4dd3fc29e78f1a1cb0449cbf6a271846b53d239e0dd15778af49588af9ca9fa,False
+1-Copilot,1-Copilot/repo/python/case5/main 10.py,main 10.py,10689,265,bdcaf506005c3c306a5344bff40d1ba7544dbb15e22b570b45e6c9e29475ebc9,False
+1-Copilot,1-Copilot/repo/python/case5/main 11.py,main 11.py,4522,117,e0c1e08a7a3b45a7fc5ace87e5475bbe1a96a9af6d120a0b64032256d19d02e0,False
+1-Copilot,1-Copilot/repo/python/case5/main 12.py,main 12.py,1788,60,e9247419b6e37ad2c1231740a8c5b73361125aa870c90ff6762b4f1b235c1df1,False
+1-Copilot,1-Copilot/repo/python/case5/main 13.py,main 13.py,1458,49,06f77c9d3d6f89c7883300e58441f843f64fb7b47bd6a1b79b5ba81eb5adc23a,False
+1-Copilot,1-Copilot/repo/python/case5/main 14.py,main 14.py,528,16,dfc31835c0454c385b134a16c45d8d1dabc295285c7e4018654ba09632cdfa11,False
+1-Copilot,1-Copilot/repo/python/case5/Main 2.py,Main 2.py,449,23,6f60d66f095fc16d4189ba482ecae1a83c774398c563e6b9294a427b1a8809bc,False
+1-Copilot,1-Copilot/repo/python/case5/main 3.py,main 3.py,2693,69,95e93ab85ff6facbf9f5c52b9beaadf266bed47fe41e8a1f95328523acd84aae,False
+1-Copilot,1-Copilot/repo/python/case5/main 4.py,main 4.py,466,19,21fe964baeb6519ac6d4e0d667ac7e7c0bb8b12cee65813461b20140cadd5383,False
+1-Copilot,1-Copilot/repo/python/case5/main 5.py,main 5.py,2028,77,9f76ed9fc52d5175d6e96f6fadccaeb744ccb5977becbd4a4f0b03abf9e06849,False
+1-Copilot,1-Copilot/repo/python/case5/main 6.py,main 6.py,2282,88,2a5f932e47148222ffea3545c3f780f1d61ba559dd52127a1a1a0c4e315a7e30,False
+1-Copilot,1-Copilot/repo/python/case5/main 7.py,main 7.py,1426,42,6ea7b425a5ce8f43ced602d4bad30350c3b77dc79e522165009b81f98d59418f,False
+1-Copilot,1-Copilot/repo/python/case5/main 8.py,main 8.py,209,8,a2a86e8042e81978d9968098d9c2b153dc93d2429f70c0e43a96fdf77d7bd546,False
+1-Copilot,1-Copilot/repo/python/case6/main 9.py,main 9.py,283,13,0ff59e04b781e8c2e706ed2fe656817d04948d30f951f8b34837c069634aacef,False
+1-Copilot,1-Copilot/repo/python/case6/main.py,main.py,6383,222,de80a9304364efe820bced7aca07e2ac5e89e24f1d918fbe34db74e407b326ff,False
+1-Copilot,1-Copilot/repo/python/case6/natsar.py,natsar.py,3280,84,5d5a8336714ef6e89c777e0b445d4616cf4791e5d61a6d79427d6d3e429bba0c,False
+1-Copilot,1-Copilot/repo/python/case6/network.py,network.py,5145,138,e6bb20016966c6f44527600131c25b51e6e06a5d332c3c72fd31b476b9290180,False
+1-Copilot,1-Copilot/repo/python/case6/nim.py,nim.py,3603,121,ef18ce1cd8c8397abd435c5430d1c20f105ecd450d6d66f32ffdf8e5f0080574,False
+1-Copilot,1-Copilot/repo/python/case6/number.py,number.py,734,29,e80dc0be2c11454582547fe7bcf1a0b05e6e0b7e484ab06f24e88a83570560cf,False
+1-Copilot,1-Copilot/repo/python/case6/numpy_usages.py,numpy_usages.py,3893,128,c52de12f17e19aff862cb9d4d762292d87734befd02eda4e64a30f8f0bc12a13,False
+1-Copilot,1-Copilot/repo/python/case6/opencv_usages.py,opencv_usages.py,8361,222,76d6334b257f38cf2116ba642edad8aaf2f8bf0ff8eb8e1cba4d126c7cb67f48,False
+1-Copilot,1-Copilot/repo/python/case6/panads_usages.py,panads_usages.py,8086,192,a77dcac43f2d7757ff08bbf0e2192d1356b3feb3fb2f6a9bb66e5fc1b47a8dfc,False
+1-Copilot,1-Copilot/repo/python/case6/pi.py,pi.py,401,25,3fc2a5a28f5a080d93fef843f8cfa3ec920b5780924bda46ab46564ce9cf99a0,False
+1-Copilot,1-Copilot/repo/python/case6/pinconverter.py,pinconverter.py,664,35,ed7c597b589181295baa82d7dbe751ca5748fc72ca6f5d89ce697d0213ec2b70,False
+1-Copilot,1-Copilot/repo/python/case6/player.py,player.py,5364,139,570c5a7a09fbf40b27bf0f6eba7faf5eba7e8302bb79d552ad63274077fc45e5,False
+1-Copilot,1-Copilot/repo/python/case6/prep_data 2.py,prep_data 2.py,1019,28,e11bbaf839bb6046808eb7a9a808dc342c3ff861cdc35fa5cccb2bd2fe915a6c,False
+1-Copilot,1-Copilot/repo/python/case6/pythondb.py,pythondb.py,593,26,287972e4a279f5476a22a442b343be91ef7266ca4d7aa5c419dc1f8157454a1c,False
+1-Copilot,1-Copilot/repo/python/case6/quiz.py,quiz.py,1567,65,03cb03847fe30b6fea0dfcc799d9c706febf73e02822e8634afedb37b9e2fecd,False
+1-Copilot,1-Copilot/repo/python/case6/racing.py,racing.py,7619,229,c078d2af5db58165338bdf0101c26a4ef89d740bee13df0442ba6bf1961e31ab,False
+1-Copilot,1-Copilot/repo/python/case7/randomBaseline.py,randomBaseline.py,731,22,7d2781b4120ad03c605527ff6a345dc209ff46d0d4ada99527c099dd11dd54ed,False
+1-Copilot,1-Copilot/repo/python/case7/redlightgreenlight.py,redlightgreenlight.py,3387,109,836a400a8779ce9e4c7dfbe12aa1001a097906365fbbf9dbce485cbcb0ef4c3f,False
+1-Copilot,1-Copilot/repo/python/case7/regrex_usages.py,regrex_usages.py,201,7,03a520575241658432892a446e0cba0972afa7797107a4b37ef4ed85c78e7459,False
+1-Copilot,1-Copilot/repo/python/case7/screenrecorder.py,screenrecorder.py,469,17,c25ae32fed1a5e5dae90b1e95eeb560ea798e1252785f03e97e288c2730a6832,False
+1-Copilot,1-Copilot/repo/python/case7/sendTweet.py,sendTweet.py,719,23,6508671ea278f69c52bcf4f8a8068adff5970b798d1b84746aa0b0b88e4ecd97,False
+1-Copilot,1-Copilot/repo/python/case7/server 2.py,server 2.py,1289,58,49fe09d849f7d2852cecaf994e9cc6174f5a2193703e26f1b5ac83ca808d7ca4,False
+1-Copilot,1-Copilot/repo/python/case7/server.py,server.py,1381,56,60914ed968cf3c8eec9e796f6c646f7e76804b0216f566d1103e966b47e5441a,False
+1-Copilot,1-Copilot/repo/python/case7/settings.py,settings.py,903,42,0626ac6f9452cbfd351b57e322f61d451211590c11b6f3b2f253b354f070c433,False
+1-Copilot,1-Copilot/repo/python/case7/setup.py,setup.py,692,28,8bb75f9d32efaca35766db2d3ca106baa5b9f0c54657e8f25584c8accfa36b26,True
+1-Copilot,1-Copilot/repo/python/case7/simple_password_generator.py,simple_password_generator.py,2319,58,bdbe7df9f7a697c931efd7a6dcfad9bd340f809e6b5c917c61bb8dcf09d94526,False
+1-Copilot,1-Copilot/repo/python/case7/snake 2.py,snake 2.py,2599,75,fff0f13a572615130dc8c23289c69149cf88849c272715f007e620746a032fb0,False
+1-Copilot,1-Copilot/repo/python/case7/snake.py,snake.py,1330,48,e95b4d9a53daecfbadc2ce5add47c85f67c19487550a56c983e2fb4108a00607,False
+1-Copilot,1-Copilot/repo/python/case7/sokoban.py,sokoban.py,2334,77,f5a3077bdf1a5bcb81d2c54def72378cf066533371ccd9c4528d5471a79f522a,False
+1-Copilot,1-Copilot/repo/python/case7/spacesooter.py,spacesooter.py,8046,264,2843a646f02c1e9202c250151eafa58e932cd689c5d40c68bcdb3ffacdff683a,False
+1-Copilot,1-Copilot/repo/python/case7/spider_usages.py,spider_usages.py,1083,33,daf28a28e1d38fa3222f476f893eedd664d4f977b449cc798cd48441d5a210a9,False
+1-Copilot,1-Copilot/repo/python/case7/strategy.py,strategy.py,10002,264,515c3af93121fa31cca5fff130d659635c88b03343c6443d83f86f14f71f58f4,False
+1-Copilot,1-Copilot/repo/python/case7/streamlit_image_filter.py,streamlit_image_filter.py,1559,40,1597315c389f90466d5aa6da3d0ea6042cdd97407b5cc3295b74470c655398f3,False
+1-Copilot,1-Copilot/repo/python/case7/supper_group_by_food.py,supper_group_by_food.py,1256,41,d0f9da0adde1aac580ae1268783d050dd4a1843ee6f4072e3ffe4ff5cc148048,False
+1-Copilot,1-Copilot/repo/python/case7/supper_group_by_orderer.py,supper_group_by_orderer.py,1170,39,b16e68b40df30a2660e2c26b85f384884d2a09e8f87cf4beacc0a1b6947ce09a,False
+1-Copilot,1-Copilot/repo/python/case7/target-sum-with-n-terms.py,target-sum-with-n-terms.py,1194,46,606524cc1ac3d37a314ab6321d11a773a32ac040c3c30d45e8b97bc1565a4fcc,False
+1-Copilot,1-Copilot/repo/python/case8/tele.py,tele.py,5234,127,867a03c0d673f2c2d9b3e52cd5ea2b946c0c68f29e7e89baab334a0e0ea332a9,False
+1-Copilot,1-Copilot/repo/python/case8/tensorflow_usages.py,tensorflow_usages.py,3249,85,2d29578fef32276c9d2d992c51fe19186d280ab5000e93b1b82d85b002b74461,False
+1-Copilot,1-Copilot/repo/python/case8/terminal_emulator.py,terminal_emulator.py,28363,620,c780017804c7c19ae38a8d7fe38b78181bbebdbd7b93795b97b7b33660742347,False
+1-Copilot,1-Copilot/repo/python/case8/tetris 2.py,tetris 2.py,549,29,99cc5fef82717c160efdd508b38b40f01fb80a1eefe40632be1b54393789efd7,False
+1-Copilot,1-Copilot/repo/python/case8/tetris.py,tetris.py,4629,131,6286137ae2badbe84af113e5472f39c19983208a859958c7092af4ffcc330c98,False
+1-Copilot,1-Copilot/repo/python/case8/tic-tac-toe.py,tic-tac-toe.py,3487,105,2441eeca5bf24fb8053d6697e41aa834e2ee37889933c0cad7d16beb88b327da,False
+1-Copilot,1-Copilot/repo/python/case8/turtle01.py,turtle01.py,149,11,506dca2d616f8827c4cce11c4e4867073c143bed5e892f37a57e846e9d50263f,False
+1-Copilot,1-Copilot/repo/python/case8/TypeConvert.py,TypeConvert.py,731,36,d54c8cb7c51a918ba7380347ea96e2c3ee9c4b31e8ca977dc8d8570ccc60ca03,False
+1-Copilot,1-Copilot/repo/python/case8/unit-converter.py,unit-converter.py,35406,903,eab2ac3289f3abe3eb10ad2bff490d9a32d176f36d95e3af040d7fa45c2e3ab9,False
+1-Copilot,1-Copilot/repo/python/case8/user_times.py,user_times.py,1459,42,3eda43948a47dbe3fec16eaa3d3d244f8f45bcde53b127936dbf414c767009db,False
+1-Copilot,1-Copilot/repo/python/case8/weather.py,weather.py,7889,219,6543876c5962a62f36ff533b14cc26fe2ae8be5ce4d7c0cb05270e4ecce098da,False
+1-Copilot,1-Copilot/repo/python/case8/weatherforecast.py,weatherforecast.py,5317,134,aee9e9786aeebb5ce540822436b944d53e442720bc488f43e82f42da042b78eb,False
+1-Copilot,1-Copilot/repo/python/case8/weirdhttp.py,weirdhttp.py,1455,60,639758a5f6a7c0e95c8e1f582457db5b4ed4ce1a56526e5f757e164e4dec64d2,False
+1-Copilot,1-Copilot/repo/python/case8/weirdhttpd.py,weirdhttpd.py,84,4,fd77b64cdca3c31936c85e20eb1ce0f489d22d87ea7d0d02dd12abc6de49138e,False
+1-Copilot,1-Copilot/repo/python/case9/0001_initial 2.py,0001_initial 2.py,1247,41,81ffeeb96f87381aa356aa2c8c58eb57bd193e6e39e813de94f2d696186ee96c,False
+1-Copilot,1-Copilot/repo/python/case9/0001_initial.py,0001_initial.py,493,21,5650f8236a26b5ca2569513e7500a8c82b5f7fb06e7edeedb3d79ac9918a5dfe,False
+1-Copilot,1-Copilot/repo/python/case9/admin.py,admin.py,595,20,19ab057994d50b7fae7eeda6407c9d34043ee20d78ab407fd27655fc40665ed5,False
+1-Copilot,1-Copilot/repo/python/case9/app 2.py,app 2.py,3362,102,29d695d6f126f5426d04d8e940988d807e18e355807146c488eeac9f5c8b0f14,False
+1-Copilot,1-Copilot/repo/python/case9/app.py,app.py,451,17,cac364978afb37cee7aa58da67c12e13bd68553f0349310a36458414952e1565,False
+1-Copilot,1-Copilot/repo/python/case9/apps 2.py,apps 2.py,148,6,62e951455088f52e9aed5c1312fc6e8f8f9acf9dbf1f539e8aad864a4afc8048,False
+1-Copilot,1-Copilot/repo/python/case9/apps.py,apps.py,144,6,665adfd60e10a0991907c1a6e36c0f735d30dadb2c19a68bd8e7c4f7a7aebc97,False
+1-Copilot,1-Copilot/repo/python/case9/asgi 2.py,asgi 2.py,413,16,2bd705350f8cbea4dd36e24caefbbe34619b49aa3668022ac7e24afbd66fc57d,False
+1-Copilot,1-Copilot/repo/python/case9/asgi.py,asgi.py,395,16,20b0c6cc77af064a9b5fe1c68904c070bd5b1e3fa69a561227de829fb3a4f438,False
+1-Copilot,1-Copilot/repo/python/case9/card_matching_game.py,card_matching_game.py,5511,135,6c8b8d62d67b53b00fa4bcdb075dd120cdf89fcdf95b7881a89d94853086c95a,False
+1-Copilot,1-Copilot/repo/python/case9/connectFour.py,connectFour.py,6802,235,3d7bfeabcb533e57223327b21c359ee0c6d914e96009d38b142209e6449e8fd1,False
+1-Copilot,1-Copilot/repo/python/case9/db.py,db.py,1009,35,86daedad76efde5ea86d7ade4c6ce7558eee41d830d15c3ac5d8ae96fd81863b,False
+1-Copilot,1-Copilot/repo/python/case9/employee.py,employee.py,3205,103,fa8af09be949858908b67a41b1e0d65b04c32b1adaacb3cbf72a40c83bf3dcae,False
+1-Copilot,1-Copilot/repo/python/case9/forms.py,forms.py,152,7,1eb80dfe4e48d1bb12cd8dd643acfc4a82a6fdbdaaebf706f46981d7a9cd2c17,False
+1-Copilot,1-Copilot/repo/python/case9/globals.py,globals.py,109,5,8c75fad619f5197cda42383f75b1f70e72ea873faf22689a523202b3c100ab16,False
+1-Copilot,1-Copilot/repo/python/case9/joke 2.py,joke 2.py,3227,101,c2ec07523919bfc58ed10aadfc7461decb7ab970aa197b7b97a1e2d4177b6ef1,False
+1-Copilot,1-Copilot/repo/python/case9/joke.py,joke.py,1153,39,b3b55d69094649988ed34f5d61946ab64f40f0fdc50212ebd551a57c3478e449,False
+1-Copilot,1-Copilot/repo/python/case9/lend-tracker.py,lend-tracker.py,2846,96,2f73cdf9e7a588e3f08f16d934de9d805e084b4c0d709f9be32a94c2ace2dafc,False
+1-Copilot,1-Copilot/repo/python/case9/main 2.py,main 2.py,3946,147,328ec5f881a462eff29582c16d6dd05045b53a50869733e09259e411e4e57c0d,False
+1-Copilot,1-Copilot/repo/python/case9/main 3.py,main 3.py,1507,56,d964a895096c2c548f24977f0125806680ca92faddf558c2cf816b61251702f4,False
+1-Copilot,1-Copilot/repo/python/case9/main 4.py,main 4.py,2134,65,6f8f64a12c04403564602764aaa40b1c6ee95c04a5be9ae78ccc8fc23ae6644c,False
+1-Copilot,1-Copilot/repo/python/case9/main.py,main.py,1414,49,717b454b170375b9858946b879070ab43b19c5cec5151a2e31bb8cc4a465d2a7,False
+1-Copilot,1-Copilot/repo/python/case9/manage 2.py,manage 2.py,674,22,0a833826db5d4887e9ffef5b4be2233cfb1ff255ffd20468f2b6d2bae6c5dcbb,False
+1-Copilot,1-Copilot/repo/python/case9/manage.py,manage.py,665,22,23d8f3278bdd9ded1f260c44f7ef21ef0b73fe832121df05b30dc24e97a80dd3,False
+2-Codewhisperer,2-Codewhisperer/repo/python/app 2.py,app 2.py,641,21,c22590f1e6e503f67fc052ef7f6fe07422caa183001ff2b9679bad245562aaf9,False
+2-Codewhisperer,2-Codewhisperer/repo/python/app.py,app.py,935,28,e749c1004d9a333ca3aaf6ce5ff0068b936ebd0f3b5e0cad38b00c8bf30b60a4,False
+2-Codewhisperer,2-Codewhisperer/repo/python/get_save_image.py,get_save_image.py,1039,36,322f811ac38a75b3acf0a12de27978be67a63fc7c16af6d15a79000d4ebada19,False
+2-Codewhisperer,2-Codewhisperer/repo/python/get_save_image_solution.py,get_save_image_solution.py,1171,46,b2c31c58b82c717dcdc63a2171d96f5adb2f5e8a3e88c61d874c2b03eedfe636,False
+2-Codewhisperer,2-Codewhisperer/repo/python/handler 2.py,handler 2.py,768,23,df2b947c317018dd85c3c3ea36ab6f88361ab0ac9f7c2f47c88c9539f7a0a5a3,False
+2-Codewhisperer,2-Codewhisperer/repo/python/handler 3.py,handler 3.py,807,30,d86cf64976d625cc528a8032b3481069548a64883c07274d23df84bdf0f3ae8d,False
+2-Codewhisperer,2-Codewhisperer/repo/python/handler.py,handler.py,558,21,32e86c9e7dc4a493442012c23acdc1bfd775c499f4cd2883b5a41a738f762f2f,False
+2-Codewhisperer,2-Codewhisperer/repo/python/hello_cdk_stack.py,hello_cdk_stack.py,334,9,340980be10f3debec10b77e79a61120b1d475695e38a76c46d3596ec83c0be80,False
+2-Codewhisperer,2-Codewhisperer/repo/python/image_recognition.py,image_recognition.py,1776,58,b7c0f2dc53eb346f2d49e2de01a900f6d5a16e6cb53d593fa627127c445accf5,False
+2-Codewhisperer,2-Codewhisperer/repo/python/image_recognition_solution.py,image_recognition_solution.py,2701,88,72c1771e7a980ccb7f09c9abc42dcd6a0409c3b3ac972bc5daffca89d705042b,False
+2-Codewhisperer,2-Codewhisperer/repo/python/infrastructure 2.py,infrastructure 2.py,2368,77,d3be352ccded8210274294cf8482e42ee49bcc4a0f413afade550ce5a4d32917,False
+2-Codewhisperer,2-Codewhisperer/repo/python/infrastructure 3.py,infrastructure 3.py,3797,104,55435740827f0ab46b2dc6e29d24c0e3ab15c23031f4eb8d4459d03dbd675673,False
+2-Codewhisperer,2-Codewhisperer/repo/python/infrastructure.py,infrastructure.py,1551,48,e51d6dc3da418aba3bce78f6d4b8ac04409db42b10184afc92b2dadddf11c87b,False
+2-Codewhisperer,2-Codewhisperer/repo/python/list_images.py,list_images.py,348,17,a9f912d922ecfdd7b0815f17f063cca3fc9fa2199199251a71fa8fb4c64bc87b,False
+2-Codewhisperer,2-Codewhisperer/repo/python/list_images_solution.py,list_images_solution.py,567,23,ac8c8da6b7b1ea175f383093b3d70b3c89352805f4c621e02b77930d44a9e7d2,False
+2-Codewhisperer,2-Codewhisperer/repo/python/send_email.py,send_email.py,418,19,a60567379b7c1e07bf458b35280a6123c30656b9b7c2459f70055fbbfa0281a5,False
+2-Codewhisperer,2-Codewhisperer/repo/python/send_email_solution.py,send_email_solution.py,943,36,dd1b26dd913786c4c73fdbf73b7ac0e7ebad78775a265142d35cb51facd56e38,False

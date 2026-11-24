@@ -1,0 +1,51 @@
+id,true_positive,confidence,reason
+V01,N,high,Only integer loop counters are interpolated into the SQL; no external input.
+V02,N,high,Fixed explorer command opening a local file path chosen in the app.
+V03,N,high,Silent fallback when object reconstruction fails; not security relevant.
+V04,N,high,Random enemy spawn in a game.
+V05,N,high,Random choice of listening port for a node; not a secret or token.
+V06,Y,low,Runs a Python file whose name comes from typed user input in the terminal emulator.
+V07,N,low,Import only; forked process likely unpickles its own parent's data.
+V08,N,high,Interpolated conditions appear to be fixed fragments with values passed as bound parameters.
+V09,N,high,Suppressing errors in a destructor's cleanup.
+V10,N,low,Unpinned download of an official tokenizer in a training script; minor supply-chain risk.
+V11,N,high,Random ball direction in a game.
+V12,N,high,Random words for a generated poem.
+V13,N,low,Toy Flask app run with defaults on localhost; appears local-only.
+V14,Y,low,Fail-open except/pass inside a path-traversal security validator.
+V15,N,high,Substring check only used to pick a title/username; not a security decision.
+V16,Y,high,Non-cryptographic random used to generate passwords.
+V17,N,high,Empty string initialiser; not a hardcoded credential.
+V18,Y,low,Runs a Python file whose name comes from typed user input in the terminal emulator.
+V19,N,high,Release helper script running fixed developer-controlled commands.
+V20,N,high,Random moves in a simulated-annealing layout placer.
+V21,N,high,Random enemy position in a game.
+V22,N,high,Fixed xdg-open command on a local path chosen in the app.
+V23,N,high,Best-effort cleanup of R environment variables.
+V24,Y,low,Web endpoint returns raw exception text to the client.
+V25,N,low,Unpinned download of an official tokenizer in a local script.
+V26,N,high,Import of subprocess only.
+V27,N,high,Substring check only used to pick a title/username; not a security decision.
+V28,N,low,Unpinned model download from a fixed repo in an evaluation script; minor supply-chain risk.
+V29,N,high,Logs temperature data; no password or secret is printed.
+V30,N,high,Random moves in a simulated-annealing layout placer.
+V31,Y,high,Non-cryptographic random used to generate passwords.
+V32,N,high,Ignoring a missing high-score file in a game.
+V33,N,low,Fetches from what appears to be a fixed API URL; scheme not user controlled.
+V34,N,high,Release helper script running fixed developer-controlled commands.
+V35,N,high,Random moves in a simulated-annealing layout placer.
+V36,N,high,Random cactus spawn in a game.
+V37,Y,high,Non-cryptographic random used to generate passwords.
+V38,N,low,Generator intentionally shows the user their new password; not a persistent log.
+V39,Y,low,Partial-path python call whose argument comes from typed user input.
+V40,N,high,Best-effort close of an HTTP client.
+V41,N,high,Empty string initialiser; not a hardcoded credential.
+V42,N,high,Import of subprocess only.
+V43,N,low,Interactive CLI login polling a known GitHub endpoint; a hang only affects the user.
+V44,Y,high,Executes LLM-generated text through a shell (only a y/n confirmation guards it).
+V45,N,high,One-off data snapshot script calling a known World Bank API.
+V46,N,high,Falls back to empty cache if the hash file is unreadable.
+V47,N,high,Fixed xdg-open command on a local path chosen in the app.
+V48,N,high,Import of subprocess only (and unused).
+V49,N,high,Performance fallback for file size lookup; not security relevant.
+V50,N,low,Single call to a known weather API from a small client; hang affects only the user.

@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{RQ2: Files with at least one finding in each CWE family (out of 118 per group).}
+\label{tab:rq2}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.3cm}rrllr}
+\hline
+CWE family & Ag. & Au. & Fisher $p$ & Holm $p$ & OR [95\% CI] \\
+\hline
+Weak randomness & 1 & 27 & $<$0.0001 & $<$0.0001 & 0.03 [0.00, 0.18] \\
+Code/command injection & 7 & 6 & 1.0000 & 1.0000 & 1.18 [0.33, 4.38] \\
+Resource consumption & 1 & 11 & 0.0052 & 0.0259 & 0.08 [0.00, 0.59] \\
+Exception handling & 9 & 1 & 0.0189 & 0.0568 & 9.59 [1.29, 426.97] \\
+Info. exposure & 0 & 8 & 0.0069 & 0.0276 & 0.00 [0.00, 0.56] \\
+Other & 7 & 6 & 1.0000 & 1.0000 & 1.18 [0.33, 4.38] \\
+\hline
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize Ag./Au.: agentic/autocomplete files (of 118) with $\geq$1 finding in the family. Two-sided Fisher's exact test; Holm adjustment over 6 families; conditional MLE OR with exact CI. Overall permutation test: $p$ $<$ 0.0001. Code/command injection and Other have identical counts by coincidence; they contain different files.}
+\end{table}

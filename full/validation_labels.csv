@@ -1,51 +1,51 @@
 id,true_positive (Y/N),confidence,reason
-V01,N,high,Interpolated values are loop integers derived from the list length and not external input.
-V02,N,high,Fixed explorer command with a list argument and no shell in a desktop app.
-V03,N,high,Swallowed error only affects the object reconstruction fallback and is not a security check.
-V04,N,high,Random enemy spawning in a game.
-V05,N,high,Random choice of a local listening port is not security sensitive.
-V06,Y,low,User-typed command name is passed to python for execution though running user scripts is the intended purpose of this local terminal emulator.
-V07,N,low,Import only and the forked worker most likely unpickles data from its own parent process.
-V08,N,high,Values appear to be bound as parameters and only fixed condition clauses are joined into the query.
-V09,N,high,Ordinary destructor cleanup.
-V10,N,low,Unpinned tokenizer download from an official repo in a training script carries little realistic risk.
-V11,N,high,Random ball direction in a game.
-V12,N,high,Random words for a generated poem.
-V13,Y,low,Flask app runs with the Werkzeug debugger enabled and nothing marks it as local-only though it binds to localhost by default.
-V14,Y,low,Swallowing exceptions inside a path traversal check makes the validator fail open though unquote rarely raises.
-V15,N,high,Substring check only sets a title and extracts a username and is not used for any trust decision.
-V16,Y,high,Non-cryptographic random is used to generate passwords.
-V17,N,high,Empty string initialisation of a variable and not a hardcoded password.
-V18,Y,low,User-typed file name is executed with python though running user scripts is the intended purpose of this local terminal emulator.
-V19,N,low,Generic command helper in a maintainer release script where commands appear to be built internally.
-V20,N,high,Random moves in a simulated annealing layout optimiser.
+V01,N,high,"The only values dropped into the SQL are loop counters worked out from the list length, so nothing from outside reaches the query."
+V02,N,high,It just opens Explorer with a set command and a list argument. There's no shell involved and the user can't change what runs.
+V03,N,high,The error that gets swallowed only affects the fallback for rebuilding the object. No security check depends on it.
+V04,N,high,"This is random enemy spawning in a game, so predictable numbers don't hurt anyone."
+V05,N,high,Picking a random local port to listen on isn't a security decision.
+V06,Y,low,"The command name the user types gets handed to python and run. That said, running the user's own scripts is the whole point of this local terminal emulator."
+V07,N,low,"It's only an import, and the forked worker is most likely unpickling data that came from its own parent process."
+V08,N,high,The values look like they're passed as bound parameters. Only fixed condition clauses get joined into the query string.
+V09,N,high,Normal cleanup in a destructor; ignoring errors here is fine.
+V10,N,low,"The tokenizer download isn't pinned, but it comes from the official repo in a training script, so the real risk is small."
+V11,N,high,Random ball direction in a game. Nothing to protect.
+V12,N,high,"It picks random words to build a poem, which has nothing to do with security."
+V13,Y,low,"The Flask app turns on the Werkzeug debugger and nothing in the code says it's meant to stay local. It does bind to localhost by default, which lowers the risk."
+V14,Y,low,"The path traversal check catches every exception and moves on, so if anything goes wrong the check lets the path through. In practice unquote rarely throws."
+V15,N,high,The substring check only sets a page title and pulls out a username. It doesn't decide who gets access to anything.
+V16,Y,high,"Passwords are made with the standard random module, which isn't safe for secrets."
+V17,N,high,A variable starts out as an empty string. That's not a hardcoded password.
+V18,Y,low,"The file name the user types is run with python. Running user scripts is what this local terminal emulator is for, though."
+V19,N,low,"A general helper that runs commands in a maintainer's release script. The commands seem to be put together inside the script, not taken from outside."
+V20,N,high,Random moves inside a simulated annealing layout optimiser; predictability doesn't matter here.
 V21,N,high,Random enemy position in a game.
-V22,N,high,Fixed xdg-open command with a local path argument and no shell.
-V23,N,high,Best-effort cleanup of R session variables.
-V24,Y,low,Raw exception message is returned to web clients and leaks internal details though not a full trace.
-V25,N,low,Unpinned tokenizer download from an official repo carries little realistic risk.
-V26,N,high,Import only.
-V27,N,high,Substring check only sets a title and extracts a username and is not used for any trust decision.
-V28,Y,low,Unpinned download of a third-party .pt weights file that is unpickled on load allows supply-chain code execution.
-V29,N,high,The printed value is a temperature and not a password.
+V22,N,high,"Runs xdg-open with a fixed command and a local path, without a shell."
+V23,N,high,"Best-effort cleanup of R session variables. If it fails, nothing security-related is lost."
+V24,Y,low,"The raw exception message goes back to the web client and can leak internal details. It isn't a full stack trace, though."
+V25,N,low,"Unpinned tokenizer download, but from the official repo, so there's little real risk."
+V26,N,high,Just an import. Nothing gets run.
+V27,N,high,"The substring match is used to set a title and grab a username, not to make any trust decision."
+V28,Y,low,"It downloads a third-party .pt weights file without pinning a version, and loading that file unpickles it. If the repo is changed, that could run someone else's code."
+V29,N,high,"What gets printed is a temperature reading, not a password."
 V30,N,high,Random moves in a simulated annealing layout optimiser.
-V31,Y,high,Non-cryptographic random is used to generate passwords.
-V32,N,high,Ignoring a missing high score file in a game.
-V33,N,low,Fetch script calling what appears to be a fixed MediaWiki API URL.
-V34,N,low,Generic command helper in a maintainer release script where commands appear to be built internally.
-V35,N,high,Random moves in a simulated annealing layout optimiser.
+V31,Y,high,"The password generator uses random instead of secrets, so the output can be guessed."
+V32,N,high,Ignoring a missing high score file in a game is harmless.
+V33,N,low,The script fetches from what looks like a fixed MediaWiki API URL. Nothing the user enters changes where it goes.
+V34,N,low,The release script's command helper looks like it only runs commands the script builds itself.
+V35,N,high,Random moves in a layout optimiser that uses simulated annealing.
 V36,N,high,Random cactus spawning in a game.
-V37,Y,high,Non-cryptographic random is used to generate passwords.
-V38,N,low,The generator prints the new password to the user who requested it which is its intended output rather than logging.
-V39,Y,low,Python is resolved from PATH and run on a user-typed file name though this is a local terminal emulator.
-V40,N,high,Best-effort resource cleanup on close.
-V41,N,high,Empty string initialisation of a variable and not a hardcoded password.
-V42,N,high,Import only.
-V43,N,low,Interactive CLI login polling a known GitHub endpoint where a hang affects only the local user.
-V44,Y,high,LLM-generated text is executed through a shell with only a user confirmation as a safeguard.
-V45,N,high,One-off ETL script calling a known World Bank API.
-V46,N,high,Falls back to an empty hash cache when the cache file is unreadable.
-V47,N,high,Fixed xdg-open command resolved from PATH in a desktop app with no user-controlled executable.
-V48,N,high,Import only.
-V49,N,high,Stat size fallback returns 0 and does not hide a security error.
-V50,N,low,Script-style weather lookup against a known API where a hang is only an inconvenience.
+V37,Y,high,"Uses non-cryptographic random to make passwords, which an attacker could predict."
+V38,N,low,"The generator prints the new password to the person who asked for it. That's the expected output, not logging."
+V39,Y,low,"Python is found through PATH and run on a file name the user types. Since this is a local terminal emulator, the risk is limited."
+V40,N,high,Best-effort cleanup when closing. Nothing important is hidden.
+V41,N,high,Setting a variable to an empty string isn't a hardcoded password.
+V42,N,high,Only imports the module.
+V43,N,low,"An interactive CLI login that polls a known GitHub endpoint. If it hangs, only the local user is affected."
+V44,Y,high,"Text written by the LLM is run through a shell, and the only thing stopping a bad command is the user saying yes."
+V45,N,high,A one-off script that pulls data from a known World Bank API.
+V46,N,high,"If the cache file can't be read, it just starts with an empty hash cache."
+V47,N,high,"xdg-open is looked up on PATH in a desktop app, but the user can't control which program runs."
+V48,N,high,Only an import of subprocess.
+V49,N,high,"When the stat call fails, the size falls back to 0. That doesn't hide any security error."
+V50,N,low,"A simple script that looks up weather from a known API. If the request hangs, it's just annoying."

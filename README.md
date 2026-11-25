@@ -1,45 +1,38 @@
-# Replication package: security weaknesses in agentic vs autocomplete Python files
+# Replication package: security weaknesses in agentic and autocomplete Python code
 
-This package contains the scripts, intermediate files, results, figures and tables for the study's two research questions, RQ1 and RQ2.
+This package accompanies the paper and contains what is needed to reproduce its results: the sampling scripts, the two file samples, the raw Bandit and CodeQL output, the counting and statistics scripts, the manual validation, and the scripts that draw the paper's figures and tables.
 
-- **RQ1:** do Python files written by agentic tools have security weaknesses more or less often than files written with autocomplete tools? Measured as the share of files with ≥1 finding, and as findings per 1,000 lines.
-- **RQ2:** do the types of weaknesses (CWE families) differ between the two groups?
+The study asks two questions. RQ1 asks whether Python files written by agentic coding tools contain security weaknesses more or less often than files written with autocomplete tools, measured as the share of files with at least one finding and as findings per 1,000 lines. RQ2 asks whether the kinds of weakness, grouped into CWE families, differ between the two groups. Each group has 118 files. The agentic files were created by coding agents in pull requests from the AIDev dataset; the autocomplete files are the Python Repository-label files from Fu et al.'s dataset.
 
-The two groups have 118 files each:
-- **Agentic:** files created by coding agents in pull requests, from the AIDev dataset.
-- **Autocomplete:** Python Repository-label files from Fu et al.'s released dataset.
-
-## Layout
-
-Run every command from this folder. The paths are the ones the scripts expect.
+## 1. Contents
 
 | Path | Contents |
 |---|---|
-| `extract_aidev_files.py` | Builds the agentic sample from AIDev: rebuilds new `.py` files from PR diffs, applies the filters, walks the frozen seed-42 order through the content-review decisions |
+| `extract_aidev_files.py` | Builds the agentic sample from AIDev: rebuilds new `.py` files from PR diffs, applies the filters, and walks the frozen seed-42 order through the content-review decisions |
 | `scripts/fu_inventory.py` | Lists Fu et al.'s Python Repository-label files (`souce-data/<tool>/repo/**/*.py`) |
-| `scripts/sample_fu_files.py` | Applies the filters and listed exclusions to the Fu files (`APPROVED_22`, `CONTENT_REVIEW`, `AUTHOR_PUT_BACK`) |
+| `scripts/sample_fu_files.py` | Applies the filters and listed exclusions to the Fu files |
 | `scripts/check_commit_authors.py` | Records commit author, committer and message for each agentic file (reported only, not a filter) |
-| `scripts/summarize_results.py` | Reads Bandit and CodeQL output, applies the counting and duplicate rules, and writes the per-finding and per-file tables |
+| `scripts/summarize_results.py` | Reads the Bandit and CodeQL output, applies the counting and duplicate rules, and writes the per-finding and per-file tables |
 | `scripts/run_stats.py` | All statistical tests |
 | `scripts/make_validation_sheet.py` | Draws and blinds the 50-finding validation sample |
 | `scripts/validation_agreement.py` | False-positive rates and inter-rater agreement |
-| `scripts/make_figures.py` | Paper figures and LaTeX tables |
-| `pilot/fu_repo_python_inventory.csv` | Inventory of the 191 Fu Repository-label Python files. The folder name is kept because the scripts read this path. |
-| `full/` | Samples, tool output, results (described below) |
-| `paper_figures/` | `figs/` (PDF + PNG) and `tables/` (`.tex`) |
+| `scripts/make_figures.py` | Figures and LaTeX tables for the paper |
+| `pilot/fu_repo_python_inventory.csv` | Inventory of the 191 Fu Repository-label Python files (the folder keeps its original name because the scripts read this path) |
+| `full/` | Samples, tool output and results (Section 6) |
+| `paper_figures/` | Figures in `figs/` (PDF and PNG) and tables in `tables/` (`.tex`) |
 
-## Data sources
+All commands are run from the package root, since the scripts use these relative paths.
 
-The raw datasets aren't included. Place them as follows:
+## 2. Data
 
-- **AIDev:** `aidev/pr_commit_details.parquet`, `aidev/pull_request.parquet`, `aidev/repository.parquet`. Source: H. Li, H. Zhang and A. E. Hassan, "AIDev: Studying AI coding agents on GitHub," arXiv:2602.09185 (MSR 2026), <https://arxiv.org/abs/2602.09185>.
-- **Fu et al.:** the released dataset under `dataset/` (the scripts read `dataset/souce-data/...`; the folder name is spelled that way in the dataset). Source: Y. Fu et al., "Dataset of the paper: Security weaknesses of Copilot-generated code in GitHub projects: An empirical study," Zenodo, v2, 2024, <https://doi.org/10.5281/zenodo.14565942>.
+The raw datasets are not redistributed. To rerun the sampling, place them as follows.
 
-The sampled files themselves are included:
-- `full/aidev_files/`: 118 files. Repository, PR, path and license for each are in `sample_index.csv`; only open-source-licensed repositories were used.
-- `full/fu_files/`: 118 files, from Fu et al.'s dataset.
+- AIDev: `aidev/pr_commit_details.parquet`, `aidev/pull_request.parquet` and `aidev/repository.parquet`, from H. Li, H. Zhang and A. E. Hassan, "AIDev: Studying AI coding agents on GitHub," arXiv:2602.09185 (MSR 2026), <https://arxiv.org/abs/2602.09185>.
+- Fu et al.: the released dataset under `dataset/`, from Y. Fu et al., "Dataset of the paper: Security weaknesses of Copilot-generated code in GitHub projects: An empirical study," Zenodo, v2, 2024, <https://doi.org/10.5281/zenodo.14565942>. The scripts read `dataset/souce-data/...`, which is how the folder is spelled in the dataset.
 
-## Environment
+The sampled files are included. `full/aidev_files/` holds the 118 agentic files, and its `sample_index.csv` gives the repository, PR, path and license of each; only repositories under an open-source license were used. `full/fu_files/` holds the 118 autocomplete files.
+
+## 3. Environment
 
 | Tool | Version |
 |---|---|
@@ -50,11 +43,11 @@ The sampled files themselves are included:
 | Bandit | 1.9.4 (all rules, default settings) |
 | CodeQL CLI | 2.27.4, with `codeql/python-queries` 1.9.0 and the `python-security-and-quality.qls` suite |
 
-CodeQL must use Python 3.12. On Windows, set `PY_PYTHON=3.12` and `PY_PYTHON3=3.12`; otherwise the `py` launcher may pick a newer version.
+CodeQL must analyse the code as Python 3.12. On Windows, set `PY_PYTHON=3.12` and `PY_PYTHON3=3.12`, otherwise the `py` launcher may pick a newer version.
 
-## Reproducing the results
+## 4. Reproducing the results
 
-Steps 1–3 need the raw datasets. They rewrite `full/aidev_files/`, `full/fu_files/` and their exclusion lists, and reproduce the included versions.
+Steps 1–3 need the raw datasets. They rewrite `full/aidev_files/`, `full/fu_files/` and their exclusion lists, and reproduce the included versions. Step 6 needs only this package. Running it reproduces every included output byte for byte except the figure PDFs, which embed a creation timestamp; with `SOURCE_DATE_EPOCH` set to a fixed value, those are identical between runs as well.
 
 ```
 # 1. Fu inventory and sample (all files that pass the filters)
@@ -82,64 +75,56 @@ py -3.12 -I -B scripts/validation_agreement.py --full full
 py -3.12 -I -B scripts/make_figures.py --full full --out paper_figures
 ```
 
-**Checked:** step 6 run on this package reproduces every included output byte for byte, except the figure PDFs. Those embed creation timestamps; with `SOURCE_DATE_EPOCH` set to a fixed value, they are also identical between runs.
+The validation sheet was drawn with `scripts/make_validation_sheet.py --full full --per-group 25 --max-per-file 3 --blind-seed 7`. The script refuses to overwrite a sheet that already has labels, so move `full/validation_sheet.csv` aside before regenerating it.
 
-**Validation sheet:** `scripts/make_validation_sheet.py --full full --per-group 25 --max-per-file 3 --blind-seed 7` drew the sheet. It refuses to overwrite a labelled sheet, so move `full/validation_sheet.csv` aside before regenerating it.
+## 5. Method details
 
-## Rules (where they are implemented)
+### Agentic sample (`extract_aidev_files.py`)
 
-- **Agentic files** (`extract_aidev_files.py`):
-  - **Which files:** `.py` files with status `added` and no deletions, rebuilt from the PR diff.
-  - **Skipped before the pick:** files whose adding commit is a merge (message starts with `Merge`), files in test/example/demo/sample/benchmark/fixture/migration/doc folders (`skip_path`), files matched by the filename filter (`filename_skip`), files under 10 lines, and files from repositories without an open-source license.
-  - **Pick:** one file per PR (seed 42).
-  - **Skipped after the pick:** cut-off diffs, vendored paths (`vendor/`, `third_party/`, `external/`), files that don't parse under Python 3.12, Alembic migrations, and files with signs of human authorship (`authorship_signs`).
-  - **Sample:** the pool is shuffled with seed 42 and frozen in `full/aidev_review_queue/queue_index.csv`. The sample is the first 118 files in that order that pass the content review (`full/aidev_content_review.csv`; exclusions with reasons in `full/aidev_content_exclusions.csv`).
-- **Autocomplete files** (`scripts/sample_fu_files.py`):
-  - **Exclusions, in order:** the filename filter, files under 10 lines, 22 listed files (human authorship, unfilled templates or framework boilerplate), Alembic migrations, files that don't parse under Python 3.12, the authorship check, and the content review (`CONTENT_REVIEW`, with 4 files returned to the pool in `AUTHOR_PUT_BACK`).
-  - **Sample:** all 118 remaining files. Every exclusion is listed in `full/fu_exclusions.csv`.
-- **Counting** (`scripts/summarize_results.py`):
-  - **Bandit:** every rule counts except B101 (`assert_used`), which is reported separately.
-  - **CodeQL:** only `warning` and `error` results tagged `security` count.
-  - **Cross-tool duplicates:** same file, same line, same underlying issue = one finding. That means a shared CWE, or the listed pair B201 / `py/flask-debug`, which is filed under CWE-489.
-- **Statistics** (`scripts/run_stats.py`; alpha = 0.05, two-sided):
-  - **RQ1:** Pearson χ² without continuity correction (Fisher's exact if any expected count < 5), with the odds ratio and Woolf CI. Logistic regression `has_finding ~ group + log(lines)`. Mann-Whitney U on findings per 1,000 lines, with rank-biserial r and a bootstrap CI (10,000 resamples, seed 42).
-  - **RQ2:** Fisher's exact test per CWE family (top 5 plus Other) with Holm adjustment, and an overall Monte Carlo permutation test (10,000 permutations).
-  - **Sensitivity analyses:** Bandit only, CodeQL only, excluding B311, Bandit MEDIUM/HIGH plus CodeQL, and each group's 2 highest-finding files removed.
+Candidates are `.py` files that a pull request adds (status `added`, no deletions), rebuilt from the PR diff. Before one file is picked per PR, the script skips files whose adding commit is a merge (message starting with `Merge`), files in test, example, demo, sample, benchmark, fixture, migration or documentation folders (`skip_path`), files caught by the filename filter (`filename_skip`), files under 10 lines, and files from repositories without an open-source license. One file per PR is then picked with seed 42. After the pick, it drops cut-off diffs, vendored paths (`vendor/`, `third_party/`, `external/`), files that do not parse under Python 3.12, Alembic migrations, and files with signs of human authorship (`authorship_signs`).
 
-## Outputs in `full/`
+The remaining pool is shuffled with seed 42 and the order is frozen in `full/aidev_review_queue/queue_index.csv`. The sample is the first 118 files in that order that pass the content review. The review decisions are in `full/aidev_content_review.csv`, and the excluded files with their reasons in `full/aidev_content_exclusions.csv`.
+
+### Autocomplete sample (`scripts/sample_fu_files.py`)
+
+The exclusions are applied in this order: the filename filter; files under 10 lines; 22 files excluded on manual inspection for explicit signs of human authorship, unfilled templates or framework-generated boilerplate (`MANUAL_EXCLUSIONS`); Alembic migrations; files that do not parse under Python 3.12; the authorship check; and the content review (`CONTENT_REVIEW`). Four files whose only sign of test code is a "test" or "experiment" comment were kept (`KEPT_AFTER_REVIEW`), since such a comment usually means the person was trying out the tool. All 118 files that remain are used, and every exclusion is listed in `full/fu_exclusions.csv`.
+
+### Counting findings (`scripts/summarize_results.py`)
+
+Every Bandit rule counts except B101 (`assert_used`), which is reported separately. For CodeQL, only results at `warning` or `error` level that carry the `security` tag count. When both tools report the same underlying issue on the same line of the same file, it counts as one finding. "The same issue" means the two results share a CWE, or form the listed pair B201 / `py/flask-debug`, which is filed under CWE-489.
+
+### Statistics (`scripts/run_stats.py`)
+
+All tests are two-sided with alpha = 0.05. For RQ1, the share of files with a finding is compared with Pearson's χ² test without continuity correction (Fisher's exact test if any expected count is below 5), reported with the odds ratio and Woolf confidence interval. A logistic regression `has_finding ~ group + log(lines)` adjusts for file size, and findings per 1,000 lines are compared with the Mann-Whitney U test, reported with the rank-biserial r and a bootstrap confidence interval (10,000 resamples, seed 42). For RQ2, each of the five most common CWE families and the pooled "Other" family is tested with Fisher's exact test and Holm adjustment, and the overall difference with a Monte Carlo permutation test (10,000 permutations).
+
+The sensitivity analyses repeat RQ1 with Bandit only, with CodeQL only, without B311, with Bandit MEDIUM/HIGH findings plus CodeQL, and with each group's two highest-finding files removed.
+
+## 6. Output files in `full/`
 
 | File | Contents |
 |---|---|
-| `aidev_files/`, `fu_files/` | The two samples, each with `sample_index.csv`; `aidev_files/authorship_exclusions.csv` lists authorship exclusions |
-| `aidev_review_queue/` | Frozen seed-42 queue (first 160 pool files) and `queue_index.csv` |
-| `queue_status.csv` | Queued files that left the pool under later rules, and why |
-| `aidev_stage_counts.json`, `aidev_extract_output.txt`, `fu_sample_output.txt` | Files left after each filtering step |
-| `aidev_content_review.csv`, `aidev_content_exclusions.csv`, `fu_exclusions.csv`, `fu_pool.csv` | Review decisions and exclusions with reasons |
+| `aidev_files/`, `fu_files/` | The two samples, each with `sample_index.csv`; `aidev_files/authorship_exclusions.csv` lists the authorship exclusions |
+| `aidev_review_queue/` | The frozen seed-42 queue (first 160 pool files) and `queue_index.csv` |
+| `queue_status.csv` | Queued files that later left the pool under another rule, and why |
+| `aidev_stage_counts.json`, `aidev_extract_output.txt`, `fu_sample_output.txt` | Files remaining after each filtering step |
+| `aidev_content_review.csv`, `aidev_content_exclusions.csv`, `fu_exclusions.csv`, `fu_pool.csv` | Review decisions and exclusions, with reasons |
 | `bandit_*.json`, `codeql_*.sarif` | Raw tool output |
-| `findings_long.csv`, `per_file.csv`, `report_tables.md` | Every finding with counting and duplicate flags; per-file counts; summary tables |
-| `aidev_commit_authors.csv`, `aidev_commit_authors_output.txt` | Commit authorship check (report only) |
-| `STATS.md`, `stats_results.json`, `stats_file_level.csv` | Statistical results (readable and unrounded) and the file-level data they use |
-| `validation_*.csv`, `VALIDATION.md`, `validation_results.json` | Validation sample, labels, key and results (see below) |
+| `findings_long.csv`, `per_file.csv`, `report_tables.md` | Every finding with its counting and duplicate flags, per-file counts, and summary tables |
+| `aidev_commit_authors.csv`, `aidev_commit_authors_output.txt` | Commit authorship check (reported only) |
+| `STATS.md`, `stats_results.json`, `stats_file_level.csv` | Statistical results (rounded for reading, and unrounded) and the file-level data they use |
+| `validation_*.csv`, `VALIDATION.md`, `validation_results.json` | Validation sample, labels, key and results (Section 7) |
 
-The CodeQL SARIF files record the local install path of the query packs, as CodeQL writes it. This doesn't affect any result.
+The CodeQL SARIF files contain the local install path of the query packs, as CodeQL records it; this does not affect any result.
 
-## Validation
+## 7. Validation
 
-**Sample:** 50 counted findings, 25 per group (seed 42, at most 3 per file). The sheet was blinded:
-- **Rows:** shuffled with seed 7 and numbered V01–V50.
-- **Group column:** removed.
-- **File names:** reduced to their original base names.
+A sample of 50 counted findings, 25 from each group (seed 42, at most three per file), was labelled as true or false positives. Before labelling, the sheet was blinded: the rows were shuffled with seed 7 and numbered V01–V50, the group column was removed, and file names were reduced to their original base names. The mapping from ID to group is kept separately in `full/validation_key.csv`.
 
-The id-to-group mapping is in `full/validation_key.csv`.
+The author's labels are final. They are in `full/validation_sheet.csv` (true positive Y/N, confidence and a note), and the same labels are in `full/validation_labels.csv`. The author did not open `validation_claude.csv` or `validation_key.csv` until labelling was finished.
 
-**Labels:**
-- **The author's labels are final:** they are in `full/validation_sheet.csv` (true positive Y/N, confidence, note), with the same list in `full/validation_labels.csv`. The author labelled the sheet without opening `validation_claude.csv` or `validation_key.csv` until finished.
-- **Second rater:** `full/validation_claude.csv` was produced on 2026-11-09 by a separate, fresh Claude Code session. Its labels were used only to measure agreement (Cohen's kappa).
-  - **What it was given:** only the prompt below. It wasn't told the purpose of the labels, or that another rater would label the same sheet.
-  - **What it saw:** it labelled from the blinded sheet. It reported listing the folder's contents once, so it saw file names, but it didn't open `validation_key.csv` or any of the other files the prompt names.
-  - **Column name:** the prompt listed the column as "true_positive (Y/N)", where "(Y/N)" described the allowed values. The session named the column "true_positive", and the analysis reads the actual column name.
+A second set of labels, used only to measure agreement (Cohen's κ), is in `full/validation_claude.csv`. It was produced on 2026-11-09 by a separate, fresh Claude Code session, which was given only the prompt below and was not told what the labels were for or that another rater would label the same sheet. It labelled from the blinded sheet. It reported listing the folder's contents once, so it saw the file names, but it did not open `validation_key.csv` or any of the other files the prompt names. The prompt describes the output column as "true_positive (Y/N)", where "(Y/N)" gives the allowed values; the session named the column `true_positive`, which is the name the analysis reads.
 
-Exact prompt given to the second-rater session:
+The prompt, verbatim:
 
 ```
 Label the 50 static-analysis findings in full/validation_sheet.csv (V01-V50) as true or false positives.
@@ -170,35 +155,20 @@ Use these guidelines:
 Output: full/validation_claude.csv with columns id, true_positive (Y/N), confidence (high/low), reason (one short sentence). Then stop and tell me it's done. Don't compute any statistics.
 ```
 
-## Figures and tables
+## 8. Figures and tables
 
-All are generated by `scripts/make_figures.py`:
-- **Figures:** 3.5 in wide, 8 pt Times-like serif, grayscale.
-- **Tables:** IEEEtran style. The preamble needs `\usepackage{array}`.
-- **Captions:** the same as in the paper.
+All figures and tables are generated by `scripts/make_figures.py`. Figures are 3.5 in wide, in an 8 pt Times-like serif font and grayscale. Tables use IEEEtran style and need `\usepackage{array}` in the preamble. Captions are the same as in the paper.
 
 | Item | Data |
 |---|---|
-| `figs/fig_pipeline` | `full/aidev_stage_counts.json`; `pilot/fu_repo_python_inventory.csv` + `full/fu_exclusions.csv` |
+| `figs/fig_pipeline` | `full/aidev_stage_counts.json`; `pilot/fu_repo_python_inventory.csv` and `full/fu_exclusions.csv` |
 | `figs/fig_cwe_families` | `full/stats_results.json` (`rq2_families`) |
 | `figs/fig_sensitivity` | `full/stats_results.json` (`sensitivity`, `rq1_logistic`) |
-| `tables/tab_sample.tex` | `full/per_file.csv`, both `sample_index.csv` files |
+| `tables/tab_sample.tex` | `full/per_file.csv` and both `sample_index.csv` files |
 | `tables/tab_rq1.tex`, `tables/tab_rq2.tex` | `full/stats_results.json` |
 | `tables/tab_validation.tex` | `full/validation_results.json` |
 | `figs/shown_values.json` | Every number drawn in the figures |
 
-**Rounding:** figures and tables round to 2 decimals from the unrounded values in the JSON files, so three values differ from rounding `STATS.md`'s 3-decimal text:
-- CodeQL-only upper CI: 0.95 (0.95500).
-- MEDIUM/HIGH OR: 0.42 (0.42462).
-- Top-2-removed upper CI: 0.60 (0.60469).
+The figures and tables round to two decimals from the unrounded values in the JSON files. Three values therefore differ from what rounding the three-decimal text in `STATS.md` would give: the CodeQL-only upper CI is 0.95 (0.95500), the MEDIUM/HIGH odds ratio is 0.42 (0.42462), and the top-2-removed upper CI is 0.60 (0.60469).
 
-**CWE family display labels** (figure and `tab_rq2`) → names in `STATS.md`:
-
-| Display label | Name in `STATS.md` |
-|---|---|
-| Code/command injection | Command and code injection |
-| Resource consumption | Uncontrolled resource consumption |
-| Exception handling | Improper exception handling |
-| Info. exposure | Sensitive information exposure |
-
-Weak randomness and Other are unchanged.
+The figure and `tab_rq2` use shorter labels for four CWE families. In `STATS.md` these are "Command and code injection" (shown as Code/command injection), "Uncontrolled resource consumption" (Resource consumption), "Improper exception handling" (Exception handling) and "Sensitive information exposure" (Info. exposure). Weak randomness and Other are unchanged.

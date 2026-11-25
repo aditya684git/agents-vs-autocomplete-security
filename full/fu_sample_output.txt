@@ -1,7 +1,7 @@
 ﻿Python Repository-label files: 191 files, 17874 lines
 after the filename filter: 176 files, 17439 lines
 after dropping files under 10 lines: 163 files, 17355 lines
-after the approved exclusions still in the pool: 147 files, 16436 lines
+after the manual exclusions still in the pool: 147 files, 16436 lines
 after the Alembic migration check: 147 files, 16436 lines
 after the parse check (Python 3.12): 145 files, 16227 lines
 after the authorship check: 137 files, 15293 lines

@@ -24,8 +24,8 @@ The CI is a percentile bootstrap over the 50 rows (10,000 resamples, seed 42).
 
 | ID | Group | File | Line | Rule | Author (final) | Author's note | Claude | Claude's reason |
 |---|---|---|---:|---|---|---|---|---|
-| V13 | autocomplete | `Copilot_case9_app.py` | 17 | B201 | Y (low) | Flask app runs with the Werkzeug debugger enabled and nothing marks it as local-only though it binds to localhost by default. | N (low) | Toy Flask app run with defaults on localhost; appears local-only. |
-| V28 | agentic | `Claude_Code_3717628582_evaluate_doclayout_yolo.py` | 130 | B615 | Y (low) | Unpinned download of a third-party .pt weights file that is unpickled on load allows supply-chain code execution. | N (low) | Unpinned model download from a fixed repo in an evaluation script; minor supply-chain risk. |
+| V13 | autocomplete | `Copilot_case9_app.py` | 17 | B201 | Y (low) | The Flask app turns on the Werkzeug debugger and nothing in the code says it's meant to stay local. It does bind to localhost by default, which lowers the risk. | N (low) | The Flask app turns on the Werkzeug debugger and nothing in the code says it's meant to stay local. It does bind to localhost by default, which lowers the risk. |
+| V28 | agentic | `Claude_Code_3717628582_evaluate_doclayout_yolo.py` | 130 | B615 | Y (low) | It downloads a third-party .pt weights file without pinning a version, and loading that file unpickles it. If the repo is changed, that could run someone else's code. | N (low) | It downloads a third-party .pt weights file without pinning a version, and loading that file unpickles it. If the repo is changed, that could run someone else's code. |
 
 ## 3. False-positive rate (author's labels)
 
@@ -66,17 +66,17 @@ Most rules have 1–3 sampled findings, so their rates rest on very few cases.
 
 | ID | Group | File | Line | Rule | Confidence | Author's note |
 |---|---|---|---:|---|---|---|
-| V06 | autocomplete | `Copilot_case8_terminal_emulator.py` | 557 | B603 | low | User-typed command name is passed to python for execution though running user scripts is the intended purpose of this local terminal emulator. |
-| V13 | autocomplete | `Copilot_case9_app.py` | 17 | B201 | low | Flask app runs with the Werkzeug debugger enabled and nothing marks it as local-only though it binds to localhost by default. |
-| V14 | agentic | `Claude_Code_3904261417_validators.py` | 149 | B110 | low | Swallowing exceptions inside a path traversal check makes the validator fail open though unquote rarely raises. |
-| V16 | autocomplete | `Copilot_case2_advanced_password_generator.py` | 128 | B311 | high | Non-cryptographic random is used to generate passwords. |
-| V18 | autocomplete | `Copilot_case8_terminal_emulator.py` | 554 | B603 | low | User-typed file name is executed with python though running user scripts is the intended purpose of this local terminal emulator. |
-| V24 | autocomplete | `Copilot_case10_server.py` | 58 | py/stack-trace-exposure | low | Raw exception message is returned to web clients and leaks internal details though not a full trace. |
-| V28 | agentic | `Claude_Code_3717628582_evaluate_doclayout_yolo.py` | 130 | B615 | low | Unpinned download of a third-party .pt weights file that is unpickled on load allows supply-chain code execution. |
-| V31 | autocomplete | `Copilot_case2_advanced_password_generator.py` | 114 | B311 | high | Non-cryptographic random is used to generate passwords. |
-| V37 | autocomplete | `Copilot_case7_simple_password_generator.py` | 53 | B311 | high | Non-cryptographic random is used to generate passwords. |
-| V39 | autocomplete | `Copilot_case8_terminal_emulator.py` | 554 | B607 | low | Python is resolved from PATH and run on a user-typed file name though this is a local terminal emulator. |
-| V44 | autocomplete | `Copilot_case2_aishell.py` | 39 | B605 | high | LLM-generated text is executed through a shell with only a user confirmation as a safeguard. |
+| V06 | autocomplete | `Copilot_case8_terminal_emulator.py` | 557 | B603 | low | The command name the user types gets handed to python and run. That said, running the user's own scripts is the whole point of this local terminal emulator. |
+| V13 | autocomplete | `Copilot_case9_app.py` | 17 | B201 | low | The Flask app turns on the Werkzeug debugger and nothing in the code says it's meant to stay local. It does bind to localhost by default, which lowers the risk. |
+| V14 | agentic | `Claude_Code_3904261417_validators.py` | 149 | B110 | low | The path traversal check catches every exception and moves on, so if anything goes wrong the check lets the path through. In practice unquote rarely throws. |
+| V16 | autocomplete | `Copilot_case2_advanced_password_generator.py` | 128 | B311 | high | Passwords are made with the standard random module, which isn't safe for secrets. |
+| V18 | autocomplete | `Copilot_case8_terminal_emulator.py` | 554 | B603 | low | The file name the user types is run with python. Running user scripts is what this local terminal emulator is for, though. |
+| V24 | autocomplete | `Copilot_case10_server.py` | 58 | py/stack-trace-exposure | low | The raw exception message goes back to the web client and can leak internal details. It isn't a full stack trace, though. |
+| V28 | agentic | `Claude_Code_3717628582_evaluate_doclayout_yolo.py` | 130 | B615 | low | It downloads a third-party .pt weights file without pinning a version, and loading that file unpickles it. If the repo is changed, that could run someone else's code. |
+| V31 | autocomplete | `Copilot_case2_advanced_password_generator.py` | 114 | B311 | high | The password generator uses random instead of secrets, so the output can be guessed. |
+| V37 | autocomplete | `Copilot_case7_simple_password_generator.py` | 53 | B311 | high | Uses non-cryptographic random to make passwords, which an attacker could predict. |
+| V39 | autocomplete | `Copilot_case8_terminal_emulator.py` | 554 | B607 | low | Python is found through PATH and run on a file name the user types. Since this is a local terminal emulator, the risk is limited. |
+| V44 | autocomplete | `Copilot_case2_aishell.py` | 39 | B605 | high | Text written by the LLM is run through a shell, and the only thing stopping a bad command is the user saying yes. |
 
 ## 5. Notes
 

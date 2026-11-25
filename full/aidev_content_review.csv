@@ -63,7 +63,7 @@ position,file,decision,category,reason
 62,Claude_Code_3997241960_presets.py,keep,,
 63,Claude_Code_3831127484_overseerr.py,keep,,"Kept. test_defs=1 is a test_connection() method on an API client, not a test suite"
 64,Copilot_3335683333_scalene_trace_manager.py,keep,,
-65,Claude_Code_4085512322_types.py,exclude,pure configuration,"Re-export module only (imports plus __all__), no logic; treated as pure configuration (author decision)"
+65,Claude_Code_4085512322_types.py,exclude,pure configuration,"Re-export module only (imports plus __all__), no logic; treated as pure configuration"
 66,Claude_Code_3307453623_ss_retirement_eligible.py,keep,,
 67,Devin_3105351368_exceptions.py,keep,,
 68,Claude_Code_3984570119_get_stack.py,keep,,
@@ -75,10 +75,10 @@ position,file,decision,category,reason
 74,Claude_Code_3985909967_update_changelog.py,keep,,
 75,Cursor_3652630583_backup_manager.py,keep,,
 76,Claude_Code_4079303227___manifest__.py,exclude,pure configuration,"Odoo module manifest: a single dict of metadata (name, version, depends, data files) with no logic"
-77,Copilot_3225037054_namesilo.py,exclude,authorship,Joint human+AI tag '@author: NewFuture & Copilot' (author decision); now removed by the authorship check before review
+77,Copilot_3225037054_namesilo.py,exclude,authorship,Joint human+AI tag '@author: NewFuture & Copilot'; now removed by the authorship check before review
 78,Claude_Code_4090352643_scanner.py,keep,,
 79,Claude_Code_3469623323_heal.py,keep,,
-80,Claude_Code_3954745567_models.py,exclude,pure configuration,"Re-export module only (imports plus __all__), no logic; treated as pure configuration (author decision)"
+80,Claude_Code_3954745567_models.py,exclude,pure configuration,"Re-export module only (imports plus __all__), no logic; treated as pure configuration"
 81,OpenAI_Codex_3528788850_share_controller.py,keep,,
 82,Claude_Code_4034009156_scrape_context.py,keep,,
 83,Claude_Code_4029015577_ca_cpuc_countable_income.py,keep,,
@@ -102,7 +102,7 @@ position,file,decision,category,reason
 101,Claude_Code_4073363758_lock.py,keep,,
 102,OpenAI_Codex_3596108443_image_load_worker.py,keep,,
 103,Claude_Code_3898886126_common_calculations.py,keep,,
-104,Claude_Code_4136138642_customized_eval.py,exclude,vendored,Under vendor/ with a Huawei copyright header (author decision); now removed by the folder filter before review
+104,Claude_Code_4136138642_customized_eval.py,exclude,vendored,Under vendor/ with a Huawei copyright header; now removed by the folder filter before review
 105,Copilot_3327416834_matrix_event.py,keep,,
 106,Claude_Code_3999208514_quick.py,keep,,
 107,Claude_Code_4094564243_bench.py,keep,,Kept (author confirmed). Benchmark script; benchmarks aren't one of the four exclusion categories

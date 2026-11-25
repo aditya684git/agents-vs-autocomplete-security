@@ -2,8 +2,7 @@
 Figures and tables for the paper (IEEEtran, two columns). Every number is read from a saved output:
 
     full/aidev_stage_counts.json      AIDev filtering stages (extract_aidev_files.py)
-    pilot/fu_repo_python_inventory.csv + full/fu_exclusions.csv   Fu filtering stages (sample_fu_files.py);
-                                      the 22 approved exclusions and the 4 put back are read from sample_fu_files.py
+    pilot/fu_repo_python_inventory.csv + full/fu_exclusions.csv   Fu filtering stages (sample_fu_files.py)
     full/per_file.csv, full/aidev_files/sample_index.csv, full/fu_files/sample_index.csv   sample description
     full/stats_results.json           RQ1, RQ2 and sensitivity results (run_stats.py)
     full/validation_results.json      validation results (validation_agreement.py)
@@ -15,7 +14,6 @@ Style: single-column width (3.5 in), 8 pt Times-like serif, grayscale, no titles
 Tables are \\footnotesize (8 pt in a 10 pt IEEEtran document); the script prints an estimated width for each.
 """
 import argparse
-import importlib.util
 import json
 from pathlib import Path
 
@@ -77,13 +75,6 @@ def save(fig, figs: Path, name: str):
 
 
 # ---------------------------------------------------------------- data
-def load_fu_module():
-    spec = importlib.util.spec_from_file_location("sample_fu_files", Path(__file__).resolve().parent / "sample_fu_files.py")
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod
-
-
 def pipeline_counts(full: Path):
     a = json.loads((full / "aidev_stage_counts.json").read_text(encoding="utf-8"))
     st = {s["step"]: s["files"] for s in a["stages"]}
@@ -107,14 +98,13 @@ def pipeline_counts(full: Path):
     review_box = ("Content review, seed-42 order", f"first {rv['kept']} kept ({rv['excluded']} excluded)")
     aidev_sample = (a["sample_files"], a["sample_lines"])
 
-    fu = load_fu_module()
     inv = pd.read_csv("pilot/fu_repo_python_inventory.csv")
     ex = pd.read_csv(full / "fu_exclusions.csv")
     removed = ex["removed_at"].value_counts()
-    steps = [("1 filename filter", "2 under 10 lines"), ("3 approved 22",), ("4 Alembic migration",), ("4b does not parse",),
+    steps = [("1 filename filter", "2 under 10 lines"), ("3 manual exclusions",), ("4 Alembic migration",), ("4b does not parse",),
              ("5 authorship check",), ("6 content review",)]
-    labels = ["Filename and length filters", f"{len(fu.APPROVED_22)} approved exclusions", "Alembic check",
-              "Parse rule (Python 3.12)", "Authorship check", f"Content review ({len(fu.AUTHOR_PUT_BACK)} put back)"]
+    labels = ["Filename and length filters", "Manual exclusions", "Alembic check",
+              "Parse rule (Python 3.12)", "Authorship check", "Content review"]
     left = len(inv)
     fu_rows = [("Repository-label .py files", left, None)]
     for lab, keys in zip(labels, steps):

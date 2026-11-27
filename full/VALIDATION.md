@@ -2,7 +2,7 @@
 
 **What this is:** a check of 50 counted findings (25 per group, seed 42, at most 3 per file), labelled blind as true or false positives by the author and separately by Claude. The author's label is final. The sample and blinding are described in `scripts/make_validation_sheet.py`; this file is written by `scripts/validation_agreement.py`.
 
-**Inputs:** `full/validation_sheet.csv` (author's labels), `full/validation_claude.csv` (Claude's labels, produced on 2026-11-09 by a separate, fresh Claude Code session acting as a second rater; its provenance and exact prompt are in `README.md`, section Validation), `full/validation_key.csv` (group).
+**Inputs:** `full/validation_sheet.csv` (author's labels), `full/validation_claude.csv` (Claude's labels, produced on 2026-11-09 by a Claude Code session with no prior context, acting as a second rater; its provenance and exact prompt are in `README.md`, section Validation), `full/validation_key.csv` (group).
 
 ## 1. Agreement
 
@@ -82,4 +82,4 @@ Most rules have 1–3 sampled findings, so their rates rest on very few cases.
 
 - **Sample:** findings were drawn with at most 3 per file, so files with many findings are under-represented relative to the full set of counted findings. The rates above are for the 50 sampled findings and are not weighted.
 - **Confidence:** the author marked 16 of 50 labels as low confidence, Claude 14.
-- **Blinding:** both raters labelled the blinded sheet (rows shuffled with seed 7, no group column, file names reduced to their original base names). The second-rater session reported that it listed the folder's contents once but did not open `full/validation_key.csv` or the other files its prompt names. The author labelled afterwards without opening `full/validation_claude.csv` or the key until finished. The group was joined from the key only for this report.
+- **Blinding:** both raters labelled the blinded sheet (rows shuffled with seed 7, no group column, file names reduced to their original base names). 

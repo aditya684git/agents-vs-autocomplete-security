@@ -88,7 +88,7 @@ def main():
              "The sample and blinding are described in `scripts/make_validation_sheet.py`; this file is written by "
              "`scripts/validation_agreement.py`.\n")
     L.append("**Inputs:** `full/validation_sheet.csv` (author's labels), `full/validation_claude.csv` (Claude's labels, "
-             "produced on 2026-11-09 by a separate, fresh Claude Code session acting as a second rater; its provenance "
+             "produced on 2026-11-09 by a Claude Code session with no prior context, acting as a second rater;its provenance "
              "and exact prompt are in `README.md`, section Validation), `full/validation_key.csv` (group).\n")
 
     L.append("## 1. Agreement\n")

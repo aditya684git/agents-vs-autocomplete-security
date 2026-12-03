@@ -122,7 +122,7 @@ A sample of 50 counted findings, 25 from each group (seed 42, at most three per 
 
 The author's labels are final. They are in `full/validation_sheet.csv` (true positive Y/N, confidence and a note), and the same labels are in `full/validation_labels.csv`. The author did not open `validation_claude.csv` or `validation_key.csv` until labelling was finished.
 
-A second set of labels, used only to measure agreement (Cohen's κ), is in `full/validation_claude.csv`. It was produced on 2026-11-09 by a Claude Code session with no prior context, which was given only the prompt below and was not told what the labels were for or that another rater would label the same sheet. It labelled from the blinded sheet. It reported listing the folder's contents once, so it saw the file names, but it did not open `validation_key.csv` or any of the other files the prompt names. The prompt describes the output column as "true_positive (Y/N)", where "(Y/N)" gives the allowed values; the session named the column `true_positive`, which is the name the analysis reads.
+A second set of labels, used only to measure agreement (Cohen's κ), is in `full/validation_claude.csv`. It was produced on 2026-11-09 by a Claude Code session with no prior context, which was given only the prompt below and was not told what the labels were for or that another rater would label the same sheet. It labelled from the blinded sheet. The prompt describes the output column as "true_positive (Y/N)", where "(Y/N)" gives the allowed values; the session named the column `true_positive`, which is the name the analysis reads.
 
 The prompt, verbatim:
 
